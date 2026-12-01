@@ -23,3 +23,7 @@
 /* floating render crosses the hero seam beside the plate, never over text or a link */
 .own__lens{right:6%;top:-46px}
 @media (max-width:1000px){.own__lens{right:4%;top:-40px}}
+/* owner request: a smaller header logo, kept at or above the brand book's 120px minimum */
+.hdr__logo img{width:126px}
+:root{--hdr-h:68px}
+@media (max-width:760px){.hdr__logo img{width:120px}:root{--hdr-h:62px}}

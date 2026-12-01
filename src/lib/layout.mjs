@@ -51,7 +51,7 @@ const header = (p) => `<a class="skip" href="#main">Skip to content</a>
     </div>
   </div></div>
   <div class="hdr__main"><div class="wrap hdr__in">
-    <a class="hdr__logo" href="${url('/')}" aria-label="Vision Trends home"><img src="${asset('img/brand/vt-logo-360.webp')}" srcset="${asset('img/brand/vt-logo-360.webp')} 360w, ${asset('img/brand/vt-logo-720.webp')} 720w" sizes="150px" width="150" height="65" alt="Vision Trends"></a>
+    <a class="hdr__logo" href="${url('/')}" aria-label="Vision Trends home"><img src="${asset('img/brand/vt-logo-360.webp')}" srcset="${asset('img/brand/vt-logo-360.webp')} 360w, ${asset('img/brand/vt-logo-720.webp')} 720w" sizes="126px" width="126" height="55" alt="Vision Trends"></a>
     <nav class="nav" aria-label="Main">
       <ul role="list" class="nav__list">${NAV.map((n, i) => {
         const on = p.path === n.href || (n.href !== '/' && p.path.startsWith(n.href)) || (n.items || []).some(([, h]) => h === p.path);
