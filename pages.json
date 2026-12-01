@@ -1,0 +1,346 @@
+[
+ {
+  "path": "/compare/",
+  "file": "compare/index.html",
+  "title": "Compare Optometry Alliances: Who Owns Yours? | Vision Trends",
+  "og": "compare",
+  "kind": "compare",
+  "h1": "Who owns your alliance?"
+ },
+ {
+  "path": "/contact/",
+  "file": "contact/index.html",
+  "title": "Contact | Vision Trends",
+  "og": "contact",
+  "kind": "contact",
+  "h1": "Call, write or visit."
+ },
+ {
+  "path": "/contact/thank-you/",
+  "file": "contact/thank-you/index.html",
+  "title": "Thank You | Vision Trends",
+  "og": "default",
+  "kind": "thanks",
+  "h1": "Thank you. We’ll be in touch."
+ },
+ {
+  "path": "/refer-a-colleague/",
+  "file": "refer-a-colleague/index.html",
+  "title": "Refer a Colleague | Vision Trends",
+  "og": "refer",
+  "kind": "refer",
+  "h1": "Know an independent who should see this?"
+ },
+ {
+  "path": "/refer-a-colleague/thank-you/",
+  "file": "refer-a-colleague/thank-you/index.html",
+  "title": "Thank You for Your Referral | Vision Trends",
+  "og": "default",
+  "kind": "thanks",
+  "h1": "Thank you. One more independent in focus."
+ },
+ {
+  "path": "/free-practice-analysis/",
+  "file": "free-practice-analysis/index.html",
+  "title": "Free Practice Analysis | Vision Trends",
+  "og": "fpa",
+  "kind": "fpa",
+  "h1": "A Free Practice Analysis Can Make All the Difference"
+ },
+ {
+  "path": "/free-practice-analysis/thank-you/",
+  "file": "free-practice-analysis/thank-you/index.html",
+  "title": "Thank You | Vision Trends",
+  "og": "fpa",
+  "kind": "thanks",
+  "h1": "Thank you. Your practice is coming into focus."
+ },
+ {
+  "path": "/",
+  "file": "index.html",
+  "title": "Doctor Alliance for Independent Optometrists | Vision Trends",
+  "og": "home",
+  "kind": "home",
+  "h1": "\n        Built by\n        independents,\n        for independents.\n      "
+ },
+ {
+  "path": "/privacy/",
+  "file": "privacy/index.html",
+  "title": "Privacy Policy | Vision Trends",
+  "og": "default",
+  "kind": "legal",
+  "h1": "Privacy Policy"
+ },
+ {
+  "path": "/terms/",
+  "file": "terms/index.html",
+  "title": "Terms of Use | Vision Trends",
+  "og": "default",
+  "kind": "legal",
+  "h1": "Terms of Use"
+ },
+ {
+  "path": "/404",
+  "file": "404.html",
+  "title": "Page Not Found | Vision Trends",
+  "og": "default",
+  "kind": "notfound",
+  "h1": "This page is out of focus."
+ },
+ {
+  "path": "/optometry-practice-management/",
+  "file": "optometry-practice-management/index.html",
+  "title": "Optometry Practice Management by State | Vision Trends",
+  "og": "locations",
+  "kind": "locations",
+  "h1": "Optometry practice management, state by state."
+ },
+ {
+  "path": "/optometry-practice-management/texas/",
+  "file": "optometry-practice-management/texas/index.html",
+  "title": "Optometry Practice Management in Texas | Vision Trends",
+  "og": "loc-texas",
+  "kind": "location",
+  "h1": "Practice management for independent optometrists in Texas."
+ },
+ {
+  "path": "/optometry-practice-management/texas/montgomery-county/",
+  "file": "optometry-practice-management/texas/montgomery-county/index.html",
+  "title": "Optometry Practice Management in Montgomery County, TX | Vision Trends",
+  "og": "loc-montgomery-county",
+  "kind": "location",
+  "h1": "Practice management for independent optometrists in Montgomery County, TX."
+ },
+ {
+  "path": "/optometry-practice-management/texas/montgomery-county/conroe/",
+  "file": "optometry-practice-management/texas/montgomery-county/conroe/index.html",
+  "title": "Optometry Practice Management in Conroe, TX | Vision Trends",
+  "og": "loc-conroe",
+  "kind": "location",
+  "h1": "Practice management for independent optometrists in Conroe, TX."
+ },
+ {
+  "path": "/membership/",
+  "file": "membership/index.html",
+  "title": "Membership & Pricing | Vision Trends",
+  "og": "membership",
+  "kind": "membership",
+  "h1": "Our Membership Fits Your Needs"
+ },
+ {
+  "path": "/membership/cold-start/",
+  "file": "membership/cold-start/index.html",
+  "title": "Cold-Start Optometry Practices | Vision Trends",
+  "og": "cold-start",
+  "kind": "membership",
+  "h1": "Open independent. Stay independent."
+ },
+ {
+  "path": "/membership/multi-location/",
+  "file": "membership/multi-location/index.html",
+  "title": "Multi-Location Optometry Practices | Vision Trends",
+  "og": "multi-location",
+  "kind": "membership",
+  "h1": "Six locations taught us what changes."
+ },
+ {
+  "path": "/resources/",
+  "file": "resources/index.html",
+  "title": "Resources for Independent Optometrists | Vision Trends",
+  "og": "resources",
+  "kind": "resources",
+  "h1": "Practice management, in focus."
+ },
+ {
+  "path": "/resources/podcast/dr-millicent-knight/",
+  "file": "resources/podcast/dr-millicent-knight/index.html",
+  "title": "No Fear, No Limits: Dr. Millicent Knight | Vision Trends",
+  "og": "podcast",
+  "kind": "episode",
+  "h1": "Dr. Millicent Knight"
+ },
+ {
+  "path": "/resources/podcast/dr-howard-fried/",
+  "file": "resources/podcast/dr-howard-fried/index.html",
+  "title": "No Fear, No Limits: Dr. Howard Fried | Vision Trends",
+  "og": "podcast",
+  "kind": "episode",
+  "h1": "Dr. Howard Fried"
+ },
+ {
+  "path": "/resources/podcast/drs-michael-toups-and-douglas-inns/",
+  "file": "resources/podcast/drs-michael-toups-and-douglas-inns/index.html",
+  "title": "No Fear, No Limits: Drs. Michael Toups and Douglas Inns | Vision Trends",
+  "og": "podcast",
+  "kind": "episode",
+  "h1": "Drs. Michael Toups and Douglas Inns"
+ },
+ {
+  "path": "/resources/podcast/dr-andy-feltz/",
+  "file": "resources/podcast/dr-andy-feltz/index.html",
+  "title": "No Fear, No Limits: Dr. Andy Feltz | Vision Trends",
+  "og": "podcast",
+  "kind": "episode",
+  "h1": "Dr. Andy Feltz"
+ },
+ {
+  "path": "/services/",
+  "file": "services/index.html",
+  "title": "Services for Independent Optometry Practices | Vision Trends",
+  "og": "services",
+  "kind": "services",
+  "h1": "The work, not just the discount."
+ },
+ {
+  "path": "/services/insurance-billing-credentialing/",
+  "file": "services/insurance-billing-credentialing/index.html",
+  "title": "Insurance billing and credentialing | Vision Trends",
+  "og": "svc-insurance-billing-credentialing",
+  "kind": "service",
+  "h1": "Insurance billing and credentialing"
+ },
+ {
+  "path": "/services/vt-lab-solutions/",
+  "file": "services/vt-lab-solutions/index.html",
+  "title": "VT Lab Solutions | Vision Trends",
+  "og": "svc-vt-lab-solutions",
+  "kind": "service",
+  "h1": "VT Lab Solutions"
+ },
+ {
+  "path": "/services/merchant-processing/",
+  "file": "services/merchant-processing/index.html",
+  "title": "Merchant processing | Vision Trends",
+  "og": "svc-merchant-processing",
+  "kind": "service",
+  "h1": "Merchant processing"
+ },
+ {
+  "path": "/services/practice-valuation/",
+  "file": "services/practice-valuation/index.html",
+  "title": "Practice valuation | Vision Trends",
+  "og": "svc-practice-valuation",
+  "kind": "service",
+  "h1": "Practice valuation"
+ },
+ {
+  "path": "/services/doctor-buy-in-financing/",
+  "file": "services/doctor-buy-in-financing/index.html",
+  "title": "Doctor Buy-In Program and financing | Vision Trends",
+  "og": "svc-doctor-buy-in-financing",
+  "kind": "service",
+  "h1": "Doctor Buy-In Program and financing"
+ },
+ {
+  "path": "/services/practice-sales-acquisition/",
+  "file": "services/practice-sales-acquisition/index.html",
+  "title": "Practice sales and acquisition | Vision Trends",
+  "og": "svc-practice-sales-acquisition",
+  "kind": "service",
+  "h1": "Practice sales and acquisition"
+ },
+ {
+  "path": "/services/business-insurance/",
+  "file": "services/business-insurance/index.html",
+  "title": "Business insurance | Vision Trends",
+  "og": "svc-business-insurance",
+  "kind": "service",
+  "h1": "Business insurance"
+ },
+ {
+  "path": "/services/bookkeeping-fractional-accounting/",
+  "file": "services/bookkeeping-fractional-accounting/index.html",
+  "title": "Bookkeeping and fractional accounting | Vision Trends",
+  "og": "svc-bookkeeping-fractional-accounting",
+  "kind": "service",
+  "h1": "Bookkeeping and fractional accounting"
+ },
+ {
+  "path": "/services/staff-training/",
+  "file": "services/staff-training/index.html",
+  "title": "360-degree staff training | Vision Trends",
+  "og": "svc-staff-training",
+  "kind": "service",
+  "h1": "360-degree staff training"
+ },
+ {
+  "path": "/services/vendor-savings-analytics/",
+  "file": "services/vendor-savings-analytics/index.html",
+  "title": "Vendor savings and ABB analytics | Vision Trends",
+  "og": "svc-vendor-savings-analytics",
+  "kind": "service",
+  "h1": "Vendor savings and ABB analytics"
+ },
+ {
+  "path": "/our-story/",
+  "file": "our-story/index.html",
+  "title": "Our Story | Vision Trends",
+  "og": "story",
+  "kind": "story",
+  "h1": "Built from the owner’s chair."
+ },
+ {
+  "path": "/member-stories/",
+  "file": "member-stories/index.html",
+  "title": "Member Stories | Vision Trends",
+  "og": "stories",
+  "kind": "stories",
+  "h1": "In members’ own words."
+ },
+ {
+  "path": "/vt-cares/",
+  "file": "vt-cares/index.html",
+  "title": "VT Cares | Vision Trends",
+  "og": "cares",
+  "kind": "cares",
+  "h1": "When disaster hits a member, the alliance shows up."
+ },
+ {
+  "path": "/vt-cares/thank-you/",
+  "file": "vt-cares/thank-you/index.html",
+  "title": "Thank You for Supporting VT Cares | Vision Trends",
+  "og": "cares",
+  "kind": "thanks",
+  "h1": "Thank you. Someone’s practice will reopen sooner."
+ },
+ {
+  "path": "/events/",
+  "file": "events/index.html",
+  "title": "Events & Community | Vision Trends",
+  "og": "events",
+  "kind": "events",
+  "h1": "Connect, learn, and innovate."
+ },
+ {
+  "path": "/vendors/",
+  "file": "vendors/index.html",
+  "title": "Vendor Partner Directory | Vision Trends",
+  "og": "vendors",
+  "kind": "vendors",
+  "h1": "108 partners. Every area of your practice."
+ },
+ {
+  "path": "/vendors/become-a-partner/",
+  "file": "vendors/become-a-partner/index.html",
+  "title": "Become a Vendor Partner | Vision Trends",
+  "og": "partner",
+  "kind": "vendors",
+  "h1": "Building Industry Partnerships"
+ },
+ {
+  "path": "/vendors/become-a-partner/thank-you/",
+  "file": "vendors/become-a-partner/thank-you/index.html",
+  "title": "Thank You for Your Partnership Inquiry | Vision Trends",
+  "og": "partner",
+  "kind": "thanks",
+  "h1": "Thank you. We’ll be in touch."
+ },
+ {
+  "path": "/sitemap/",
+  "file": "sitemap/index.html",
+  "title": "Site Map | Vision Trends",
+  "og": "default",
+  "kind": "sitemap",
+  "h1": ""
+ }
+]

@@ -1,0 +1,37 @@
+# Old vtrends.us addresses -> new pages (Netlify / Cloudflare Pages syntax). Query variants (?hsLang=en-us) included.
+/ hsLang=:lang / 301
+/about hsLang=:lang /our-story/ 301
+/about /our-story/ 301
+/about/ /our-story/ 301
+/solutions hsLang=:lang /services/ 301
+/solutions /services/ 301
+/solutions/ /services/ 301
+/vendor-partners hsLang=:lang /vendors/ 301
+/vendor-partners /vendors/ 301
+/vendor-partners/ /vendors/ 301
+/membership hsLang=:lang /membership/ 301
+/membership/ /membership/ 301
+/blog hsLang=:lang /resources/ 301
+/blog /resources/ 301
+/blog/ /resources/ 301
+/blog/all hsLang=:lang /resources/ 301
+/blog/all /resources/ 301
+/blog/all/ /resources/ 301
+/blog/topic/insider hsLang=:lang /resources/ 301
+/blog/topic/insider /resources/ 301
+/blog/topic/insider/ /resources/ 301
+/blog/author/richard-kattouf-o-d-d-o-s hsLang=:lang /resources/ 301
+/blog/author/richard-kattouf-o-d-d-o-s /resources/ 301
+/blog/author/richard-kattouf-o-d-d-o-s/ /resources/ 301
+/blog/sample-post hsLang=:lang /resources/ 301
+/blog/sample-post /resources/ 301
+/blog/sample-post/ /resources/ 301
+/vt-sample-blog hsLang=:lang /resources/ 301
+/vt-sample-blog /resources/ 301
+/vt-sample-blog/ /resources/ 301
+/vt-sample-blog/all hsLang=:lang /resources/ 301
+/vt-sample-blog/all /resources/ 301
+/vt-sample-blog/all/ /resources/ 301
+/blog/* /resources/ 301
+/vt-sample-blog/* /resources/ 301
+/about/* /our-story/ 301
