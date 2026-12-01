@@ -66,3 +66,7 @@
   .phor__result{gap:6px;padding:10%}
   .phor__q{font-size:.72rem;letter-spacing:.1em}
 }
+/* the sticky bar fits the narrowest phones: tighter padding and type at 380px and down, the arrow goes first, then (under
+   340px) the phone icon; the words never change */
+@media (max-width:380px){.sbar__call,.sbar__fpa{padding:0 8px;gap:8px;font-size:.9rem}.sbar__fpa .ico{display:none}}
+@media (max-width:340px){.sbar__call .ico{display:none}}
