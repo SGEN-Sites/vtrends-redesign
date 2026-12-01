@@ -206,3 +206,30 @@ html.splash-on .splash{background:#fff}
 @media (min-width:701px){.hero .snellen__l{white-space:nowrap}}
 .phero__aside{justify-content:flex-start}
 @media (prefers-reduced-motion:reduce){html.js .collage:not(.is-in) .dia{opacity:1;filter:none;scale:1}}
+
+/* ---------- client round 3 (1 Dec 2026) ---------- */
+/* Snellen headline: tighter tracking, no acuity marks */
+.hero .snellen__l:nth-child(1){letter-spacing:-.028em}
+.hero .snellen__l:nth-child(2){letter-spacing:-.012em}
+.hero .snellen__l:nth-child(3){letter-spacing:.008em}
+.snellen__l::before,.snellen__l::after{display:none}
+.hero{padding-bottom:clamp(84px,8vw,120px)}
+/* small labels without the lens ring */
+.kicker::before{display:none}
+/* section transitions: each section arrives with a lens-curved top edge in its own colour (no hard line, no shadow);
+   the curve relaxes as the section scrolls in. Transform only, scroll-driven where supported, static otherwise. */
+.band--sheet,.band--navy+.band--sheet{border-radius:0;margin-top:0;box-shadow:none;z-index:auto}
+.band::after,.ftr::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:var(--arc,86px);background:inherit;clip-path:ellipse(74% 100% at 50% 100%);transform:scaleY(.5);transform-origin:50% 100%;pointer-events:none}
+.band--white+.band--white::after,.band--fog+.band--fog::after,.band--navy+.band--navy::after,.hero+.band--white::after,.phero+.band--fog::after,.lhero+.band--fog::after{display:none}
+.ftr{overflow:visible;overflow-x:clip}
+.ftr__giant{height:.62em;overflow:hidden;transform:none}
+@keyframes edgeIn{from{transform:scaleY(1.12)}to{transform:scaleY(.28)}}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .band,.ftr{view-timeline:--edge block}
+    .band::after,.ftr::before{animation:edgeIn linear both;animation-timeline:--edge;animation-range:entry 0% entry 55%}
+  }
+}
+@media (max-width:760px){.band::after,.ftr::before{height:46px}}
+/* tighter tracking frees width: the chart headline scales up to balance the collage */
+.hero .snellen{--snel:clamp(2.8rem,6vw,6.6rem)}
