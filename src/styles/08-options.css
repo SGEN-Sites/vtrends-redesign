@@ -1,0 +1,45 @@
+/* ---------- review copies: layout options for "Who owns your alliance?" (pages under /options/) ---------- */
+.optbar{background:#fff7e0;border-bottom:1px solid #efd58e;font-size:.94rem;color:var(--text)}
+.optbar__in{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-content:space-between;padding-block:6px}
+.optbar p{margin:0}
+.optbar__links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.optbar a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink)}
+
+/* Option A: the eye-chart stack. Three soft, struck lines, then the one sharp line. */
+.own-a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.own-a .sec-head{margin-bottom:26px}
+.own-a__chart{display:grid;gap:12px}
+.own-a__row{display:flex;align-items:center;gap:18px;padding:18px 22px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px rgba(21,41,90,.08);filter:blur(calc((3 - var(--i, 0)) * .55px));opacity:calc(.5 + var(--i, 0) * .12);transform:scale(calc(.94 + var(--i, 0) * .02));transform-origin:0 50%;transition:filter .5s var(--ease),opacity .5s var(--ease)}
+.own-a__row:hover{filter:none;opacity:1}
+.own-a__ico{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:var(--fog);color:var(--ink);transform:rotate(45deg)}
+.own-a__ico .ico{transform:rotate(-45deg);width:20px;height:20px}
+.own-a__txt{display:grid;gap:3px}
+.own-a__txt s{font:800 1.12rem/1.2 var(--f-display);color:var(--navy);text-decoration-color:rgba(179,38,30,.55);text-decoration-thickness:2px}
+.own-a__txt small{font-size:.95rem;color:var(--steel)}
+.own-a__row--sharp{margin-top:10px;padding:26px 24px;background:var(--navy);color:#fff;filter:none;opacity:1;transform:none;box-shadow:0 0 0 1.5px var(--cyan),0 34px 64px -32px rgba(11,24,56,.65)}
+.own-a__row--sharp .own-a__ico{background:var(--cyan);color:var(--navy-9)}
+.own-a__row--sharp b{font:800 1.45rem/1.15 var(--f-display);color:#fff}
+.own-a__row--sharp small{color:var(--on-navy);font-size:1rem}
+.own-a__tag{margin-left:auto;flex:none;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);font:700 .82rem/1 var(--f-display);color:#fff}
+@media (max-width:900px){.own-a{grid-template-columns:1fr}}
+@media (max-width:760px){.own-a__row{filter:none}.own-a__tag{display:none}}
+
+/* Option B: the diamond lattice. Three small soft diamonds, one large navy diamond. */
+.own-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.5fr);gap:clamp(12px,2vw,30px);align-items:end;margin:6px 0 8px}
+.own-b__item{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.own-b__dia{--s:clamp(92px,9vw,128px);display:grid;place-items:center;width:var(--s);aspect-ratio:1;margin:calc(var(--s) * .22) 0;border-radius:22%;transform:rotate(45deg);background:#e7eaef;filter:blur(1.3px);opacity:.78;transition:filter .5s var(--ease),opacity .5s var(--ease)}
+.own-b__dia>span{display:grid;place-items:center;gap:6px;transform:rotate(-45deg);color:var(--steel)}
+.own-b__dia .ico{width:26px;height:26px}
+.own-b__item:hover .own-b__dia{filter:none;opacity:1}
+.own-b__t{font:800 1.05rem/1.25 var(--f-display);color:var(--navy);text-decoration-color:rgba(179,38,30,.55);text-decoration-thickness:2px}
+.own-b__d{max-width:22ch;font-size:.93rem;color:var(--steel)}
+.own-b__item--main .own-b__dia{--s:clamp(170px,17vw,236px);background:var(--navy);filter:none;opacity:1;box-shadow:0 0 0 2px var(--cyan),0 40px 70px -34px rgba(11,24,56,.65)}
+.own-b__item--main .own-b__dia>span{color:#fff}
+.own-b__item--main .own-b__dia .ico{width:34px;height:34px;color:var(--rim)}
+.own-b__item--main .own-b__dia b{font:800 1.3rem/1 var(--f-display)}
+.own-b__item--main .own-b__t{font-size:1.2rem;color:var(--accent-text)}
+.own-b__item--main .own-b__d{max-width:30ch;color:var(--text)}
+.own__more.center{text-align:center;margin-top:30px}
+@media (max-width:900px){.own-b{grid-template-columns:repeat(3,minmax(0,1fr))}.own-b__item--main{grid-column:1/-1;order:-1}}
+@media (max-width:520px){.own-b__d{display:none}.own-b__item:not(.own-b__item--main) .own-b__t{font-size:.92rem}}
+@media (max-width:900px){.own-b{align-items:start}}

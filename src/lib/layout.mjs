@@ -146,7 +146,7 @@ export const faqLd = (faq) => ({ '@type': 'FAQPage', mainEntity: faq.map((f) => 
 
 // ---------------- the page ----------------
 export const page = (p) => {
-  const canonical = abs(p.path);
+  const canonical = abs(p.canonicalPath || p.path);
   const og = p.og || 'default';
   const graph = [orgLd(), { '@type': 'WebSite', '@id': ORIGIN + '/#site', url: ORIGIN + '/', name: SITE.name, publisher: { '@id': ORIGIN + '/#org' } },
     { '@type': p.pageType || 'WebPage', '@id': canonical + '#page', url: canonical, name: p.title, description: p.description, isPartOf: { '@id': ORIGIN + '/#site' }, about: { '@id': ORIGIN + '/#org' } }];

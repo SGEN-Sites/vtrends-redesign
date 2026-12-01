@@ -75,7 +75,7 @@ for (const f of mods) {
     ['Resources', (p) => p.startsWith('/resources/') || p.startsWith('/vendors/') && !p.includes('thank-you')],
     ['Legal', (p) => ['/privacy/', '/terms/'].includes(p)],
   ];
-  const listed = written.filter((w) => w.path !== '/404' && !w.path.includes('thank-you'));
+  const listed = written.filter((w) => w.path !== '/404' && !w.path.includes('thank-you') && !w.path.startsWith('/options/'));
   const main = `<section class="phero phero--navy phero--slim" data-hero><div class="phero__bg"><span class="phero__scrim"></span><span class="phero__beam"></span></div><div class="wrap phero__in"><nav class="crumbs" aria-label="Breadcrumb"><ol role="list"><li><a href="${url('/')}">Home</a></li><li aria-current="page">Site map</li></ol></nav><p class="kicker">Site map</p><h1 class="h1">Every page, <em>in one place.</em></h1><p class="lede">${listed.length + 1} pages.</p></div></section>
   <section class="band band--white"><div class="wrap"><div class="beliefs">${groups.map(([h, fn]) => { const items = listed.filter((w) => fn(w.path)); return items.length ? `<div class="belief lenscard"><h2 class="h3">${esc(h)}</h2><ul role="list" class="smap">${items.map((w) => `<li><a href="${url(w.path)}">${esc(w.title.replace(/ \| Vision Trends$/, ''))}</a></li>`).join('')}</ul></div>` : ''; }).join('')}</div></div></section>`;
   const p = { path: '/sitemap/', kind: 'sitemap', og: 'default', title: 'Site Map | Vision Trends', description: 'Every page on the Vision Trends website: services, membership, locations, our story, resources and legal pages.', crumbs: [['Site map', '/sitemap/']], main };
@@ -109,7 +109,7 @@ fs.writeFileSync(path.join(ROOT, 'docs/redirects.csv'), 'old_url,new_url,status\
 const loc = (w) => w.path.replace(/^\/optometry-practice-management\//, '').split('/').filter(Boolean).length;
 const buckets = { core: [], services: [], states: [], counties: [], cities: [] };
 for (const w of written) {
-  if (w.path === '/404' || w.path.includes('thank-you')) continue;
+  if (w.path === '/404' || w.path.includes('thank-you') || w.path.startsWith('/options/')) continue;
   if (w.path.startsWith('/services/')) buckets.services.push(w);
   else if (w.path.startsWith('/optometry-practice-management/') && loc(w) === 1) buckets.states.push(w);
   else if (w.path.startsWith('/optometry-practice-management/') && loc(w) === 2) buckets.counties.push(w);

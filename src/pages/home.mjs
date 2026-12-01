@@ -37,18 +37,33 @@ export default function build() {
   <div class="snellen__loupe" data-loupe aria-hidden="true"></div>
 </section>`;
 
-  const owners = `<section class="band band--fog band--sheet own" id="owners">
+  const OWN = [['lens', 'A lens maker', 'also sells you the lenses and frames'], ['shield', 'A vision benefits company', 'also sets your reimbursements'], ['chart', 'An investment firm', 'also wants its return']];
+  const ownHead = (center) => head({ k: 'Who owns your alliance?', h: 'Half answer to a lens maker or a vision plan. <em>Ours answers to you.</em>', lede: `Of the ${cmpN} alliances and buying groups we could trace to a published source, ${cmpBig} now belong to EssilorLuxottica or VSP Vision. Vision Trends belongs to none of them: two optometrists founded it in 2007, and it is still privately owned and run from The Woodlands, Texas.`, center });
+  const ownCta = (c = '') => `<p class="own__more${c}">${btn('See the sourced comparison', '/compare/', 'outline', { cta: 'home-owners' })}</p>`;
+  const ownersSection = (v) => {
+    if (v === 'a') return `<section class="band band--fog own own--a" id="owners"><div class="wrap own-a">
+      <div class="own-a__copy">${ownHead()}${ownCta()}</div>
+      <ol class="own-a__chart" role="list">${OWN.map(([ic, t, d], i) => `<li class="own-a__row" style="--i:${i}"><span class="own-a__ico">${icon(ic)}</span><span class="own-a__txt"><s>${t}</s><small>${d}</small></span></li>`).join('')}
+        <li class="own-a__row own-a__row--sharp"><span class="own-a__ico">${icon('eye')}</span><span class="own-a__txt"><b>Optometrists</b><small>${esc(LIVE.ownDoctor)}</small></span><span class="own-a__tag">Vision Trends</span></li></ol>
+    </div></section>`;
+    if (v === 'b') return `<section class="band band--fog own own--b" id="owners"><div class="wrap">
+      ${ownHead(true)}
+      <ul class="own-b" role="list">${OWN.map(([ic, t, d], i) => `<li class="own-b__item" style="--i:${i}"><span class="own-b__dia" aria-hidden="true"><span>${icon(ic)}</span></span><s class="own-b__t">${t}</s><span class="own-b__d">${d}</span></li>`).join('')}
+        <li class="own-b__item own-b__item--main"><span class="own-b__dia" aria-hidden="true"><span>${icon('eye')}<b>Optometrists</b></span></span><span class="own-b__t">Vision Trends</span><span class="own-b__d">${esc(LIVE.ownDoctor)}</span></li></ul>
+      ${ownCta(' center')}
+    </div></section>`;
+    return `<section class="band band--fog band--sheet own" id="owners">
   <div class="wrap own__in">
-    ${head({ k: 'Who owns your alliance?', h: 'Half answer to a lens maker or a vision plan. <em>Ours answers to you.</em>', lede: `Of the ${cmpN} alliances and buying groups we could trace to a published source, ${cmpBig} now belong to EssilorLuxottica or VSP Vision. Vision Trends belongs to none of them: two optometrists founded it in 2007, and it is still privately owned and run from The Woodlands, Texas.` })}
+    ${ownHead()}
     <div class="own__grid" data-focus-rows>
-      <div class="own__c own__c--blur"><span class="own__ico">${icon('lens')}</span><p class="own__t">A lens maker</p><p class="own__d">also sells you the lenses and frames</p></div>
-      <div class="own__c own__c--blur"><span class="own__ico">${icon('shield')}</span><p class="own__t">A vision benefits company</p><p class="own__d">also sets your reimbursements</p></div>
-      <div class="own__c own__c--blur"><span class="own__ico">${icon('chart')}</span><p class="own__t">An investment firm</p><p class="own__d">also wants its return</p></div>
+      ${OWN.map(([ic, t, d]) => `<div class="own__c own__c--blur"><span class="own__ico">${icon(ic)}</span><p class="own__t">${t}</p><p class="own__d">${d}</p></div>`).join('')}
       <div class="own__c own__c--sharp"><span class="own__ico">${icon('eye')}</span><p class="own__t">Optometrists</p><p class="own__d">${esc(LIVE.ownDoctor)}</p></div>
     </div>
-    <p class="own__more">${btn('See the sourced comparison', '/compare/', 'outline', { cta: 'home-owners' })}</p>
+    ${ownCta()}
   </div>
 </section>`;
+  };
+  const owners = ownersSection('current');
 
   const who = `<section class="band band--white who" id="who">
   <div class="wrap who__grid">
@@ -161,7 +176,14 @@ export default function build() {
   </div>
 </section>`;
 
-  return [{
+  const optbar = (v) => `<div class="optbar"><div class="wrap optbar__in"><p><b>Layout option ${v.toUpperCase()}</b> for “Who owns your alliance?”</p><p class="optbar__links"><a href="#owners">Jump to the section</a>${v === 'a' ? `<a href="${url('/options/owners-b/')}#owners">Option B</a>` : `<a href="${url('/options/owners-a/')}#owners">Option A</a>`}<a href="${url('/')}#owners">Current</a></p></div></div>`;
+  const options = ['a', 'b'].map((v) => ({
+    path: `/options/owners-${v}/`, canonicalPath: '/', kind: 'home', og: 'home',
+    title: `Layout Option ${v.toUpperCase()}: Who Owns Your Alliance? | Vision Trends`,
+    description: `Review page: layout option ${v.toUpperCase()} for the “Who owns your alliance?” section of the Vision Trends home page, shown in context.`,
+    main: optbar(v) + hero + ownersSection(v) + who + services + trust + tiers + proof + map + community + partners + faqs + close,
+  }));
+  return [...options, {
     path: '/', kind: 'home', og: 'home', splash: true,
     title: 'Doctor Alliance for Independent Optometrists | Vision Trends',
     description: 'Vision Trends is the doctor alliance for independent optometrists: 100+ vendor partners, insurance billing, a lab you can own a share of. Silver, Gold and Platinum from $249/mo.',
