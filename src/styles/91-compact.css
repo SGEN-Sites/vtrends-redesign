@@ -65,7 +65,7 @@
   /* longer text cards: one column, tighter */
   .defs,.fam,.stiers,.progs{gap:12px}
   .defs__i,.fam__c,.stier{padding:18px 16px}
-  .tmpl{gap:6px}
+  .tmpl{gap:8px}
   .tmpl__i{padding:12px 14px;font-size:.9rem}
   .vid{padding:12px 14px}
   .progs .prog{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-content:start;padding:18px 16px}
@@ -146,3 +146,27 @@
 @media (max-width:760px){
   .vfilter__chips{padding-right:28px;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
 }
+
+/* ---- every row of cards fills its width, and boxes never touch (owner, 1 Dec 2026: "I still saw errors like this") ----
+   Related links: one column on phones, two on tablets (an odd last one spans the row), then as many as there are,
+   stretched to the full width; space after the "One next step" box. Figure tiles: two per row up to 1100px (an odd
+   last one spans the row). Videos: three per row (nine make three full rows). Team: rows centred. Sitemap: balanced
+   columns instead of a grid with a part-filled last row. */
+.ctaband+.rel{margin-top:clamp(14px,1.6vw,20px)}
+.rel{grid-template-columns:1fr}
+@media (min-width:601px){.rel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:601px) and (max-width:900px){.rel>.rel__a:last-child:nth-child(odd){grid-column:1 / -1}}
+@media (min-width:901px){.rel{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}
+@media (max-width:1100px){
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs>.fig:last-child:nth-child(odd){grid-column:1 / -1}
+}
+@media (min-width:700px){.vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:761px){
+  .team{display:flex;flex-wrap:wrap;justify-content:center;gap:30px 20px}
+  .team>.team__m{flex:0 0 calc((100% - 2 * 20px) / 3)}
+}
+@media (min-width:1101px){.team>.team__m{flex-basis:calc((100% - 4 * 20px) / 5)}}
+.smapgrid{columns:3 300px;column-gap:16px}
+.smapgrid>.belief{display:block;break-inside:avoid;margin:0 0 16px}
+@media (max-width:699px){.vids{grid-template-columns:1fr}}
