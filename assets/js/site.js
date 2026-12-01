@@ -296,22 +296,6 @@
   /* ---------- click-to-load video (Vimeo) ---------- */
   $$('[data-video]').forEach((v) => { const b = $('[data-video-play]', v); b && b.addEventListener('click', () => { const f = d.createElement('iframe'); f.src = `https://player.vimeo.com/video/${v.dataset.vimeo}?autoplay=1&dnt=1`; f.allow = 'autoplay; fullscreen; picture-in-picture'; f.title = 'Exhibitor Value (Vimeo)'; b.replaceWith(f); push({ event: 'video_play', video_title: 'Exhibitor Value', provider: 'vimeo' }); }); });
 
-  /* ---------- services explorer: the image refocuses on the hovered or focused service ---------- */
-  $$('[data-svx]').forEach((sx) => {
-    const view = $('.svx__view', sx), img = $('.svx__img', view), nm = $('[data-svx-name]', view), sh = $('[data-svx-short]', view);
-    let cur = $('.svx__row.is-on', sx), t;
-    const show = (row) => {
-      if (!row || row === cur) return; cur && cur.classList.remove('is-on'); row.classList.add('is-on'); cur = row;
-      clearTimeout(t); view.classList.add('is-blur');
-      t = setTimeout(() => {
-        const done = () => view.classList.remove('is-blur');
-        img.onload = done; img.srcset = row.dataset.svxSrcset || ''; img.src = row.dataset.svxSrc; nm.textContent = row.dataset.svxName; sh.textContent = row.dataset.svxShort;
-        if (img.complete) setTimeout(done, 30);
-      }, RM ? 0 : 160);
-    };
-    $$('.svx__row', sx).forEach((r) => { r.addEventListener('pointerenter', () => FINE && show(r)); r.addEventListener('focus', () => show(r)); });
-  });
-
   /* ---------- Our Story: the eye exam aperture clicks lens by lens ---------- */
   const ap = $('[data-aperture]');
   if (ap && 'IntersectionObserver' in window) {
