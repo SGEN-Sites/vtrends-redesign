@@ -226,7 +226,7 @@
   /* ---------- "Better one, or two?": the phoropter chooser ---------- */
   $$('[data-chooser]').forEach((ch) => {
     const tiers = JSON.parse($('[data-tiers]', ch).textContent), links = JSON.parse($('[data-links]', ch).textContent);
-    const res = $('[data-result]', ch), nameEl = $('[data-tier-name]', ch), why = $('[data-why]', ch), ab = $('[data-ab]', ch), cta = $('[data-chooser-cta]', ch), extra = $('[data-extra]', ch);
+    const res = $('[data-result]', ch), nameEl = $('[data-tier-name]', ch), why = $('[data-why]', ch), ab = $('[data-ab]', ch), cta = $('[data-chooser-cta]', ch), extra = $('[data-extra]', ch), price = $('[data-tier-price]', ch);
     let ranked = [], pick = 0;
     const render = () => {
       const ans = Object.fromEntries($$('[data-dial]', ch).map((f) => [f.dataset.dial, ($('input:checked', f) || {}).value]));
@@ -249,7 +249,7 @@
     };
     const show = () => {
       const id = ranked[pick], t = tiers[id], n = +ch.dataset.clicks;
-      nameEl.textContent = `${t.name} · $${t.price}/mo`;
+      nameEl.textContent = t.name; price.textContent = `$${t.price}/mo`; price.hidden = false;
       why.textContent = n < 3 ? `${3 - n} more dial${n === 2 ? '' : 's'} to bring it into focus.` : `${t.fit}. ${t.line}.`;
       ab.hidden = n < 3; cta.href = t.href; cta.dataset.tier = id; cta.removeAttribute('aria-disabled');
       cta.firstChild.textContent = `Choose ${t.name} `;

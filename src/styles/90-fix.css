@@ -27,27 +27,42 @@
 .hdr__logo img{width:126px}
 :root{--hdr-h:68px}
 @media (max-width:760px){.hdr__logo img{width:120px}:root{--hdr-h:62px}}
-/* owner requests (1 Dec 2026): the chooser dials breathe and sit flush. Wide screens and tablets: three columns (the lens
-   sits beside them above 1100px, below them under it) whose names share one height (the knobs line up) and whose options share one height (the rows line up across columns).
-   Phones: each dial is a header row (a small knob beside its name) over a full-width, two-column set of options. */
+/* owner requests (1 Dec 2026): the chooser sits flush and its lens fits. Wide screens and tablets: three columns whose
+   titles share one height (the knobs line up) and whose options share one height (the rows line up); the lens sits
+   beside them above 1100px and below them under it. Phones: each dial is a header row (a small knob beside its title)
+   over a full-width two-column set of options. The lens holds only the result (question, tier, price, 1/2); the reason,
+   the button and the notes sit under it; the lens keeps clear of the panel's sides at every width. */
 .phor__dials{gap:clamp(20px,2.4vw,32px);padding:clamp(8px,2vw,28px)}
 .dial{gap:0}
-.dial__label{margin-bottom:30px}
-.dial__name{min-height:2.7em}
+.dial__label{margin-bottom:30px;font-size:1.05rem}
+.dial__num{width:26px;height:26px;font-size:.85rem}
+.dial__name{min-height:2.7em;text-wrap:balance}
 .dial__label .dial__knob{margin-top:26px}
 .dial__opts{gap:12px;grid-auto-rows:1fr}
 .dial__opt{display:grid}
 .dial__opt span{min-height:58px;padding:10px 16px;line-height:1.3}
 .phor__body{grid-template-columns:1.5fr 1fr;gap:clamp(24px,3.5vw,56px)}
-@media (max-width:1100px){.phor__body{grid-template-columns:1fr}.phor__view{max-width:340px}}
+.phor__side{gap:40px}
+.phor__view{width:min(100% - 48px,380px)}
+.phor__result{gap:8px;padding:12%}
+.phor__tier{font-size:clamp(1.9rem,2.4vw + 1rem,2.8rem)}
+.phor__after .phor__why,.phor__after .phor__extra{margin:0;max-width:34ch}
+.phor__after .phor__why{filter:none}
+@media (max-width:1100px){.phor__body{grid-template-columns:1fr}.phor__view{width:min(100% - 48px,340px)}}
 @media (max-width:600px){
   .phor{padding:14px}
   .phor__dials{grid-template-columns:1fr;gap:28px;padding:6px 2px}
-  .dial__label{flex-direction:row;justify-content:flex-start;gap:14px;margin-bottom:14px;font-size:1.02rem;text-align:left}
+  .dial__label{flex-direction:row;justify-content:flex-start;gap:14px;margin-bottom:14px;font-size:1.3rem;text-align:left}
+  .dial__num{width:32px;height:32px;font-size:1rem}
   .dial__label .dial__knob{order:-1;flex:none;width:68px;margin:10px}
-  .dial__name{min-height:0;justify-content:flex-start}
+  .dial__name{min-height:0;justify-content:flex-start;gap:10px}
   .dial__opts{grid-template-columns:1fr 1fr;gap:10px}
   .dial__opts>.dial__opt:last-child:nth-child(odd){grid-column:1 / -1}
   .dial__opt span{min-height:54px;padding:10px 8px}
+  .phor__side{gap:30px}
+  .phor__view{width:min(100% - 56px,300px)}
+  .phor__rim{inset:-16px}
+  .phor__lens{box-shadow:inset 0 0 0 10px #0b1634,inset 0 0 0 12px rgba(127,211,242,.75),inset 0 0 40px rgba(39,170,225,.35),0 0 0 10px #182b5d,0 0 0 12px rgba(255,255,255,.1),0 24px 48px -20px rgba(0,0,0,.8)}
+  .phor__result{gap:6px;padding:10%}
+  .phor__q{font-size:.72rem;letter-spacing:.1em}
 }
-@media (max-width:400px){.phor__result{padding:12% 8%}}

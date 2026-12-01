@@ -91,13 +91,18 @@ export const chooser = () => {
       <legend class="dial__label"><span class="dial__name"><span class="dial__num">${n + 1}</span>${esc(d.label)}</span><span class="dial__knob" aria-hidden="true"><span class="dial__ticks"></span><span class="dial__needle"></span><span class="dial__cap"></span></span></legend>
       <div class="dial__opts">${d.opts.map(([v, l]) => `<label class="dial__opt"><input type="radio" name="ch-${d.id}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div>
     </fieldset>`).join('')}</div>
-    <div class="phor__view">
-      <div class="phor__lens" aria-hidden="true"><span class="phor__rim"></span><span class="phor__glare"></span></div>
-      <div class="phor__result" data-result aria-live="polite">
-        <p class="phor__q">Better one, or two?</p>
-        <p class="phor__tier" data-tier-name>Answer the three dials</p>
+    <div class="phor__side" data-result aria-live="polite">
+      <div class="phor__view">
+        <div class="phor__lens" aria-hidden="true"><span class="phor__rim"></span><span class="phor__glare"></span></div>
+        <div class="phor__result">
+          <p class="phor__q">Better one, or two?</p>
+          <p class="phor__tier" data-tier-name>Answer the three dials</p>
+          <p class="phor__price" data-tier-price hidden></p>
+          <div class="phor__ab" data-ab hidden><button type="button" class="phor__abbtn is-on" data-pick="0">1</button><button type="button" class="phor__abbtn" data-pick="1">2</button></div>
+        </div>
+      </div>
+      <div class="phor__after">
         <p class="phor__why" data-why>Each answer sharpens the picture.</p>
-        <div class="phor__ab" data-ab hidden><button type="button" class="phor__abbtn is-on" data-pick="0">1</button><button type="button" class="phor__abbtn" data-pick="1">2</button></div>
         <a class="btn btn--primary" href="${esc(fpaHref())}" data-chooser-cta data-cta="chooser" aria-disabled="true">Free Practice Analysis ${icon('arrow')}</a>
         <p class="phor__extra" data-extra hidden></p>
       </div>
