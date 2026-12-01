@@ -20,8 +20,8 @@ node tools/serve.mjs dist 8791                          # local preview
 ```
 
 `src/pages/*.mjs` render `src/content/*` (one source of facts, each with its source) through `src/lib/` into `dist/`.
-CSS (`src/styles/`, layered 01 tokens to 90 fixes) is inlined into every page; `src/scripts/site.js` is the only script
-on most pages, `lens-gl.js` loads after first paint for the hero lens on capable desktops.
+CSS (`src/styles/`, layered 01 tokens to 90 fixes, with `07-light.css` holding the client's light direction) is inlined
+into every page; `src/scripts/site.js` is the only script.
 
 ## Hooks for launch (set in `src/lib/layout.mjs`, `window.VT`)
 
@@ -39,5 +39,5 @@ with `?tier=` preselected; location pages preselect the state.
 ## Imagery
 
 Real client media (logo, team, events, vendor logos) is used as captured. Scenes of practices, labs and doctors at work
-are AI-generated (fal FLUX1.1 [pro] Ultra; hero loop with Kling), marked `data-ai="generated"`, labelled in alt text and in
+are AI-generated (fal FLUX1.1 [pro] Ultra), marked `data-ai="generated"`, labelled in alt text and in
 the footer, and never presented as members or real locations. Provenance: `src/assets/img/gen/PROVENANCE.json`.

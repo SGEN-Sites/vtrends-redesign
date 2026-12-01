@@ -315,21 +315,4 @@
     const o = new IntersectionObserver(([en]) => { if (en.isIntersecting) { o.disconnect(); run(); } }, { threshold: .15 }); o.observe(w);
   });
 
-  /* ---------- hero motion after first paint: WebGL lens (fine pointer) or the video loop ---------- */
-  const heroBg = $('.hero__bg');
-  if (heroBg && !RM) {
-    const conn = navigator.connection || {};
-    const lowPower = conn.saveData || (navigator.deviceMemory && navigator.deviceMemory < 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 4);
-    const later = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 2500 }) : setTimeout(fn, 1200));
-    addEventListener('load', () => later(() => {
-      if (lowPower) return;
-      const canvas = $('[data-gl]', heroBg), img = $('.hero__img', heroBg);
-      if (FINE && canvas && img && innerWidth > 900) {
-        const s = d.createElement('script'); s.src = (VT.base || '/') + 'assets/js/lens-gl.js'; s.defer = true; d.body.appendChild(s);
-        return;
-      }
-      const v = $('[data-hero-video]', heroBg);
-      if (v && innerWidth > 700) { v.src = innerWidth > 1300 ? v.dataset.srcWide : v.dataset.srcNarrow; v.addEventListener('canplay', () => { v.play().then(() => v.classList.add('is-on')).catch(() => {}); }, { once: true }); }
-    }));
-  }
 })();

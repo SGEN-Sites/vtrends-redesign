@@ -1,5 +1,15 @@
 # Brand system: "Into Focus"
 
+## Daylight revision (client direction, 1 Dec 2026)
+The client prefers a light site, like their earlier build. Grounds are white and fog; navy is used solid for the
+form/CTA bands, the footer and the sticky call bar only. The client's diamond photo collage leads the home page,
+larger, built from the three real event photos with a restrained cinematic grade (`tools/grade-events.py`: filmic
+curve, softer saturation, navy-teal shadows); accent diamonds are solid cyan, navy and grey, plus one outline. Inner
+heroes frame their image in a large diamond. No decorative gradient fills, glows or gradient text anywhere; heading
+accents use a deeper brand cyan (#1682B9, 4.3:1). The WebGL hero lens and the hero video loop were retired with the
+dark hero; the Snellen headline and its cursor loupe, focus on scroll, the phoropter, the 3D map and the Compare and
+Our Story effects remain. Light overrides live in `src/styles/07-light.css`.
+
 A premium eye clinic at first light: deep navy rooms, daylight through exam-room glass, clean lens glass with a cyan
 rim, and the moment a soft line snaps sharp. Values live only in `src/styles/01-tokens.css`.
 
