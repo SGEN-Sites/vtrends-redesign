@@ -61,6 +61,8 @@ Every row needs the client's approval before launch.
 - Insurance Billing Remote Support is served over plain http.
 
 ## Imagery and spend
+Dr. Toups' headshot exists on vtrends.us only at 469x313 px, so it was upscaled 4x with AuraSR (super-resolution only,
+no retouching; the white studio ground restored). Please send the original photo file for launch.
 Higgsfield had 0 credits on 1 Dec 2026 (free plan), so all generation ran on fal: FLUX1.1 [pro] Ultra stills,
 BiRefNet cut-outs, Kling 2.1 Pro for the hero loop; USD 3.50 in total. Stills ship at the render's full resolution
 (WebP quality 90-92) with smaller sizes for phones. Known limits, worth a regeneration round if the client picks this

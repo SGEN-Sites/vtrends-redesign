@@ -63,19 +63,58 @@ export default function build() {
   </div>
 </section>`;
 
-  const services = `<section class="band band--fog svcband" id="services">
-  ${floatFrame('svcband__frame', 0.14)}
-  <div class="wrap">
-    ${head({ k: 'Services', h: 'The work, <em>not just the discount.</em>', lede: esc(LIVE.solutionsIntro) })}
-    ${svcGrid(SERVICES)}
-    <p class="svcband__all">${btn('Explore all ten services', '/services/', 'outline', { cta: 'home-services' })}</p>
+  const svcBy = Object.fromEntries(SERVICES.map((x) => [x.slug, x]));
+  const svcHead = head({ k: 'Services', h: 'The work, <em>not just the discount.</em>', lede: esc(LIVE.solutionsIntro) });
+  const svcAll = `<p class="svcband__all">${btn('Explore all ten services', '/services/', 'outline', { cta: 'home-services' })}</p>`;
+  const srcsetOf = (img) => (genInfo(img) || []).filter((x) => x.w <= 1600).map((x) => `${asset('img/gen/' + x.file)} ${x.w}w`).join(', ');
+  const FIN = ['merchant-processing', 'practice-valuation', 'doctor-buy-in-financing', 'practice-sales-acquisition', 'business-insurance', 'bookkeeping-fractional-accounting'];
+  const panel = (slug, k, c = '') => { const x = svcBy[slug]; return `<article class="svc5__p ${c}" data-tilt>
+      <div class="svc5__img">${genImg(x.img, { alt: x.imgAlt, widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
+      <div class="svc5__plate"><p class="svc5__k">${esc(k)}</p><h3 class="svc5__h"><a href="${url('/services/' + slug + '/')}">${esc(x.name)}</a></h3><p class="svc5__p2">${esc(x.short)}</p><span class="svc__more" aria-hidden="true">Learn more ${icon('arrow')}</span></div>
+    </article>`; };
+  const servicesSection = (v) => {
+    if (v === 'a') return `<section class="band band--fog svcband" id="services">
+  <div class="wrap">${svcHead}
+    <div class="svc5">
+      ${panel('insurance-billing-credentialing', 'Insurance', 'svc5__p--ins')}
+      ${panel('vt-lab-solutions', 'Lab', 'svc5__p--lab')}
+      <article class="svc5__p svc5__p--fin">
+        <div class="svc5__img">${genImg('owner-office', { alt: 'Illustration: glasses resting on printed reports beside a laptop in a practice owner’s office', widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
+        <div class="svc5__plate svc5__plate--list"><p class="svc5__k">Financial services</p><h3 class="svc5__h">Your financial future, <em>covered.</em></h3>
+          <ul role="list" class="svc5__links">${FIN.map((f) => `<li><a href="${url('/services/' + f + '/')}">${icon(svcBy[f].icon)}<span>${esc(svcBy[f].nav)}</span>${icon('arrow')}</a></li>`).join('')}</ul></div>
+      </article>
+      ${panel('staff-training', 'Learning', 'svc5__p--train')}
+      ${panel('vendor-savings-analytics', 'Savings', 'svc5__p--save')}
+    </div>
+    ${svcAll}
   </div>
 </section>`;
+    if (v === 'b') return `<section class="band band--fog svcband" id="services">
+  <div class="wrap">${svcHead}
+    <div class="svx" data-svx>
+      <ol class="svx__list" role="list">${SERVICES.map((x, i) => `<li><a class="svx__row${i === 0 ? ' is-on' : ''}" href="${url('/services/' + x.slug + '/')}" data-svx-src="${asset(`img/gen/${x.img}-960.webp`)}" data-svx-srcset="${esc(srcsetOf(x.img))}" data-svx-alt="${esc(x.imgAlt)}" data-svx-name="${esc(x.name)}" data-svx-short="${esc(x.short)}"><img class="svx__thumb" src="${asset(`img/gen/thumbs/${x.img}-240.webp`)}" width="240" height="240" alt="" loading="lazy" decoding="async" data-ai="generated"><span class="svx__txt"><b>${esc(x.name)}</b><small>${esc(x.short)}</small></span>${icon('arrow')}</a></li>`).join('')}</ol>
+      <figure class="svx__view" aria-hidden="true">
+        ${genImg(SERVICES[0].img, { alt: '', widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 0px, 46vw', c: 'svx__img' })}
+        <figcaption class="svx__cap"><b data-svx-name>${esc(SERVICES[0].name)}</b><span data-svx-short>${esc(SERVICES[0].short)}</span></figcaption>
+        <span class="svx__rim"></span>
+      </figure>
+    </div>
+    ${svcAll}
+  </div>
+</section>`;
+    return `<section class="band band--fog svcband" id="services">
+  <div class="wrap">${svcHead}
+    ${svcGrid(SERVICES)}
+    ${svcAll}
+  </div>
+</section>`;
+  };
+  const services = servicesSection('current');
 
   const trust = `<section class="band band--white trust" id="founder">
   <div class="wrap trust__grid">
     <div class="trust__media" data-depth="0.06">
-      <div class="trust__lens">${photo('img/team/michael-toups-480.webp', { alt: 'Dr. Michael Toups, founder and president of Vision Trends', w: 480, h: 480, srcset: `${asset('img/team/michael-toups-240.webp')} 240w, ${asset('img/team/michael-toups-480.webp')} 480w`, sizes: '(max-width: 800px) 70vw, 400px' })}</div>
+      <div class="trust__lens">${photo('img/team/michael-toups-480.webp', { alt: 'Dr. Michael Toups, founder and president of Vision Trends', w: 480, h: 480, srcset: `${asset('img/team/michael-toups-480.webp')} 480w, ${asset('img/team/michael-toups-960.webp')} 960w`, sizes: '(max-width: 800px) 70vw, 400px' })}</div>
       <span class="trust__ring" aria-hidden="true"></span>
     </div>
     <div class="trust__copy">
@@ -159,7 +198,14 @@ export default function build() {
   </div>
 </section>`;
 
-  return [{
+  const optbar = (v) => `<div class="optbar"><div class="wrap optbar__in"><p><b>Layout option ${v.toUpperCase()}</b> for the Services section</p><p class="optbar__links"><a href="#services">Jump to the section</a>${v === 'a' ? `<a href="${url('/options/services-b/')}#services">Option B</a>` : `<a href="${url('/options/services-a/')}#services">Option A</a>`}<a href="${url('/')}#services">Current</a></p></div></div>`;
+  const options = ['a', 'b'].map((v) => ({
+    path: `/options/services-${v}/`, canonicalPath: '/', kind: 'home', og: 'home',
+    title: `Layout Option ${v.toUpperCase()}: Services | Vision Trends`,
+    description: `Review page: layout option ${v.toUpperCase()} for the Services section of the Vision Trends home page, shown in context.`,
+    main: optbar(v) + hero + owners + who + servicesSection(v) + trust + tiers + proof + map + community + partners + faqs + close,
+  }));
+  return [...options, {
     path: '/', kind: 'home', og: 'home', splash: true,
     title: 'Doctor Alliance for Independent Optometrists | Vision Trends',
     description: 'Vision Trends is the doctor alliance for independent optometrists: 100+ vendor partners, insurance billing, a lab you can own a share of. Silver, Gold and Platinum from $249/mo.',

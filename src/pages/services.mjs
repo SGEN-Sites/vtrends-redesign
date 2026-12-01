@@ -42,7 +42,6 @@ export default function build() {
       </div>
     </section>
     <section class="band band--fog svcband">
-      ${floatLens('svcband__lens', 0.2)}
       <div class="wrap">${head({ k: 'All ten', h: 'Every service has <em>its own page.</em>', lede: 'What it is, who it is for, what each tier includes, how it works and the questions owners ask.' })}${svcGrid(SERVICES)}</div>
     </section>
     <section class="band band--white" id="by-tier">

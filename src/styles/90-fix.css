@@ -27,3 +27,15 @@
 .hdr__logo img{width:126px}
 :root{--hdr-h:68px}
 @media (max-width:760px){.hdr__logo img{width:120px}:root{--hdr-h:62px}}
+/* owner request: the chooser dials breathe (labels clear the tick ring, roomier options and columns) */
+.phor__dials{gap:clamp(24px,3.2vw,44px);padding:clamp(20px,2.6vw,36px)}
+.dial{gap:0}
+.dial__label{margin-bottom:26px}
+.dial__knob{margin-bottom:30px}
+.dial__opts{gap:12px}
+.dial__opt span{min-height:50px;padding:10px 16px;line-height:1.3}
+.phor__body{gap:clamp(24px,3.5vw,56px)}
+@media (max-width:900px){.dial{gap:14px 18px}.dial__label{margin-bottom:6px}.dial__knob{margin-bottom:0}}
+/* the dial labels share one height, so the three knobs line up even when a label wraps */
+.dial__label{min-height:2.7em;align-items:center}
+@media (max-width:900px){.dial__label{min-height:0}}

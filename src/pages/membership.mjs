@@ -44,7 +44,6 @@ export default function build() {
       actions: `<div class="ctas"><a class="btn btn--primary" href="#tiers">See the three tiers ${icon('arrowDown')}</a><a class="btn btn--ghost btn--light" href="${SITE.tel}" data-track="call_tap" data-loc="membership-hero">${icon('phone')} Call ${SITE.phone}</a></div>`,
       aside: `<ul class="phero__chips" role="list"><li><b>$249</b> Silver</li><li><b>$499</b> Gold</li><li><b>$749</b> Platinum</li></ul>` })
     + `<section class="band band--white band--sheet tierband" id="tiers">
-      ${floatLens('tierband__lens', 0.2)}
       <div class="wrap">${head({ k: 'We have membership options for every stage of your practice', h: 'Three tiers. <em>Every benefit listed.</em>', lede: 'Each tier’s list is word for word from vtrends.us. Every tier has its own button: it opens the Free Practice Analysis with that tier already picked.', center: true })}${tierCards()}</div>
     </section>
     <section class="band band--fog" id="compare">

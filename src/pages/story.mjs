@@ -16,7 +16,7 @@ const PILLARS = [
 ];
 // the image shown in the exam aperture for each lens click (real photos where they exist)
 const SHOTS = {
-  chair: { html: photo('img/team/michael-toups-480.webp', { alt: 'Dr. Michael Toups', w: 480, h: 480 }) },
+  chair: { html: photo('img/team/michael-toups-960.webp', { alt: 'Dr. Michael Toups', w: 960, h: 960, srcset: `${asset('img/team/michael-toups-480.webp')} 480w, ${asset('img/team/michael-toups-960.webp')} 960w`, sizes: '(max-width: 900px) 62vw, 460px' }) },
   founding: { html: `<img src="${asset('img/brand/vt-logo-720.webp')}" width="720" height="314" alt="The Vision Trends logo" loading="lazy" class="aperture__logo">` },
   cares: { html: genImg('exam-room-window', { alt: 'Illustration: a calm, daylit optometry exam room', widths: [960, 1600], pick: 960, sizes: '480px' }) },
   reach: { html: photo('img/events/event-2-cine-800.webp', { alt: 'A doctor and a vendor partner talking at an exhibit booth', w: 800, h: 450 }) },
