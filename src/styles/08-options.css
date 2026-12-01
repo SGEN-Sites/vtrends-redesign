@@ -27,7 +27,7 @@
 .optbar a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink)}
 
 /* ---------- Services option A: five image panels (Financial lists its six services) ---------- */
-.svc5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(300px,auto));gap:clamp(14px,1.6vw,22px)}
+.svc5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(370px,auto));gap:clamp(14px,1.6vw,22px)}
 .svc5__p{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;border-radius:var(--r-lg);overflow:hidden;background:var(--navy);box-shadow:0 30px 60px -36px rgba(11,24,56,.55)}
 .svc5__p--fin{grid-column:3;grid-row:1 / span 2}
 .svc5__img{position:absolute;inset:0;z-index:-1}
@@ -70,3 +70,20 @@
 .svx__cap span{font-size:.97rem;color:var(--steel)}
 .svx__rim{position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);pointer-events:none}
 @media (max-width:900px){.svx{grid-template-columns:1fr}.svx__view{display:none}.svx__row{background:#fff;box-shadow:inset 0 0 0 1px rgba(21,41,90,.08)}}
+
+/* Services option A, refined: the caption is part of the tile (a solid navy band continuing the photo's tones), the
+   photo keeps most of the tile and its crop is aimed at the subject; nothing floats over the image */
+.svc5__p{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-content:stretch;background:var(--navy)}
+.svc5__img{position:relative;inset:auto;z-index:auto;min-height:230px;overflow:hidden}
+.svc5__img img{position:absolute;inset:0;object-position:var(--op,50% 45%)}
+.svc5__plate{margin:0;padding:18px 22px 20px;border-radius:0;background:var(--navy);box-shadow:none;border-top:2px solid var(--cyan)}
+.svc5__k{color:#8fd0f0}
+.svc5__h,.svc5__h a{color:#fff}
+.svc5__p2{color:var(--on-navy-2);margin-bottom:6px}
+.svc5__plate .svc__more{color:var(--rim)}
+.svc5__p--fin .svc5__img{min-height:300px}
+.svc5__plate--list .svc5__h em{color:#8fd0f0}
+.svc5__links a{color:#fff}
+.svc5__links a:hover{background:rgba(255,255,255,.07)}
+.svc5__links .ico:first-child{background:rgba(39,170,225,.18);color:var(--rim)}
+.svc5__links .ico:last-child{color:var(--rim)}

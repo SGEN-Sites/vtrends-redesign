@@ -68,23 +68,23 @@ export default function build() {
   const svcAll = `<p class="svcband__all">${btn('Explore all ten services', '/services/', 'outline', { cta: 'home-services' })}</p>`;
   const srcsetOf = (img) => (genInfo(img) || []).filter((x) => x.w <= 1600).map((x) => `${asset('img/gen/' + x.file)} ${x.w}w`).join(', ');
   const FIN = ['merchant-processing', 'practice-valuation', 'doctor-buy-in-financing', 'practice-sales-acquisition', 'business-insurance', 'bookkeeping-fractional-accounting'];
-  const panel = (slug, k, c = '') => { const x = svcBy[slug]; return `<article class="svc5__p ${c}" data-tilt>
-      <div class="svc5__img">${genImg(x.img, { alt: x.imgAlt, widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
+  const panel = (slug, k, c = '', op = '50% 45%') => { const x = svcBy[slug]; return `<article class="svc5__p ${c}" data-tilt>
+      <div class="svc5__img" style="--op:${op}">${genImg(x.img, { alt: x.imgAlt, widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
       <div class="svc5__plate"><p class="svc5__k">${esc(k)}</p><h3 class="svc5__h"><a href="${url('/services/' + slug + '/')}">${esc(x.name)}</a></h3><p class="svc5__p2">${esc(x.short)}</p><span class="svc__more" aria-hidden="true">Learn more ${icon('arrow')}</span></div>
     </article>`; };
   const servicesSection = (v) => {
     if (v === 'a') return `<section class="band band--fog svcband" id="services">
   <div class="wrap">${svcHead}
     <div class="svc5">
-      ${panel('insurance-billing-credentialing', 'Insurance', 'svc5__p--ins')}
-      ${panel('vt-lab-solutions', 'Lab', 'svc5__p--lab')}
+      ${panel('insurance-billing-credentialing', 'Insurance', 'svc5__p--ins', '66% 28%')}
+      ${panel('vt-lab-solutions', 'Lab', 'svc5__p--lab', '50% 38%')}
       <article class="svc5__p svc5__p--fin">
-        <div class="svc5__img">${genImg('owner-office', { alt: 'Illustration: glasses resting on printed reports beside a laptop in a practice owner’s office', widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
+        <div class="svc5__img" style="--op:50% 60%">${genImg('practice-exterior', { alt: 'Illustration: an independent optometry practice building at dusk', widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
         <div class="svc5__plate svc5__plate--list"><p class="svc5__k">Financial services</p><h3 class="svc5__h">Your financial future, <em>covered.</em></h3>
           <ul role="list" class="svc5__links">${FIN.map((f) => `<li><a href="${url('/services/' + f + '/')}">${icon(svcBy[f].icon)}<span>${esc(svcBy[f].nav)}</span>${icon('arrow')}</a></li>`).join('')}</ul></div>
       </article>
-      ${panel('staff-training', 'Learning', 'svc5__p--train')}
-      ${panel('vendor-savings-analytics', 'Savings', 'svc5__p--save')}
+      ${panel('staff-training', 'Learning', 'svc5__p--train', '50% 30%')}
+      ${panel('vendor-savings-analytics', 'Savings', 'svc5__p--save', '45% 55%')}
     </div>
     ${svcAll}
   </div>
