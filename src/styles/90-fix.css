@@ -20,3 +20,5 @@
 @media (max-width:900px){.ctas{flex-direction:column;align-items:stretch}.ctas .btn{width:100%}.ctaband .ctas,.closer__grid--slim .ctas{width:100%}}
 /* performance: off-screen bands without seam-crossing art are not rendered until they approach the viewport */
 @supports (content-visibility:auto){.band:not(:has(.float,.vfilter,.exam__aperture,.means__royalty,.faqwrap)){content-visibility:auto;contain-intrinsic-size:auto 900px}}
+/* the state panel sits under the map so it never covers a state (Texas is at the bottom centre) */
+.usmap__panel{position:relative;right:auto;bottom:auto;width:100%;max-width:520px;margin:4px 0 14px}
