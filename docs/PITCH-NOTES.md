@@ -62,4 +62,8 @@ Every row needs the client's approval before launch.
 
 ## Imagery and spend
 Higgsfield had 0 credits on 1 Dec 2026 (free plan), so all generation ran on fal: FLUX1.1 [pro] Ultra stills,
-BiRefNet cut-outs, Kling 2.1 Pro for the hero loop. Spend is logged in the private working folder.
+BiRefNet cut-outs, Kling 2.1 Pro for the hero loop; USD 3.50 in total. Stills ship at the render's full resolution
+(WebP quality 90-92) with smaller sizes for phones. Known limits, worth a regeneration round if the client picks this
+direction: the slit-lamp and front-desk scenes show sharp faces (illustrations, never captioned as members); the
+training scene had two pseudo-text marks painted out; the exam-room chair is an office-style chair; the lens edger is
+stylised; the card terminal reads as a generic handheld; the hero loop (shown on tablets) moves only its light.
