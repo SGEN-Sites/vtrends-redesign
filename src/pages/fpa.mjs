@@ -28,8 +28,7 @@ export default function build() {
     description: 'Book a Free Practice Analysis for your independent optometry practice. Two short steps; we show you the areas where Vision Trends can make instant impacts.',
     crumbs: [['Free Practice Analysis', '/free-practice-analysis/']],
     schema: [faqLd(FAQ_FPA), { '@type': 'Service', name: 'Free Practice Analysis', provider: { '@id': SITE.origin + '/#org' }, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }, areaServed: { '@type': 'Country', name: 'United States' } }],
-    main: `<section class="phero phero--navy phero--fpa" data-hero>
-      <div class="phero__bg">${'<span class="phero__scrim"></span><span class="phero__beam"></span>'}</div>
+    main: `<section class="phero phero--fpa" data-hero>
       <div class="wrap phero__in">
         <nav class="crumbs" aria-label="Breadcrumb"><ol role="list"><li><a href="${url('/')}">Home</a></li><li aria-current="page">Free Practice Analysis</li></ol></nav>
         <div class="fpa-layout">
@@ -37,7 +36,7 @@ export default function build() {
             <p class="kicker">Free Practice Analysis</p>
             <h1 class="h1">A Free Practice Analysis Can Make <em>All the Difference</em></h1>
             <p class="lede">${esc(LIVE.fpaP)}</p>
-            <ul class="ticks ticks--light" role="list"><li>${icon('check')}<span>Two short steps, about two minutes</span></li><li>${icon('check')}<span>No cost and no obligation</span></li><li>${icon('check')}<span>A real person from our office in The Woodlands calls you</span></li></ul>
+            <ul class="ticks" role="list"><li>${icon('check')}<span>Two short steps, about two minutes</span></li><li>${icon('check')}<span>No cost and no obligation</span></li><li>${icon('check')}<span>A real person from our office in The Woodlands calls you</span></li></ul>
             <p class="fpa-layout__call">Rather talk now? <a href="${SITE.tel}" data-track="call_tap" data-loc="fpa-hero">${icon('phone')} ${SITE.phone}</a></p>
           </div>
           ${fpaForm({ id: 'start' })}
@@ -51,8 +50,8 @@ export default function build() {
     <section class="band band--fog band--sheet">
       <div class="wrap">${head({ k: 'Why trust it', h: 'Built by <em>practice owners.</em>', lede: 'Founded in 2007 by two optometrists. 360 practice offices in 32 states in 2023. No franchise royalties, no brand requirements.' })}${statRow(['founded', 'offices', 'vendors', 'royalty'])}</div>
     </section>
-    <section class="band band--navy">
-      <div class="wrap svcproof__grid">${head({ k: 'Proof', h: 'What kept <em>them.</em>', light: true })}${storyCard(STORIES[1])}</div>
+    <section class="band band--fog">
+      <div class="wrap svcproof__grid">${head({ k: 'Proof', h: 'What kept <em>them.</em>' })}${storyCard(STORIES[1])}</div>
     </section>
     <section class="band band--white">
       <div class="wrap faqwrap">${head({ k: 'Questions', h: 'Before you <em>ask.</em>' })}${faq(FAQ_FPA, { id: 'fpa-faq' })}
@@ -70,7 +69,7 @@ export default function build() {
         <p class="kicker">Request received</p>
         <h1 class="h1" data-thanks-h>Thank you. <em>Your practice is coming into focus.</em></h1>
         <p class="lede" data-thanks-p>A member of the Vision Trends team will call you at the time you picked. ${confirm('response time')}</p>
-        <div class="ctas"><a class="btn btn--primary" href="${SITE.tel}" data-track="call_tap" data-loc="thanks">${icon('phone')} Call now: ${SITE.phone}</a><a class="btn btn--ghost btn--light" href="${asset('vision-trends.vcf')}" download>${icon('user')} Save our contact card</a><span data-booking-slot data-label="Pick a time"></span></div>
+        <div class="ctas"><a class="btn btn--primary" href="${SITE.tel}" data-track="call_tap" data-loc="thanks">${icon('phone')} Call now: ${SITE.phone}</a><a class="btn btn--ghost" href="${asset('vision-trends.vcf')}" download>${icon('user')} Save our contact card</a><span data-booking-slot data-label="Pick a time"></span></div>
       </div>
     </section>
     <section class="band band--white">

@@ -125,6 +125,10 @@
     }
   }
 
+  /* ---------- the diamond collage comes into focus tile by tile (after the splash, if any) ---------- */
+  const col = $('[data-collage]');
+  if (col) { if (RM) col.classList.add('is-in'); else setTimeout(() => col.classList.add('is-in'), html.classList.contains('splash-on') ? 950 : 120); }
+
   /* ---------- tilt, glint, light sweep ---------- */
   $$('[data-sweep]').forEach((el) => { const s = d.createElement('span'); s.className = 'fx-sweep'; s.setAttribute('aria-hidden', 'true'); el.appendChild(s); });
   if (FINE && !RM) $$('[data-tilt]').forEach((el) => {

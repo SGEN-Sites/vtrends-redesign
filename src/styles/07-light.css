@@ -1,0 +1,208 @@
+/* ==========================================================================
+   DAYLIGHT (client direction, 1 Dec 2026): the site stays light like their earlier build, the diamond photo collage
+   leads the home page (bigger), photos carry a cinematic grade, and there are no decorative gradient fills.
+   Navy is kept, solid, for the form/CTA bands, the footer and the sticky call bar.
+   ========================================================================== */
+:root{--accent-text:#1682b9}           /* heading accent: deeper brand cyan, 4.3:1 on white */
+
+/* ---------- headings, kickers, ledes, links on light grounds ---------- */
+h1 em,h2 em,.h1 em,.h2 em,.hero h1 em,.phero h1 em,.lhero h1 em,.band--fog .h2 em,.band--white .h2 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--accent-text)}
+.band--navy h1 em,.band--navy h2 em,.band--navy .h2 em,.sec-head--light em,.ftr em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#8fd0f0}
+.hero .kicker,.phero .kicker,.lhero .kicker{color:var(--ink)}
+.hero .lede,.phero .lede,.lhero .lede{color:var(--steel)}
+.phero .confirm,.lhero .confirm,.hero .confirm,.lensglass .confirm{color:#7a4b00;background:#fff4d6;border-color:#d49b1f}
+.phero .cite,.lensglass .cite{color:var(--steel)}
+.btn--ghost.btn--light{color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(21,41,90,.28)}
+.btn--ghost.btn--light:hover{background:rgba(21,41,90,.06);color:var(--navy)}
+.band--navy .btn--ghost,.ftr .btn--ghost,.band--navy .btn--ghost.btn--light,.ftr .btn--ghost.btn--light{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.42)}
+.band--navy .btn--ghost:hover,.ftr .btn--ghost:hover{background:rgba(255,255,255,.09);color:#fff}
+.btn::after{display:none}
+.phero .light,.lhero .light,.band--fog .light,.band--white .light,.band--fog .small{color:var(--steel)}
+.phero .ticks--light li{color:var(--text)}
+.phero .ticks--light .ico{background:rgba(39,170,225,.14);color:var(--ink)}
+.crumbs ol{color:var(--steel)}
+.crumbs a{color:var(--ink)}
+.crumbs a:hover{color:var(--navy)}
+.crumbs [aria-current]{color:var(--navy);font-weight:600}
+
+/* ---------- bands: solid navy, no glows; light grounds stay calm ---------- */
+.band--navy{background:var(--navy);animation:none}
+.band--navy::before{display:none}
+.band--fog{background:var(--fog)}
+.eyediv{display:none}
+
+/* ---------- cards: clear lens cards everywhere; the navy card is solid ---------- */
+.lensglass{background:#fff;color:var(--text);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(21,41,90,.1),0 26px 50px -30px rgba(11,24,56,.35)}
+.lensglass::before,.lensglass::after{display:none}
+.lensglass--navy{background:var(--navy);color:#fff;box-shadow:0 30px 60px -34px rgba(11,24,56,.6)}
+.lensglass--navy .cite,.lensglass--navy figcaption{color:var(--on-navy-2)}
+.mega__aside{background:var(--navy)}
+
+/* ---------- home hero: the Snellen headline beside the diamond collage ---------- */
+.hero{background:#fff;color:var(--text);overflow:visible;isolation:auto;min-height:0;padding-block:clamp(40px,5vw,72px) clamp(56px,6vw,88px)}
+.hero__in{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:clamp(20px,4vw,56px);align-items:center}
+.snellen{color:var(--navy)}
+.snellen__l:nth-child(3){background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--accent-text)}
+.snellen__l::after{color:var(--steel)}
+.snellen__l::before{background:rgba(77,90,117,.45)}
+.hero__chips li{color:var(--navy);background:var(--fog);box-shadow:inset 0 0 0 1px rgba(21,41,90,.08);-webkit-backdrop-filter:none;backdrop-filter:none}
+.hero__chips .ico{color:var(--accent-text)}
+.hero__down{color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(21,41,90,.25)}
+.snellen__loupe{background:#fff;box-shadow:inset 0 0 0 1px rgba(21,41,90,.12),0 0 0 6px #fff,0 0 0 7.5px var(--cyan),0 22px 44px -12px rgba(11,24,56,.45)}
+.snellen__loupe::after{background:linear-gradient(140deg,rgba(255,255,255,.7),transparent 40%);opacity:.5}
+
+/* the diamond collage (the client's own motif, bigger): real event photos + solid accent diamonds */
+.collage{position:relative;z-index:3;width:min(100%,700px);margin-inline:auto;aspect-ratio:766/830}
+.dia{position:absolute;left:var(--x);top:var(--y);width:calc(var(--d) * .7071);aspect-ratio:1;margin:0;border-radius:18%;transform:translate(-50%,-50%) rotate(45deg)}
+.dia--img{overflow:hidden;background:#dfe6f0;box-shadow:0 34px 60px -30px rgba(11,24,56,.55),0 0 0 1px rgba(255,255,255,.6)}
+.dia--img img{position:absolute;left:50%;top:50%;width:142%;height:142%;max-width:none;object-fit:cover;object-position:var(--op,50% 50%);transform:translate(-50%,-50%) rotate(-45deg) scale(var(--zoom,1.04));transition:transform 1.4s var(--ease)}
+.dia--img:hover img{--zoom:1.1}
+.dia--cyan{background:var(--cyan);box-shadow:0 22px 36px -20px rgba(22,130,185,.7)}
+.dia--navy{background:var(--navy);box-shadow:0 22px 36px -20px rgba(11,24,56,.7)}
+.dia--grey{background:#e7eaef}
+.dia--line{box-shadow:inset 0 0 0 2px #a9d8ef}
+html.js .collage:not(.is-in) .dia{opacity:0;filter:blur(10px);scale:.84}
+.collage .dia{transition:opacity .9s var(--ease),filter 1s var(--ease),scale 1.1s var(--spring),translate .2s linear;transition-delay:calc(var(--i,0) * 110ms)}
+@media (max-width:1000px){.hero__in{grid-template-columns:1fr}.collage{width:min(100%,560px);margin-top:10px}}
+@media (max-width:700px){.hero{padding-top:28px}.collage{width:min(100%,480px);margin-inline:auto}}
+
+/* ---------- inner-page heroes: light, the image in a large diamond with accent diamonds ---------- */
+.phero{background:var(--fog);color:var(--text)}
+.phero__scrim,.phero__beam{display:none}
+.phero__grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}
+.phero__grid--solo{grid-template-columns:minmax(0,1fr)}
+.phero__media{position:relative;width:min(100%,520px);aspect-ratio:1;margin-inline:auto}
+.phero__media .dia--hero{--d:100%}
+.phero__proof{margin-top:22px;max-width:360px}
+.phero__proof .stat{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(21,41,90,.1),var(--sh-1)}
+.phero .stat__n{color:var(--navy)}
+.phero .stat__t{color:var(--text)}
+.phero__chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.phero__chips li{background:#fff;box-shadow:inset 0 0 0 1px rgba(21,41,90,.1);color:var(--steel)}
+.phero__chips b{color:var(--navy)}
+.thanks,.nf{background:var(--fog)}
+.nf__chart{color:var(--navy)}
+.thanks .lede a{color:var(--ink)}
+@media (max-width:900px){.phero__grid{grid-template-columns:1fr}.phero__media{width:min(86%,400px);margin-top:8px}}
+
+/* ---------- location heroes ---------- */
+.lhero{background:var(--fog);color:var(--text)}
+.lhero__grid{background-image:linear-gradient(rgba(21,41,90,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(21,41,90,.06) 1px,transparent 1px)}
+.lhero__beam{display:none}
+.lhero__fresh{color:var(--steel)}
+.lhero__fresh .ico{color:var(--accent-text)}
+.sart__x3{fill:#9fb0cf}.sart__x2{fill:#b7c4dc}.sart__x1{fill:#ced8e9}
+.sart__top{fill:var(--navy);stroke:var(--cyan);stroke-width:1.6;filter:drop-shadow(0 18px 24px rgba(11,24,56,.3))}
+.sart__pin text{fill:var(--navy);stroke:#fff}
+.finder{color:var(--text)}
+.finder select{background:var(--fog);box-shadow:inset 0 0 0 1px rgba(21,41,90,.12)}
+.finder__note{color:var(--steel)}
+
+/* ---------- services ---------- */
+.svc{background:#fff;color:var(--text);box-shadow:inset 0 0 0 1px rgba(21,41,90,.09),0 24px 48px -34px rgba(11,24,56,.45)}
+.svc:hover{box-shadow:inset 0 0 0 1.5px rgba(39,170,225,.6),0 0 0 4px rgba(39,170,225,.1),0 30px 56px -34px rgba(11,24,56,.5)}
+.svc__img::after{display:none}
+.svc--big .svc__body{margin-top:0}
+.svc__ico{background:var(--navy);box-shadow:0 0 0 4px rgba(39,170,225,.14);color:#fff}
+.svc__h a{color:var(--navy)}
+.svc__p{color:var(--steel)}
+.svc__more{color:var(--accent-text)}
+
+/* ---------- tiers: white cards, Gold solid navy ---------- */
+.tier{background:#fff;color:var(--text);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px rgba(21,41,90,.1),0 30px 60px -36px rgba(11,24,56,.45)}
+.tier__per{color:var(--steel)}
+.tier__fit{color:var(--navy)}
+.tier__line{color:var(--steel)}
+.tier__list{border-top-color:var(--line)}
+.tier__list li{color:var(--text)}
+.tier__list .ico{color:var(--accent-text)}
+.tier--feat{background:var(--navy);color:#fff;box-shadow:0 0 0 1.5px var(--cyan),0 40px 80px -36px rgba(11,24,56,.7)}
+.tier--feat .tier__per,.tier--feat .tier__line{color:var(--on-navy-2)}
+.tier--feat .tier__fit,.tier--feat .tier__list li{color:var(--on-navy)}
+.tier--feat .tier__list{border-top-color:rgba(255,255,255,.14)}
+.tier--feat .tier__list .ico{color:var(--rim)}
+.tier .btn--glass{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(21,41,90,.22)}
+.tier .btn--glass:hover{box-shadow:inset 0 0 0 1.5px var(--cyan),0 0 0 4px rgba(39,170,225,.12)}
+.tiers__more{color:var(--steel)}
+.tiers__more a{color:var(--ink)}
+
+/* ---------- the phoropter: a solid navy instrument on a light page ---------- */
+.phor{background:var(--navy);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 40px 80px -40px rgba(11,24,56,.65)}
+.band--fog .phor,.band--white .phor{box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 40px 80px -40px rgba(11,24,56,.6)}
+
+/* ---------- stories, team, events, podcast on light grounds ---------- */
+.story__face{background:var(--navy)}
+.team__n{color:var(--navy)}
+.team__r,.team__note{color:var(--steel)}
+.team__lens{box-shadow:0 0 0 4px #fff,0 0 0 6px var(--cyan),0 24px 40px -22px rgba(11,24,56,.5)}
+.ep__art,.ep-hero__art{background:var(--navy)}
+.vid{color:var(--navy)}
+.vid small{color:var(--steel)}
+.vid>.ico:last-of-type{color:var(--accent-text)}
+
+/* ---------- the map of independents, light ---------- */
+.usmap__svg svg{filter:drop-shadow(0 1px 0 #c5d1e4) drop-shadow(0 2px 0 #bac8de) drop-shadow(0 3px 0 #afbfd8) drop-shadow(0 4px 0 #a4b6d1) drop-shadow(0 24px 28px rgba(11,24,56,.18))}
+.usmap .st{fill:#dbe4f1;stroke:#fff;stroke-width:.9}
+.usmap .st:hover,.usmap .st:focus-visible{fill:#bccbe5}
+.usmap .st.is-home{fill:var(--cyan);stroke:#fff;stroke-width:1.4;filter:none}
+.usmap .st.is-sel{fill:#9fb3d6}
+.usmap__sheen{display:none}
+.usmap .pin circle.dot{fill:var(--navy);stroke:#fff}
+.usmap .pin circle.pulse{stroke:var(--navy)}
+.usmap .pin text{fill:var(--navy);stroke:#fff}
+.usmap__legend{color:var(--steel)}
+.usmap__key--home{background:var(--cyan);box-shadow:none}
+.usmap__key--member{background:#bccbe5;box-shadow:none}
+.usmap__panel .kicker{color:var(--ink)}
+.usmap__panel p{color:var(--steel)}
+.usmap__x{background:var(--fog);color:var(--navy)}
+
+/* ---------- forms: a white card wherever they sit ---------- */
+.fpa{color:var(--text)}
+.fpa__title,.fpa__legend{color:var(--navy)}
+.fpa__count{color:var(--steel)}
+.fpa__bar{background:#e4ebf5}
+.fpa__bar span{background:var(--cyan)}
+.fpa .fld label,.fpa .chips legend{color:var(--text)}
+.fpa .fld__err{color:#b3261e}
+.chip span{background:var(--fog);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(21,41,90,.12)}
+.chip input:checked+span{background:var(--navy);color:#fff}
+.fpa__nav .btn--ghost{color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(21,41,90,.28)}
+.fpa__note{color:var(--steel)}
+.fpa__note .ico{color:var(--accent-text)}
+.fpa__note a{color:var(--ink)}
+.form__preview{color:var(--steel)}
+.fpa-layout__call{color:var(--steel)}
+.fpa-layout__call a{color:var(--navy)}
+
+/* ---------- page blocks that sat on navy before ---------- */
+.exam__step{border-left-color:var(--line)}
+.exam__when{color:var(--navy)}
+.exam__step h3{color:var(--navy)}
+.exam__step p{color:var(--steel)}
+.aperture{box-shadow:0 0 0 12px #fff,0 0 0 14px var(--cyan),0 50px 90px -40px rgba(11,24,56,.55)}
+.openlist__i p{color:var(--steel)}
+.openlist__i a{color:var(--ink)}
+.openlist__n{background:rgba(39,170,225,.14);color:var(--ink)}
+.reimb__t,.reimb__v{color:var(--navy)}
+.reimb__v small{color:var(--steel)}
+.reimb__bar{background:#e4ebf5;box-shadow:none}
+.reimb__bar span{background:var(--cyan);box-shadow:none}
+.tmpl__i{background:#fff;color:var(--text);box-shadow:inset 0 0 0 1px rgba(21,41,90,.1)}
+.tmpl__i span{color:var(--accent-text)}
+.multi__note p{color:var(--text)}
+.ctaband{background:#fff}
+
+/* ---------- chrome: solid, no glows ---------- */
+.ftr{background:#0c1a3e}
+.ftr__giant{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:rgba(255,255,255,.07);animation:none}
+html.splash-on .splash{background:#fff}
+.sbar__in{background:#0f2149;-webkit-backdrop-filter:none;backdrop-filter:none}
+.fx-glint{opacity:0!important}
+
+/* Snellen chart in the narrower light-hero column: smaller steps, lines never wrap on desktop */
+.hero .snellen{--snel:clamp(2.6rem,5.1vw,5.6rem)}
+.hero .snellen__l:nth-child(3){letter-spacing:.1em}
+@media (min-width:701px){.hero .snellen__l{white-space:nowrap}}
+.phero__aside{justify-content:flex-start}
+@media (prefers-reduced-motion:reduce){html.js .collage:not(.is-in) .dia{opacity:1;filter:none;scale:1}}

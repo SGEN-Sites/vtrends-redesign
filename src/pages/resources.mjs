@@ -24,14 +24,14 @@ export default function build() {
     crumbs: [['Resources', '/resources/']],
     schema: [{ '@type': 'PodcastSeries', name: PODCAST.name, url: SITE.podcastHome, author: { '@id': SITE.origin + '/#org' } }],
     main: pageHero({ k: 'Resources', h: 'Practice management, <em>in focus.</em>', lede: 'The No Fear, No Limits podcast, the Pulse On Your Practice video series and press about Vision Trends, gathered in one place.', crumbsList: [['Resources', '/resources/']], img: 'trial-lens-kit', imgAlt: 'Illustration: an open trial lens kit with rows of round lenses', ratio: 4 / 3,
-      actions: `<div class="ctas"><a class="btn btn--primary" href="#podcast">${icon('mic')} The podcast</a><a class="btn btn--ghost btn--light" href="#pulse">${icon('play')} Pulse On Your Practice</a></div>` })
+      actions: `<div class="ctas"><a class="btn btn--primary" href="#podcast">${icon('mic')} The podcast</a><a class="btn btn--ghost" href="#pulse">${icon('play')} Pulse On Your Practice</a></div>` })
     + `<section class="band band--white" id="podcast"><div class="wrap">
       ${head({ k: 'Podcast', h: 'No Fear, <em>No Limits.</em>', lede: `Hosted by ${esc(PODCAST.host)}, introduced on the show as ${esc(PODCAST.hostRole)}. ${eps.length} episodes so far.` })}
       <div class="eps">${eps.map((e) => episodeCard(e, { feature: e.founders })).join('')}</div>
       <p class="small">${ext(SITE.podcastHome, 'Subscribe on Podbean')} · Transcripts ${confirm('none are published yet')}</p>
     </div></section>
-    <section class="band band--navy band--sheet" id="pulse"><div class="wrap">
-      ${head({ k: 'Video', h: 'Pulse On <em>Your Practice.</em>', lede: `Vision Trends’ video series on Vimeo: ${allVids.length} videos since ${allVids.length ? new Date(allVids[allVids.length - 1].date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : ''}. The old site linked it as a “blog”; here it is called what it is. The newest nine:`, light: true })}
+    <section class="band band--fog band--sheet" id="pulse"><div class="wrap">
+      ${head({ k: 'Video', h: 'Pulse On <em>Your Practice.</em>', lede: `Vision Trends’ video series on Vimeo: ${allVids.length} videos since ${allVids.length ? new Date(allVids[allVids.length - 1].date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : ''}. The old site linked it as a “blog”; here it is called what it is. The newest nine:` })}
       ${videos.length ? `<div class="vids">${videos.map((v) => `<a class="vid lensglass" href="${esc(v.url)}" target="_blank" rel="noopener" data-track="video_play" data-video-title="${esc(v.title)}">${icon('play')}<span><b>${esc(v.title)}</b>${v.date ? `<small>${esc(v.date)}${v.duration ? ' · ' + esc(v.duration) : ''}</small>` : ''}</span>${icon('arrow-ne')}<span class="sr-only"> (opens Vimeo in a new tab)</span></a>`).join('')}</div>` : ''}
       <p>${ext(SITE.pulse, `All ${allVids.length || ''} videos on Vimeo`, 'btn btn--primary')}</p>
       ${videos.length ? '' : `<p class="small light">${confirm('episode list and summaries to host on this page')}</p>`}

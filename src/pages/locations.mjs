@@ -78,7 +78,7 @@ function placePage(pl) {
           <p class="kicker">${icon('pin')} ${pl.level === 'state' ? 'State page' : pl.level === 'county' ? 'County page' : 'City page'} · ${esc(name)}</p>
           <h1 class="h1">Practice management for independent optometrists in <em>${esc(name)}.</em></h1>
           <p class="lede">${esc(pl.intro)} Vision Trends is the doctor alliance for independent optometrists: vendor savings, insurance billing, a lab members can own a share of, and the people to help.</p>
-          <div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ state: st.abbr }))}" data-cta="loc-hero">Book a Free Practice Analysis ${icon('arrow')}</a><a class="btn btn--ghost btn--light" href="${url('/contact/')}" data-cta="loc-talk">Let’s talk ${icon('arrow')}</a></div>
+          <div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ state: st.abbr }))}" data-cta="loc-hero">Book a Free Practice Analysis ${icon('arrow')}</a><a class="btn btn--ghost" href="${url('/contact/')}" data-cta="loc-talk">Let’s talk ${icon('arrow')}</a></div>
           <p class="lhero__fresh">${icon('calendar')} Figures refreshed ${longDate(pl.refreshed)}</p>
         </div>
         ${stateArt(st.abbr, pins)}
@@ -91,8 +91,8 @@ function placePage(pl) {
   <section class="band band--fog band--sheet" id="getting-paid">
     <div class="wrap">${head({ k: 'Getting paid in ' + esc(st.name), h: 'Who pays, who enrols, <em>who licenses.</em>', lede: `The programs every ${esc(st.name)} optometry practice deals with, and where Vision Trends helps.` })}${programs(st)}</div>
   </section>
-  <section class="band band--navy" id="services">
-    <div class="wrap">${head({ k: 'What we do in ' + esc(pl.name), h: 'Ten services, <em>one alliance.</em>', lede: `The same services Vision Trends offers every member, available to practices in ${esc(name)}.`, light: true })}${svcGrid(SERVICES, [])}</div>
+  <section class="band band--fog" id="services">
+    <div class="wrap">${head({ k: 'What we do in ' + esc(pl.name), h: 'Ten services, <em>one alliance.</em>', lede: `The same services Vision Trends offers every member, available to practices in ${esc(name)}.` })}${svcGrid(SERVICES, [])}</div>
   </section>
   <section class="band band--white" id="story">
     <div class="wrap lstory">
@@ -100,8 +100,8 @@ function placePage(pl) {
       ${storyCard(STORIES[0])}
     </div>
   </section>
-  <section class="band band--navy band--sheet" id="membership">
-    <div class="wrap">${head({ k: 'Membership levels', h: 'The same prices <em>everywhere.</em>', lede: 'From one source: the tiers on vtrends.us.', light: true, center: true })}${tierCards({ compact: true })}</div>
+  <section class="band band--white band--sheet" id="membership">
+    <div class="wrap">${head({ k: 'Membership levels', h: 'The same prices <em>everywhere.</em>', lede: 'From one source: the tiers on vtrends.us.', center: true })}${tierCards({ compact: true })}</div>
   </section>
   <section class="band band--white" id="how">
     <div class="wrap">${head({ k: 'How it works', h: 'Three steps <em>from here.</em>' })}${steps([{ t: 'Book the analysis', d: 'A Free Practice Analysis shows where we can make instant impacts.' }, { t: 'Pick a level', d: 'Silver, Gold or Platinum, or the cold-start and multi-location levels.' }, { t: 'Use the programs', d: 'Vendor savings, billing, the lab, training and the financial services.' }])}</div>
@@ -157,8 +157,8 @@ export default function build() {
       <div class="wrap">${head({ k: 'Live now', h: 'Texas, <em>down to the city.</em>', lede: 'The first pages of the location system: one state, one county and one city, each with its data block filled.' })}
       <div class="lcards">${live.map((p) => `<a class="lcard lenscard" href="${url(p.path)}" data-tilt data-sweep><p class="kicker">${p.level === 'state' ? 'State' : p.level === 'county' ? 'County' : 'City'}</p><h3>${esc(placeName(p))}</h3><ul role="list">${p.figures.slice(0, 2).map((f) => `<li><b>${fmt(f.n)}</b> ${esc(f.label)}</li>`).join('')}</ul><span class="svc__more">Open the page ${icon('arrow')}</span></a>`).join('')}</div></div>
     </section>
-    <section class="band band--navy band--sheet" id="system">
-      <div class="wrap">${head({ k: 'How the location system works', h: `${fmt(NATIONAL.plan.states + NATIONAL.plan.counties + NATIONAL.plan.cities)} pages, <em>none of them thin.</em>`, lede: `${NATIONAL.plan.states} state, ${fmt(NATIONAL.plan.counties)} county and ${fmt(NATIONAL.plan.cities)} city pages in the first count: ${esc(NATIONAL.plan.rule)}. Each page is generated from data and goes live only when its local data block fills, so none are doorway pages.`, light: true })}
+    <section class="band band--fog band--sheet" id="system">
+      <div class="wrap">${head({ k: 'How the location system works', h: `${fmt(NATIONAL.plan.states + NATIONAL.plan.counties + NATIONAL.plan.cities)} pages, <em>none of them thin.</em>`, lede: `${NATIONAL.plan.states} state, ${fmt(NATIONAL.plan.counties)} county and ${fmt(NATIONAL.plan.cities)} city pages in the first count: ${esc(NATIONAL.plan.rule)}. Each page is generated from data and goes live only when its local data block fills, so none are doorway pages.` })}
       <ol class="tmpl" role="list">${TEMPLATE_SECTIONS.map((s, i) => `<li class="tmpl__i" data-focus style="--i:${i}"><span>${String(i + 1).padStart(2, '0')}</span>${esc(s)}</li>`).join('')}</ol></div>
     </section>
     <section class="band band--white"><div class="wrap"><div class="ctaband lenscard">${head({ k: 'One next step', h: 'Wherever your practice is.', lede: esc(LIVE.fpaP) })}${ctaPair('dir-close')}</div></div></section>`,

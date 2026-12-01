@@ -45,8 +45,8 @@ export default function build() {
       ${(data.excluded || []).length ? `<details class="cmp__ex"><summary>Alliances we checked but could not source (${data.excluded.length})</summary><ul role="list">${data.excluded.map((x) => `<li><b>${esc(x.alliance)}</b>: ${esc(x.reason)}</li>`).join('')}</ul></details>` : ''}
       </div>
     </section>
-    <section class="band band--navy band--sheet">
-      <div class="wrap svcproof__grid">${head({ k: 'What ownership changes', h: 'You are your own doctor <em>and an entrepreneur.</em>', lede: `${esc(LIVE.noRoyalty)} ${esc(LIVE.ownDoctor)}`, light: true })}${storyCard(STORIES[2])}</div>
+    <section class="band band--fog band--sheet">
+      <div class="wrap svcproof__grid">${head({ k: 'What ownership changes', h: 'You are your own doctor <em>and an entrepreneur.</em>', lede: `${esc(LIVE.noRoyalty)} ${esc(LIVE.ownDoctor)}` })}${storyCard(STORIES[2])}</div>
     </section>
     <section class="band band--white"><div class="wrap faqwrap">${head({ k: 'Questions', h: 'About <em>this comparison.</em>' })}${faq(FAQ_CMP, { id: 'cmp-faq' })}
     <div class="ctaband lenscard">${head({ k: 'One next step', h: 'See what independence <em>is worth to you.</em>', lede: esc(LIVE.fpaP) })}${ctaPair('compare-close')}</div></div></section>`,

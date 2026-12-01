@@ -19,8 +19,8 @@ const SHOTS = {
   chair: { html: photo('img/team/michael-toups-480.webp', { alt: 'Dr. Michael Toups', w: 480, h: 480 }) },
   founding: { html: `<img src="${asset('img/brand/vt-logo-720.webp')}" width="720" height="314" alt="The Vision Trends logo" loading="lazy" class="aperture__logo">` },
   cares: { html: genImg('exam-room-window', { alt: 'Illustration: a calm, daylit optometry exam room', widths: [960, 1600], pick: 960, sizes: '480px' }) },
-  reach: { html: photo('img/events/event-2-800.webp', { alt: 'A doctor and a vendor partner talking at an exhibit booth', w: 800, h: 450 }) },
-  today: { html: photo('img/events/event-3-800.webp', { alt: 'Doctors talking with a vendor at an exhibit hall booth', w: 800, h: 450 }) },
+  reach: { html: photo('img/events/event-2-cine-800.webp', { alt: 'A doctor and a vendor partner talking at an exhibit booth', w: 800, h: 450 }) },
+  today: { html: photo('img/events/event-3-cine-800.webp', { alt: 'Doctors talking with a vendor at an exhibit hall booth', w: 800, h: 450 }) },
 };
 
 export default function build() {
@@ -28,8 +28,8 @@ export default function build() {
   const founders = PODCAST.episodes.find((e) => e.founders);
 
   // ---------------- Our Story ----------------
-  const exam = `<section class="band band--navy exam" id="timeline">
-    <div class="wrap">${head({ k: 'Our story as an eye exam', h: 'Five lens clicks. <em>Each one sharper.</em>', lede: 'Scroll through the history the way a patient reads a chart: every click brings the picture closer to focus.', light: true })}
+  const exam = `<section class="band band--fog exam" id="timeline">
+    <div class="wrap">${head({ k: 'Our story as an eye exam', h: 'Five lens clicks. <em>Each one sharper.</em>', lede: 'Scroll through the history the way a patient reads a chart: every click brings the picture closer to focus.' })}
     <div class="exam__grid">
       <div class="exam__aperture" aria-hidden="true"><div class="aperture" data-aperture>${TIMELINE.map((t, i) => `<div class="aperture__shot${i === 0 ? ' is-on' : ''}" data-shot="${t.id}" style="--blur:${t.blur}px">${SHOTS[t.id].html}</div>`).join('')}<span class="aperture__rim"></span><span class="aperture__ticks"></span><span class="aperture__read" data-aperture-read>Lens 1</span></div></div>
       <ol class="exam__steps" role="list">${TIMELINE.map((t, i) => `<li class="exam__step" data-exam-step="${t.id}" data-focus><p class="exam__when"><span class="exam__lens">Lens ${i + 1}</span>${esc(t.when)}</p><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p>${t.id === 'founding' ? `<p class="exam__src">${cite(SRC.vm)}</p>` : ''}${t.id === 'today' ? `<p><a class="link" href="${url('/compare/')}">Who owns your alliance? ${icon('arrow')}</a></p>` : ''}</li>`).join('')}</ol>
@@ -41,7 +41,7 @@ export default function build() {
     title: 'Our Story | Vision Trends',
     description: 'Vision Trends was founded in 2007 by Dr. Michael Toups and Dr. Douglas Inns to protect the success of independent optometry. Built from the owner’s chair in The Woodlands, Texas.',
     crumbs: [['Our Story', '/our-story/']],
-    main: pageHero({ k: 'Our Story', h: 'Built from <em>the owner’s chair.</em>', lede: esc(LIVE.aboutP1), crumbsList: [['Our Story', '/our-story/']], photoHtml: photo('img/events/event-1-1440.webp', { alt: 'Doctors and guests talking at an evening event', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-1-800.webp')} 800w, ${asset('img/events/event-1-1440.webp')} 1440w`, sizes: '100vw' }) })
+    main: pageHero({ k: 'Our Story', h: 'Built from <em>the owner’s chair.</em>', lede: esc(LIVE.aboutP1), crumbsList: [['Our Story', '/our-story/']], photoHtml: photo('img/events/event-1-cine-1440.webp', { alt: 'Doctors and guests talking at an evening event', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-1-cine-800.webp')} 800w, ${asset('img/events/event-1-cine-1440.webp')} 1440w`, sizes: '100vw' }) })
     + `<section class="band band--white">
       <div class="wrap story-intro">
         <div data-focus>${head({ k: 'Why we exist', h: 'To protect the success of independent optometry, <em>first and foremost.</em>' })}<p>${esc(LIVE.aboutP2)}</p><p class="story-intro__src">Founding mission as reported by ${cite(SRC.vm)}</p></div>
@@ -59,8 +59,8 @@ export default function build() {
       <div class="wrap">${head({ k: 'The short version', h: 'Eight things <em>that are true.</em>' })}
       <div class="beliefs">${PILLARS.map(([h, p, c], i) => `<article class="belief lenscard" data-focus style="--i:${i}"><span class="belief__n">${i + 1}</span><h3>${esc(h)}</h3><p>${p.startsWith('“') ? p : esc(p)}${c ? ' ' + confirm(c) : ''}</p></article>`).join('')}</div></div>
     </section>
-    <section class="band band--navy band--sheet" id="team">
-      <div class="wrap">${head({ k: 'Meet Our Team', h: 'No corporate overlords. <em>We’re here for you.</em>', lede: esc(LIVE.team), light: true })}${teamGrid()}<p class="team__note">Team photos are Vision Trends’ own. ${confirm('short bios')}</p></div>
+    <section class="band band--white band--sheet" id="team">
+      <div class="wrap">${head({ k: 'Meet Our Team', h: 'No corporate overlords. <em>We’re here for you.</em>', lede: esc(LIVE.team) })}${teamGrid()}<p class="team__note">Team photos are Vision Trends’ own. ${confirm('short bios')}</p></div>
     </section>
     <section class="band band--white">
       <div class="wrap">${statRow(['founded', 'founder', 'offices', 'vendors'])}
@@ -74,7 +74,7 @@ export default function build() {
     title: 'Member Stories | Vision Trends',
     description: 'What independent optometrists say about Vision Trends, word for word: Scott Ryf, OD, Jane Strong, OD and Brett Howell, OD.',
     crumbs: [['Member Stories', '/member-stories/']],
-    main: pageHero({ k: 'Member Stories', h: 'In members’ <em>own words.</em>', lede: 'Every quote below is word for word from vtrends.us. Photos, cities and tiers are added only with each doctor’s permission.', crumbsList: [['Member Stories', '/member-stories/']], photoHtml: photo('img/events/event-3-1440.webp', { alt: 'Doctors talking with a vendor at an exhibit hall booth', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-3-800.webp')} 800w, ${asset('img/events/event-3-1440.webp')} 1440w`, sizes: '100vw' }) })
+    main: pageHero({ k: 'Member Stories', h: 'In members’ <em>own words.</em>', lede: 'Every quote below is word for word from vtrends.us. Photos, cities and tiers are added only with each doctor’s permission.', crumbsList: [['Member Stories', '/member-stories/']], photoHtml: photo('img/events/event-3-cine-1440.webp', { alt: 'Doctors talking with a vendor at an exhibit hall booth', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-3-cine-800.webp')} 800w, ${asset('img/events/event-3-cine-1440.webp')} 1440w`, sizes: '100vw' }) })
     + `<section class="band band--white">
       <div class="wrap">
         <div class="stories stories--full">${STORIES.map((s) => storyCard(s, { full: true })).join('')}
@@ -82,8 +82,8 @@ export default function build() {
         </div>
       </div>
     </section>
-    <section class="band band--navy">
-      <div class="wrap svcproof__grid">${head({ k: 'Why they stay', h: 'Pricing brought them in. <em>People kept them.</em>', lede: 'Relationships, camaraderie and practice management tips from friends at the meetings: that is the part of membership a price list cannot show.', light: true })}<div class="lensglass"><p>Are you a member with a story to tell?</p>${btn('Tell us your story', '/contact/?topic=story', 'primary', { cta: 'stories-tell' })}</div></div>
+    <section class="band band--fog">
+      <div class="wrap svcproof__grid">${head({ k: 'Why they stay', h: 'Pricing brought them in. <em>People kept them.</em>', lede: 'Relationships, camaraderie and practice management tips from friends at the meetings: that is the part of membership a price list cannot show.' })}<div class="lensglass"><p>Are you a member with a story to tell?</p>${btn('Tell us your story', '/contact/?topic=story', 'primary', { cta: 'stories-tell' })}</div></div>
     </section>
     <section class="band band--white"><div class="wrap">${statRow(['vendors', 'offices', 'founded', 'royalty'])}<div class="ctaband lenscard">${head({ k: 'One next step', h: 'Write your own <em>story.</em>', lede: esc(LIVE.fpaP) })}${ctaPair('stories-close')}</div></div></section>`,
   });
@@ -120,7 +120,7 @@ export default function build() {
     title: 'Thank You for Supporting VT Cares | Vision Trends',
     description: 'Thank you for offering to support VT Cares. Vision Trends will be in touch with how to give.',
     crumbs: [['VT Cares', '/vt-cares/'], ['Thank you', '/vt-cares/thank-you/']],
-    main: `<section class="phero phero--navy thanks" data-hero><div class="phero__bg"><span class="phero__scrim"></span><span class="phero__beam"></span></div><div class="wrap phero__in"><div class="thanks__lens" aria-hidden="true"><span></span></div><p class="kicker">VT Cares</p><h1 class="h1" data-thanks-h>Thank you. <em>Someone’s practice will reopen sooner.</em></h1><p class="lede">We will be in touch with how to give. Questions now? Call <a href="${SITE.tel}" data-track="call_tap" data-loc="cares-thanks">${SITE.phone}</a>.</p><div class="ctas">${btn('Back to VT Cares', '/vt-cares/', 'ghost', { cls: 'btn--light' })}${btn('Our story', '/our-story/', 'primary')}</div></div></section>`,
+    main: `<section class="phero phero--navy thanks" data-hero><div class="phero__bg"><span class="phero__scrim"></span><span class="phero__beam"></span></div><div class="wrap phero__in"><div class="thanks__lens" aria-hidden="true"><span></span></div><p class="kicker">VT Cares</p><h1 class="h1" data-thanks-h>Thank you. <em>Someone’s practice will reopen sooner.</em></h1><p class="lede">We will be in touch with how to give. Questions now? Call <a href="${SITE.tel}" data-track="call_tap" data-loc="cares-thanks">${SITE.phone}</a>.</p><div class="ctas">${btn('Back to VT Cares', '/vt-cares/', 'ghost')}${btn('Our story', '/our-story/', 'primary')}</div></div></section>`,
   });
 
   // ---------------- Events & Community ----------------
@@ -136,10 +136,10 @@ export default function build() {
     description: 'National annual events, local market dinner meetings and Peer2Peer Practice Meetings for Vision Trends members, with annual meeting reimbursement by tier.',
     crumbs: [['Our Story', '/our-story/'], ['Events & Community', '/events/']],
     schema: [faqLd(FAQ_EVENTS)],
-    main: pageHero({ k: 'Events & Community', h: 'Connect, learn, <em>and innovate.</em>', lede: esc(LIVE.pillars[3].p), crumbsList: [['Our Story', '/our-story/'], ['Events & Community', '/events/']], photoHtml: photo('img/events/event-2-1440.webp', { alt: 'A doctor and a vendor partner talking at an exhibit booth', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-2-800.webp')} 800w, ${asset('img/events/event-2-1440.webp')} 1440w`, sizes: '100vw' }) })
+    main: pageHero({ k: 'Events & Community', h: 'Connect, learn, <em>and innovate.</em>', lede: esc(LIVE.pillars[3].p), crumbsList: [['Our Story', '/our-story/'], ['Events & Community', '/events/']], photoHtml: photo('img/events/event-2-cine-1440.webp', { alt: 'A doctor and a vendor partner talking at an exhibit booth', w: 1440, h: 810, eager: true, c: 'phero__img', srcset: `${asset('img/events/event-2-cine-800.webp')} 800w, ${asset('img/events/event-2-cine-1440.webp')} 1440w`, sizes: '100vw' }) })
     + `<section class="band band--white"><div class="wrap">${head({ k: 'Three ways to meet', h: 'National, local, <em>peer to peer.</em>' })}${eventCards()}</div></section>
-    <section class="band band--navy band--sheet" id="reimbursement">
-      <div class="wrap">${head({ k: 'Meeting reimbursement by tier', h: 'Membership helps pay <em>your way there.</em>', light: true })}
+    <section class="band band--fog band--sheet" id="reimbursement">
+      <div class="wrap">${head({ k: 'Meeting reimbursement by tier', h: 'Membership helps pay <em>your way there.</em>' })}
       <div class="reimb">${TIERS.map((t, i) => { const pct = [25, 50, 100][i]; return `<div class="reimb__r" data-focus style="--pct:${pct}%"><p class="reimb__t">${t.name}</p><div class="reimb__bar"><span></span></div><p class="reimb__v">${pct}% <small>Annual Meeting Reimbursement</small></p></div>`; }).join('')}</div>
       <p class="center">${btn('See the tiers', '/membership/#tiers', 'primary', { cta: 'events-tiers' })}</p></div>
     </section>

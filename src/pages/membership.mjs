@@ -43,14 +43,14 @@ export default function build() {
     main: pageHero({ k: 'Membership & Pricing', h: 'Our Membership <em>Fits Your Needs</em>', lede: esc(LIVE.membershipIntro.join(' ')), crumbsList: [['Membership & Pricing', '/membership/']], img: 'exam-room-window', imgAlt: 'Illustration: a calm, daylit optometry exam room',
       actions: `<div class="ctas"><a class="btn btn--primary" href="#tiers">See the three tiers ${icon('arrowDown')}</a><a class="btn btn--ghost btn--light" href="${SITE.tel}" data-track="call_tap" data-loc="membership-hero">${icon('phone')} Call ${SITE.phone}</a></div>`,
       aside: `<ul class="phero__chips" role="list"><li><b>$249</b> Silver</li><li><b>$499</b> Gold</li><li><b>$749</b> Platinum</li></ul>` })
-    + `<section class="band band--navy band--sheet tierband" id="tiers">
+    + `<section class="band band--white band--sheet tierband" id="tiers">
       ${floatLens('tierband__lens', 0.2)}
-      <div class="wrap">${head({ k: 'We have membership options for every stage of your practice', h: 'Three tiers. <em>Every benefit listed.</em>', lede: 'Each tier’s list is word for word from vtrends.us. Every tier has its own button: it opens the Free Practice Analysis with that tier already picked.', light: true, center: true })}${tierCards()}</div>
+      <div class="wrap">${head({ k: 'We have membership options for every stage of your practice', h: 'Three tiers. <em>Every benefit listed.</em>', lede: 'Each tier’s list is word for word from vtrends.us. Every tier has its own button: it opens the Free Practice Analysis with that tier already picked.', center: true })}${tierCards()}</div>
     </section>
-    <section class="band band--white" id="compare">
+    <section class="band band--fog" id="compare">
       <div class="wrap">${head({ k: 'Side by side', h: 'Every benefit, <em>tier by tier.</em>' })}${tierTable()}</div>
     </section>
-    <section class="band band--fog band--sheet" id="fit">
+    <section class="band band--white band--sheet" id="fit">
       <div class="wrap">${head({ k: 'Which tier fits you?', h: 'Better one, <em>or two?</em>', lede: 'Three dials: practice size, locations and what you need most.', center: true })}${chooser()}</div>
     </section>
     <section class="band band--white" id="means">
@@ -108,8 +108,8 @@ export default function build() {
         <aside class="lenscard svcp__who"><p class="kicker">The cold-start level</p><p>Name, price and inclusions ${confirm()}</p><p class="small">Until then, every cold-start conversation starts with a Free Practice Analysis of your plan.</p></aside>
       </div>
     </section>
-    <section class="band band--navy band--sheet">
-      <div class="wrap">${head({ k: 'From lease to first patient', h: 'Six things to get right, <em>and who helps.</em>', light: true })}
+    <section class="band band--fog band--sheet">
+      <div class="wrap">${head({ k: 'From lease to first patient', h: 'Six things to get right, <em>and who helps.</em>' })}
       <ol class="openlist" role="list">${coldSteps.map(([t, d, h], i) => `<li class="openlist__i lensglass" data-focus style="--i:${i}"><span class="openlist__n">${i + 1}</span><h3>${esc(t)}</h3><p>${esc(d)}</p><a href="${url(h)}">See how ${icon('arrow')}</a></li>`).join('')}</ol></div>
     </section>
     <section class="band band--white"><div class="wrap faqwrap">${head({ k: 'Questions', h: 'Opening <em>questions.</em>' })}${faq(FAQ_COLD, { id: 'cold-faq' })}</div></section>
@@ -144,8 +144,8 @@ export default function build() {
       <div class="wrap">${head({ k: 'What matters at scale', h: 'Every door adds <em>complexity.</em>', lede: 'These are the services owners of several locations lean on most.' })}
       <div class="multi">${multi.map(([t, d, h, ic], i) => `<a class="multi__c lenscard" href="${url(h)}" data-tilt data-sweep style="--i:${i}">${icon(ic)}<h3>${esc(t)}</h3><p>${esc(d)}</p><span class="svc__more">Learn more ${icon('arrow')}</span></a>`).join('')}</div></div>
     </section>
-    <section class="band band--navy band--sheet">
-      <div class="wrap svcp__grid">${head({ k: 'The multi-location level', h: 'Priced for <em>more than one door.</em>', lede: 'The level’s name, price and per-location terms are being confirmed with Vision Trends.', light: true })}<div class="lensglass multi__note"><p>${confirm('level name, price and inclusions')}</p><p>Platinum, the tier for high volume practices, lists the services most multi-location owners use: fractional accounting, practice valuation, buy-in financing and a semi-annual review.</p>${btn('See Platinum', '/membership/#tier-platinum', 'primary', { cta: 'multi-platinum' })}</div></div>
+    <section class="band band--fog band--sheet">
+      <div class="wrap svcp__grid">${head({ k: 'The multi-location level', h: 'Priced for <em>more than one door.</em>', lede: 'The level’s name, price and per-location terms are being confirmed with Vision Trends.' })}<div class="lensglass multi__note"><p>${confirm('level name, price and inclusions')}</p><p>Platinum, the tier for high volume practices, lists the services most multi-location owners use: fractional accounting, practice valuation, buy-in financing and a semi-annual review.</p>${btn('See Platinum', '/membership/#tier-platinum', 'primary', { cta: 'multi-platinum' })}</div></div>
     </section>
     <section class="band band--white"><div class="wrap faqwrap">${head({ k: 'Questions', h: 'Owners of several <em>locations ask.</em>' })}${faq(FAQ_MULTI, { id: 'multi-faq' })}</div></section>
     <section class="band band--fog"><div class="wrap"><div class="ctaband lenscard">${head({ k: 'One next step', h: 'Bring every location <em>into focus.</em>', lede: esc(LIVE.fpaP) })}<div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ tier: 'multi-location' }))}" data-tier="multi-location" data-cta="multi-close">Free Practice Analysis ${icon('arrow')}</a><a class="btn btn--ghost" href="${SITE.tel}" data-track="call_tap" data-loc="multi-close">${icon('phone')} Call ${SITE.phone}</a></div></div>${related(['cold-start', 'bookkeeping-fractional-accounting', 'doctor-buy-in-financing'])}</div></section>`,

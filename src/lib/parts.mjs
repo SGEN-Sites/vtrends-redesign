@@ -20,21 +20,41 @@ export const crumbs = (list) => `<nav class="crumbs" aria-label="Breadcrumb"><ol
 export const divider = (tone = 'navy') => `<div class="eyediv eyediv--${tone}" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path class="eyediv__fill" d="M0 90V54C260 6 520-8 760 10s470 62 680 30v50z"/><path class="eyediv__line" d="M0 54C260 6 520-8 760 10s470 62 680 30"/></svg></div>`;
 
 // ---------- inner-page hero ----------
-export const pageHero = ({ k, h, lede, crumbsList, img, imgAlt, actions, aside, tall, kind = 'navy', photoHtml, ratio }) => `<section class="phero phero--${kind}${tall ? ' phero--tall' : ''}" data-hero>
-  <div class="phero__bg" aria-hidden="${img || photoHtml ? 'false' : 'true'}">${photoHtml || (img ? genImg(img, { alt: imgAlt || '', eager: true, sizes: '100vw', c: 'phero__img', ratio: ratio || 16 / 9 }) : '')}<span class="phero__scrim"></span><span class="phero__beam"></span></div>
+export const pageHero = ({ k, h, lede, crumbsList, img, imgAlt, actions, aside, photoHtml, ratio, op }) => {
+  const media = photoHtml || (img ? genImg(img, { alt: imgAlt || '', eager: true, sizes: '(max-width: 900px) 80vw, 560px', ratio: ratio || 16 / 9, pick: 1600 }) : '');
+  return `<section class="phero" data-hero>
   <div class="wrap phero__in">
     ${crumbsList ? crumbs(crumbsList) : ''}
-    <div class="phero__grid">
+    <div class="phero__grid${media ? '' : ' phero__grid--solo'}">
       <div class="phero__copy" data-focus>
         ${k ? kicker(k) : ''}
         <h1 class="h1">${h}</h1>
         ${lede ? `<p class="lede">${lede}</p>` : ''}
-        ${actions === undefined ? ctaPair('hero', {}, true) : actions}
+        ${actions === undefined ? ctaPair('hero') : actions}
+        ${aside ? `<div class="phero__aside">${aside}</div>` : ''}
       </div>
-      ${aside ? `<div class="phero__aside">${aside}</div>` : ''}
+      ${media ? `<div class="phero__media" aria-hidden="false">
+        <figure class="dia dia--img dia--hero" style="--x:50%;--y:50%;--op:${op || '50% 50%'}">${media}</figure>
+        <span class="dia dia--cyan" style="--x:9%;--y:13%;--d:21%" data-depth="0.05" aria-hidden="true"></span>
+        <span class="dia dia--navy" style="--x:92%;--y:86%;--d:19%" data-depth="0.09" aria-hidden="true"></span>
+        <span class="dia dia--line" style="--x:11%;--y:88%;--d:16%" data-depth="0.07" aria-hidden="true"></span>
+      </div>` : ''}
     </div>
   </div>
 </section>`;
+};
+
+// ---------- the diamond collage (client motif) ----------
+const ev = (n, alt, op, eager) => `<img src="${asset(`img/events/event-${n}-cine-800.webp`)}" srcset="${asset(`img/events/event-${n}-cine-800.webp`)} 800w, ${asset(`img/events/event-${n}-cine-1440.webp`)} 1440w" sizes="(max-width: 1000px) 60vw, 420px" width="800" height="450" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" style="--op:${op}">`;
+export const collage = () => `<div class="collage" data-collage>
+  <span class="dia dia--cyan" style="--x:49.3%;--y:15.1%;--d:24.8%;--i:0" data-depth="0.05" aria-hidden="true"></span>
+  <figure class="dia dia--img" style="--x:64.9%;--y:43.6%;--d:54.8%;--i:1;--op:58% 40%" data-depth="0.08">${ev(2, 'A doctor and a vendor partner talking at an exhibit booth', '58% 40%', true)}</figure>
+  <figure class="dia dia--img" style="--x:22.8%;--y:57.8%;--d:45.7%;--i:2;--op:40% 35%" data-depth="0.06">${ev(1, 'Doctors and guests talking at an evening event', '40% 35%')}</figure>
+  <figure class="dia dia--img" style="--x:49.3%;--y:72.3%;--d:24.8%;--i:3;--op:50% 40%" data-depth="0.11">${ev(3, 'Doctors talking with a vendor at an exhibit hall booth', '50% 40%')}</figure>
+  <span class="dia dia--navy" style="--x:33.8%;--y:86.5%;--d:24.8%;--i:4" data-depth="0.13" aria-hidden="true"></span>
+  <span class="dia dia--grey" style="--x:80.3%;--y:72.3%;--d:24.8%;--i:5" data-depth="0.05" aria-hidden="true"></span>
+  <span class="dia dia--line" style="--x:64.9%;--y:86.5%;--d:24.8%;--i:6" data-depth="0.09" aria-hidden="true"></span>
+</div>`;
 
 // ---------- proof tiles ----------
 export const stat = (s, extra = '') => `<div class="stat lenscard" data-tilt>
@@ -124,7 +144,7 @@ export const teamGrid = () => `<ul class="team" role="list">${TEAM.map((m) => `<
 
 // ---------- events ----------
 export const eventCards = () => `<div class="events">${EVENTS.map((e, i) => `<article class="event" data-tilt style="--i:${i}">
-  <div class="event__img">${photo(`img/events/${e.photo}-800.webp`, { alt: ['Doctors and guests talking at an evening event', 'A doctor and a vendor partner talking at an exhibit booth', 'Doctors talking with a vendor at an exhibit hall booth'][Number(e.photo.slice(-1)) - 1], w: 800, h: 450, srcset: `${asset(`img/events/${e.photo}-800.webp`)} 800w, ${asset(`img/events/${e.photo}-1440.webp`)} 1440w`, sizes: '(max-width: 800px) 100vw, 33vw' })}</div>
+  <div class="event__img">${photo(`img/events/${e.photo}-cine-800.webp`, { alt: ['Doctors and guests talking at an evening event', 'A doctor and a vendor partner talking at an exhibit booth', 'Doctors talking with a vendor at an exhibit hall booth'][Number(e.photo.slice(-1)) - 1], w: 800, h: 450, srcset: `${asset(`img/events/${e.photo}-cine-800.webp`)} 800w, ${asset(`img/events/${e.photo}-cine-1440.webp`)} 1440w`, sizes: '(max-width: 800px) 100vw, 33vw' })}</div>
   <div class="event__body"><span class="event__ico">${icon(e.icon)}</span><h3>${esc(e.name)}</h3><p>${esc(e.text)}</p><p class="event__date">${icon('calendar')} Next date ${confirm()}</p></div>
 </article>`).join('')}</div>`;
 

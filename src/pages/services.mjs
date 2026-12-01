@@ -41,9 +41,9 @@ export default function build() {
         <div class="fam">${LIVE_SOLUTIONS.map(([h, p, s], i) => `<a class="fam__c lenscard" href="${url('/services/' + s + '/')}" data-tilt data-sweep style="--i:${i}"><h3>${esc(h)}</h3><p>${esc(p)}</p><span class="svc__more">Learn more ${icon('arrow')}</span></a>`).join('')}</div>
       </div>
     </section>
-    ${divider('navy')}<section class="band band--navy svcband">
+    <section class="band band--fog svcband">
       ${floatLens('svcband__lens', 0.2)}
-      <div class="wrap">${head({ k: 'All ten', h: 'Every service has <em>its own page.</em>', lede: 'What it is, who it is for, what each tier includes, how it works and the questions owners ask.', light: true })}${svcGrid(SERVICES)}</div>
+      <div class="wrap">${head({ k: 'All ten', h: 'Every service has <em>its own page.</em>', lede: 'What it is, who it is for, what each tier includes, how it works and the questions owners ask.' })}${svcGrid(SERVICES)}</div>
     </section>
     <section class="band band--white" id="by-tier">
       <div class="wrap">${head({ k: 'By tier', h: 'What each tier <em>lists.</em>', lede: 'From the tier lists on vtrends.us. Where a tier does not list a service, ask us: many are available to every member at a cost.' })}${matrix}
@@ -68,7 +68,7 @@ export default function build() {
     const proofTile = s.proof ? stat({ n: s.proof.n, t: s.proof.t, src: SRC.live, flag: s.proof.flag }) : '';
     const main = pageHero({
       k: esc(s.group), h: esc(s.name), lede: esc(s.lede), crumbsList: [['Services', '/services/'], [s.name, p]], img: s.img, imgAlt: s.imgAlt,
-      actions: `<div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ service: s.slug }))}" data-cta="svc-hero">Free Practice Analysis ${icon('arrow')}</a><a class="btn btn--ghost btn--light" href="${SITE.tel}" data-track="call_tap" data-loc="svc-hero">${icon('phone')} Call ${SITE.phone}</a></div>`,
+      actions: `<div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ service: s.slug }))}" data-cta="svc-hero">Free Practice Analysis ${icon('arrow')}</a><a class="btn btn--ghost" href="${SITE.tel}" data-track="call_tap" data-loc="svc-hero">${icon('phone')} Call ${SITE.phone}</a></div>`,
       aside: proofTile ? `<div class="phero__proof">${proofTile}</div>` : '',
     }) + `<section class="band band--white svcp">
       <div class="wrap svcp__grid">
@@ -82,8 +82,8 @@ export default function build() {
     <section class="band band--white">
       <div class="wrap">${head({ k: 'How it works', h: 'Three steps, <em>no surprises.</em>' })}${steps(s.how)}</div>
     </section>
-    <section class="band band--navy svcproof">
-      <div class="wrap svcproof__grid">${head({ k: 'Why trust it', h: 'Built by <em>practice owners.</em>', lede: 'Vision Trends was founded by two optometrists. The founder built a six-location practice before building the alliance.', light: true })}${storyCard(story)}</div>
+    <section class="band band--fog svcproof">
+      <div class="wrap svcproof__grid">${head({ k: 'Why trust it', h: 'Built by <em>practice owners.</em>', lede: 'Vision Trends was founded by two optometrists. The founder built a six-location practice before building the alliance.' })}${storyCard(story)}</div>
     </section>
     <section class="band band--white">
       <div class="wrap faqwrap">${head({ k: 'Questions', h: `About ${esc(s.name.toLowerCase().startsWith('vt') ? s.name : s.name.toLowerCase())}.` })}${faq(s.faq, { id: 'svc-faq' })}</div>

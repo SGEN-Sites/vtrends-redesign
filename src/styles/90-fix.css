@@ -22,8 +22,6 @@
 @supports (content-visibility:auto){.band:not(:has(.float,.vfilter,.exam__aperture,.means__royalty,.faqwrap)){content-visibility:auto;contain-intrinsic-size:auto 900px}}
 /* the state panel sits under the map so it never covers a state (Texas is at the bottom centre) */
 .usmap__panel{position:relative;right:auto;bottom:auto;width:100%;max-width:520px;margin:4px 0 14px}
-/* the Snellen loupe is an opaque lens body, so only the magnified chart line shows inside it */
-.snellen__loupe{background:radial-gradient(circle at 35% 30%,#1d3266 0%,#0d1b42 62%,#0a1534 100%)}
 /* floating render crosses the hero seam beside the plate, never over text or a link */
 .own__lens{right:6%;top:-46px}
 @media (max-width:1000px){.own__lens{right:4%;top:-40px}}
