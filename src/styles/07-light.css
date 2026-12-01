@@ -195,7 +195,7 @@ html.js .collage:not(.is-in) .dia{opacity:0;filter:blur(10px);scale:.84}
 
 /* ---------- chrome: solid, no glows ---------- */
 .ftr{background:#0c1a3e}
-.ftr__giant{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:rgba(255,255,255,.07);animation:none}
+.ftr__giant{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#5f75a6;animation:none}
 html.splash-on .splash{background:#fff}
 .sbar__in{background:#0f2149;-webkit-backdrop-filter:none;backdrop-filter:none}
 .fx-glint{opacity:0!important}
