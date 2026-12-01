@@ -185,14 +185,14 @@
 
 /* ---------- splash: the real logo's eye draws itself, then the page focuses in (once per session) ---------- */
 .splash{display:none}
-html.splash-on .splash{display:grid;position:fixed;inset:0;z-index:var(--z-splash);place-items:center;background:radial-gradient(70% 60% at 50% 45%,#fff 0%,#eef3fa 70%,#e3ebf7 100%);animation:splashOut .55s var(--ease) 1.25s forwards;pointer-events:none}
+html.splash-on .splash{display:grid;position:fixed;inset:0;z-index:var(--z-splash);place-items:center;background:radial-gradient(70% 60% at 50% 45%,#fff 0%,#eef3fa 70%,#e3ebf7 100%);animation:splashOut .45s var(--ease) .9s forwards;pointer-events:none}
 .splash__mark{position:relative;width:min(360px,68vw);aspect-ratio:904/394}
 .splash__mark img{position:absolute;inset:0;width:100%;height:100%}
-.splash__base{animation:splashBase .9s var(--ease) both}
+.splash__base{animation:splashBase .6s var(--ease) both}
 @property --sweep{syntax:"<angle>";inherits:false;initial-value:0deg}
-.splash__eye{-webkit-mask:conic-gradient(from 200deg at 62% 30%,#000 var(--sweep),transparent var(--sweep));mask:conic-gradient(from 200deg at 62% 30%,#000 var(--sweep),transparent var(--sweep));animation:splashEye .95s var(--ease-io) .15s both}
+.splash__eye{-webkit-mask:conic-gradient(from 200deg at 62% 30%,#000 var(--sweep),transparent var(--sweep));mask:conic-gradient(from 200deg at 62% 30%,#000 var(--sweep),transparent var(--sweep));animation:splashEye .75s var(--ease-io) .1s both}
 @keyframes splashBase{from{filter:blur(10px);opacity:0;transform:scale(.97)}}
 @keyframes splashEye{from{--sweep:0deg}to{--sweep:360deg}}
 @keyframes splashOut{to{opacity:0;visibility:hidden;transform:scale(1.06)}}
-html.splash-on .hero__copy,html.splash-on .hero__plate{animation:pageFocus 1s var(--ease) 1.2s both}
+html.splash-on .hero__copy,html.splash-on .hero__plate{animation:pageFocus .8s var(--ease) .85s both}
 @keyframes pageFocus{from{filter:blur(12px);opacity:.25;transform:scale(1.015)}}

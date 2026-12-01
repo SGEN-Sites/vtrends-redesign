@@ -15,7 +15,7 @@
   if (html.classList.contains('splash-on')) {
     const end = () => { html.classList.remove('splash-on'); ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((e) => removeEventListener(e, end)); };
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((e) => addEventListener(e, end, { passive: true, once: true }));
-    setTimeout(end, 2300);
+    setTimeout(end, 1700);
   }
 
   /* ---------- header ---------- */
@@ -103,7 +103,7 @@
   const sn = $('[data-snellen]');
   if (sn) {
     const lines = $$('.snellen__l', sn);
-    const start = html.classList.contains('splash-on') ? 1250 : 150;
+    const start = html.classList.contains('splash-on') ? 900 : 150;
     if (RM) sn.classList.add('is-focused');
     else lines.forEach((l, i) => setTimeout(() => { l.classList.add('is-sharp'); if (i === lines.length - 1) sn.classList.add('is-focused'); }, start + i * 260));
     const loupe = $('[data-loupe]'), hero = sn.closest('[data-hero]');

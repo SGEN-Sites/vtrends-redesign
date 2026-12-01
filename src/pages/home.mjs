@@ -152,7 +152,7 @@ export default function build() {
 
   const partners = `<section class="band band--fog partners" id="partners">
   <div class="wrap">${head({ k: 'Industry partnerships', h: 'Industry Partnerships For Every Area Of <em>Your Practice.</em>', lede: `${vendors.unique} vendor partners in ${vendors.categories.length} categories, from frames and contact lenses to equipment, labs, pharma and software.`, center: true })}</div>
-  ${logoMarquee(wall, 40)}
+  ${logoMarquee(wall, 30)}
   <div class="wrap partners__cta">${btn('View Our Full Vendor Partner List', '/vendors/', 'outline', { cta: 'home-vendors' })}</div>
 </section>`;
 
