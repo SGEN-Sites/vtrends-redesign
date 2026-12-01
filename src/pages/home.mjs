@@ -1,6 +1,6 @@
 // home.mjs: the story-led front door.
-import { esc, url, asset, icon, genImg, genInfo, photo, confirm, cite } from '../lib/html.mjs';
-import { head, ctaPair, collage, statRow, tierCards, chooser, svcGrid, storyGrid, mapSection, eventCards, logoMarquee, faq, fpaForm, divider, episodeCard, floatLens, floatFrame, btn, fpaHref } from '../lib/parts.mjs';
+import { esc, url, asset, icon, genImg, photo, confirm, cite } from '../lib/html.mjs';
+import { head, ctaPair, collage, statRow, tierCards, chooser, storyGrid, mapSection, eventCards, logoMarquee, faq, fpaForm, episodeCard, btn, fpaHref } from '../lib/parts.mjs';
 import { faqLd } from '../lib/layout.mjs';
 import { SITE, LIVE, PRESS, FAQ_HOME, PODCAST, SRC } from '../content/site.mjs';
 import { SERVICES } from '../content/services.mjs';
@@ -63,18 +63,17 @@ export default function build() {
   </div>
 </section>`;
 
+  // Services: the bento (owner's choice of two layouts, 1 Dec 2026). Four image panels and a tall Financial panel that
+  // lists its six services; each photo shows whole, with its caption on a navy band attached beneath it.
   const svcBy = Object.fromEntries(SERVICES.map((x) => [x.slug, x]));
-  const svcHead = head({ k: 'Services', h: 'The work, <em>not just the discount.</em>', lede: esc(LIVE.solutionsIntro) });
-  const svcAll = `<p class="svcband__all">${btn('Explore all ten services', '/services/', 'outline', { cta: 'home-services' })}</p>`;
-  const srcsetOf = (img) => (genInfo(img) || []).filter((x) => x.w <= 1600).map((x) => `${asset('img/gen/' + x.file)} ${x.w}w`).join(', ');
   const FIN = ['merchant-processing', 'practice-valuation', 'doctor-buy-in-financing', 'practice-sales-acquisition', 'business-insurance', 'bookkeeping-fractional-accounting'];
-  const panel = (slug, k, c = '', op = '50% 45%') => { const x = svcBy[slug]; return `<article class="svc5__p ${c}" data-tilt>
+  const panel = (slug, k, c, op) => { const x = svcBy[slug]; return `<article class="svc5__p ${c}" data-tilt>
       <div class="svc5__img" style="--op:${op}">${genImg(x.img, { alt: x.imgAlt, widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 100vw, 34vw' })}</div>
       <div class="svc5__plate"><p class="svc5__k">${esc(k)}</p><h3 class="svc5__h"><a href="${url('/services/' + slug + '/')}">${esc(x.name)}</a></h3><p class="svc5__p2">${esc(x.short)}</p><span class="svc__more" aria-hidden="true">Learn more ${icon('arrow')}</span></div>
     </article>`; };
-  const servicesSection = (v) => {
-    if (v === 'a') return `<section class="band band--fog svcband" id="services">
-  <div class="wrap">${svcHead}
+  const services = `<section class="band band--fog svcband" id="services">
+  <div class="wrap">
+    ${head({ k: 'Services', h: 'The work, <em>not just the discount.</em>', lede: esc(LIVE.solutionsIntro) })}
     <div class="svc5">
       ${panel('insurance-billing-credentialing', 'Insurance', 'svc5__p--ins', '66% 28%')}
       ${panel('vt-lab-solutions', 'Lab', 'svc5__p--lab', '50% 38%')}
@@ -86,30 +85,9 @@ export default function build() {
       ${panel('staff-training', 'Learning', 'svc5__p--train', '50% 30%')}
       ${panel('vendor-savings-analytics', 'Savings', 'svc5__p--save', '45% 55%')}
     </div>
-    ${svcAll}
+    <p class="svcband__all">${btn('Explore all ten services', '/services/', 'outline', { cta: 'home-services' })}</p>
   </div>
 </section>`;
-    if (v === 'b') return `<section class="band band--fog svcband" id="services">
-  <div class="wrap">${svcHead}
-    <div class="svx" data-svx>
-      <ol class="svx__list" role="list">${SERVICES.map((x, i) => `<li><a class="svx__row${i === 0 ? ' is-on' : ''}" href="${url('/services/' + x.slug + '/')}" data-svx-src="${asset(`img/gen/${x.img}-960.webp`)}" data-svx-srcset="${esc(srcsetOf(x.img))}" data-svx-alt="${esc(x.imgAlt)}" data-svx-name="${esc(x.name)}" data-svx-short="${esc(x.short)}"><img class="svx__thumb" src="${asset(`img/gen/thumbs/${x.img}-240.webp`)}" width="240" height="240" alt="" loading="lazy" decoding="async" data-ai="generated"><span class="svx__txt"><b>${esc(x.name)}</b><small>${esc(x.short)}</small></span>${icon('arrow')}</a></li>`).join('')}</ol>
-      <figure class="svx__view" aria-hidden="true">
-        ${genImg(SERVICES[0].img, { alt: '', widths: [960, 1600], pick: 960, sizes: '(max-width: 900px) 0px, 46vw', c: 'svx__img' })}
-        <figcaption class="svx__cap"><b data-svx-name>${esc(SERVICES[0].name)}</b><span data-svx-short>${esc(SERVICES[0].short)}</span></figcaption>
-        <span class="svx__rim"></span>
-      </figure>
-    </div>
-    ${svcAll}
-  </div>
-</section>`;
-    return `<section class="band band--fog svcband" id="services">
-  <div class="wrap">${svcHead}
-    ${svcGrid(SERVICES)}
-    ${svcAll}
-  </div>
-</section>`;
-  };
-  const services = servicesSection('current');
 
   const trust = `<section class="band band--white trust" id="founder">
   <div class="wrap trust__grid">
@@ -198,14 +176,7 @@ export default function build() {
   </div>
 </section>`;
 
-  const optbar = (v) => `<div class="optbar"><div class="wrap optbar__in"><p><b>Layout option ${v.toUpperCase()}</b> for the Services section</p><p class="optbar__links"><a href="#services">Jump to the section</a>${v === 'a' ? `<a href="${url('/options/services-b/')}#services">Option B</a>` : `<a href="${url('/options/services-a/')}#services">Option A</a>`}<a href="${url('/')}#services">Current</a></p></div></div>`;
-  const options = ['a', 'b'].map((v) => ({
-    path: `/options/services-${v}/`, canonicalPath: '/', kind: 'home', og: 'home',
-    title: `Layout Option ${v.toUpperCase()}: Services | Vision Trends`,
-    description: `Review page: layout option ${v.toUpperCase()} for the Services section of the Vision Trends home page, shown in context.`,
-    main: optbar(v) + hero + owners + who + servicesSection(v) + trust + tiers + proof + map + community + partners + faqs + close,
-  }));
-  return [...options, {
+  return [{
     path: '/', kind: 'home', og: 'home', splash: true,
     title: 'Doctor Alliance for Independent Optometrists | Vision Trends',
     description: 'Vision Trends is the doctor alliance for independent optometrists: 100+ vendor partners, insurance billing, a lab you can own a share of. Silver, Gold and Platinum from $249/mo.',

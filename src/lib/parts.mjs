@@ -88,8 +88,7 @@ export const chooser = () => {
   return `<div class="phor" data-chooser>
   <div class="phor__body">
     <div class="phor__dials">${dials.map((d, n) => `<fieldset class="dial" data-dial="${d.id}">
-      <legend class="dial__label"><span class="dial__num">${n + 1}</span>${esc(d.label)}</legend>
-      <div class="dial__knob" aria-hidden="true"><span class="dial__ticks"></span><span class="dial__needle"></span><span class="dial__cap"></span></div>
+      <legend class="dial__label"><span class="dial__name"><span class="dial__num">${n + 1}</span>${esc(d.label)}</span><span class="dial__knob" aria-hidden="true"><span class="dial__ticks"></span><span class="dial__needle"></span><span class="dial__cap"></span></span></legend>
       <div class="dial__opts">${d.opts.map(([v, l]) => `<label class="dial__opt"><input type="radio" name="ch-${d.id}" value="${v}"><span>${esc(l)}</span></label>`).join('')}</div>
     </fieldset>`).join('')}</div>
     <div class="phor__view">

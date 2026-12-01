@@ -2,13 +2,15 @@
 
 ## Daylight revision (client direction, 1 Dec 2026)
 The client prefers a light site, like their earlier build. Grounds are white and fog; navy is used solid for the
-form/CTA bands, the footer and the sticky call bar only. The client's diamond photo collage leads the home page,
+form/CTA bands, the chooser, the footer, the sticky call bar and the caption bands of the home Services bento
+(photos stay whole; captions sit beneath them, never on plates floating over them). The client's diamond photo collage leads the home page,
 larger, built from the three real event photos with a restrained cinematic grade (`tools/grade-events.py`: filmic
 curve, softer saturation, navy-teal shadows); accent diamonds are solid cyan, navy and grey, plus one outline. Inner
 heroes frame their image in a large diamond. No decorative gradient fills, glows or gradient text anywhere; heading
 accents use a deeper brand cyan (#1682B9, 4.3:1). The WebGL hero lens and the hero video loop were retired with the
 dark hero; the Snellen headline and its cursor loupe, focus on scroll, the phoropter, the 3D map and the Compare and
-Our Story effects remain. Light overrides live in `src/styles/07-light.css`.
+Our Story effects remain. Floating lens and frame renders were removed everywhere at the client's request (Vision
+Trends is not a lens maker). Light overrides live in `src/styles/07-light.css`.
 
 A premium eye clinic at first light: deep navy rooms, daylight through exam-room glass, clean lens glass with a cyan
 rim, and the moment a soft line snaps sharp. Values live only in `src/styles/01-tokens.css`.
@@ -39,8 +41,7 @@ with size-matched fallbacks.
   rings; sheets that overlap the band above; the logo's eye sweep as a divider.
 - **Mid:** optical lens glass (thin bright edge, cyan rim on the light side, a specular arc) only over navy or photos:
   tier cards, the sticky call bar, the form panel, the ownership plate. Clear lens cards on light grounds.
-- **Front:** floating lens and frame renders crossing seams with parallax, the phoropter dials, the 3D map, team photos
-  in lens rings.
+- **Front:** the phoropter dials, the 3D map, team photos in lens rings.
 
 ## Signature moments (each used once per page at most)
 Snellen headline with acuity marks and a cursor loupe · WebGL lens over the hero photo (sharp inside, soft outside,
