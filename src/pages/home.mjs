@@ -1,5 +1,5 @@
 // home.mjs: the story-led front door.
-import { esc, url, asset, icon, genImg, photo, confirm, cite } from '../lib/html.mjs';
+import { esc, url, asset, icon, genImg, genInfo, photo, confirm, cite } from '../lib/html.mjs';
 import { head, ctaPair, statRow, tierCards, chooser, svcGrid, storyGrid, mapSection, eventCards, logoMarquee, faq, fpaForm, divider, episodeCard, floatLens, floatFrame, btn, fpaHref } from '../lib/parts.mjs';
 import { faqLd } from '../lib/layout.mjs';
 import { SITE, LIVE, PRESS, FAQ_HOME, PODCAST, SRC } from '../content/site.mjs';
@@ -21,7 +21,7 @@ export default function build() {
   const founders = PODCAST.episodes.find((e) => e.founders);
   const hero = `<section class="hero" data-hero data-lens-hero>
   <div class="hero__bg">
-    <picture class="hero__pic"><source media="(max-width: 700px)" srcset="${asset('img/gen/hero-exam-lane-phone-800.webp')}" width="800" height="1000">${genImg('hero-exam-lane', { alt: 'Illustration: a phoropter in a daylit optometry exam lane', eager: true, widths: [960, 1600, 2400], pick: 1600, ratio: 21 / 9, c: 'hero__img' })}</picture>
+    <picture class="hero__pic"><source media="(max-width: 700px)" srcset="${asset('img/gen/hero-exam-lane-phone-800.webp')} 800w, ${asset('img/gen/hero-exam-lane-phone-1075.webp')} 1075w" sizes="100vw" width="800" height="1000">${genImg('hero-exam-lane', { alt: 'Illustration: a phoropter in a daylit optometry exam lane', eager: true, widths: [960, 1600, 2400], pick: 1600, ratio: 21 / 9, c: 'hero__img' })}</picture>
     <video class="hero__video" data-hero-video muted playsinline loop preload="none" aria-hidden="true" data-src-wide="${asset('video/hero-loop-1600.mp4')}" data-src-narrow="${asset('video/hero-loop-960.mp4')}"></video>
     <canvas class="hero__gl" data-gl aria-hidden="true"></canvas>
     <span class="hero__scrim"></span><span class="hero__beam"></span><span class="hero__flare"></span>
@@ -178,7 +178,7 @@ export default function build() {
     path: '/', kind: 'home', og: 'home', splash: true,
     title: 'Doctor Alliance for Independent Optometrists | Vision Trends',
     description: 'Vision Trends is the doctor alliance for independent optometrists: 100+ vendor partners, insurance billing, a lab you can own a share of. Silver, Gold and Platinum from $249/mo.',
-    preload: `<link rel="preload" as="image" href="${asset('img/gen/hero-exam-lane-phone-800.webp')}" media="(max-width: 700px)" fetchpriority="high"><link rel="preload" as="image" href="${asset('img/gen/hero-exam-lane-1600.webp')}" imagesrcset="${asset('img/gen/hero-exam-lane-960.webp')} 960w, ${asset('img/gen/hero-exam-lane-1600.webp')} 1600w, ${asset('img/gen/hero-exam-lane-2400.webp')} 2400w" imagesizes="100vw" media="(min-width: 701px)" fetchpriority="high">`,
+    preload: `<link rel="preload" as="image" imagesrcset="${asset('img/gen/hero-exam-lane-phone-800.webp')} 800w, ${asset('img/gen/hero-exam-lane-phone-1075.webp')} 1075w" imagesizes="100vw" media="(max-width: 700px)" fetchpriority="high"><link rel="preload" as="image" imagesrcset="${(genInfo('hero-exam-lane') || []).map((x) => `${asset('img/gen/' + x.file)} ${x.w}w`).join(', ')}" imagesizes="100vw" media="(min-width: 701px)" fetchpriority="high">`,
     schema: [faqLd(FAQ_HOME)],
     main: hero + owners + who + services + trust + tiers + proof + map + community + partners + faqs + close,
   }];
