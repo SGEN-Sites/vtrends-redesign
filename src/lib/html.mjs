@@ -23,7 +23,11 @@ export const asset = (p) => BASE + 'assets/' + String(p).replace(/^\//, '');
 export const confirm = (what = '') => `<mark class="confirm" title="Open item: to confirm with Vision Trends before launch">[CONFIRM WITH CLIENT${what ? ': ' + esc(what) : ''}]</mark>`;
 
 // A cited figure: value + dated source link (opens in a new tab).
-export const cite = (src) => src ? `<a class="cite" href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.label)}${src.date ? ', ' + esc(src.date) : ''}<span class="sr-only"> (opens in a new tab)</span></a>` : '';
+// a date in a source never breaks across lines ("26 Feb 2023", "Feb 24, 2026"); words before it still can
+// a hyphenated word in a short title never splits at its hyphen
+export const keepWords = (t) => t.replace(/(\S*\w-\w\S*)/g, '<span class="nw">$1</span>');
+export const keepDate = (t) => t.replace(/\b(\d{1,2}) ([A-Z][a-z]+) (\d{4})\b/g, '$1&nbsp;$2&nbsp;$3').replace(/\b([A-Z][a-z]+) (\d{1,2}), (\d{4})\b/g, '$1&nbsp;$2,&nbsp;$3');
+export const cite = (src) => src ? `<a class="cite" href="${esc(src.url)}" target="_blank" rel="noopener">${keepDate(esc(src.label))}${src.date ? ', ' + keepDate(esc(src.date)) : ''}<span class="sr-only"> (opens in a new tab)</span></a>` : '';
 
 // external link helper (north-east arrow, new tab)
 export const ext = (href, label, c = '') => `<a class="${cls('ext', c)}" href="${esc(href)}" target="_blank" rel="noopener">${label}${icon('arrow-ne', 'ico--sm')}<span class="sr-only"> (opens in a new tab)</span></a>`;

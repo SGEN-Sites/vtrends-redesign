@@ -1,5 +1,5 @@
 // parts.mjs: reusable sections. Class prefixes: band/sec/btn (shared), tier-, svc-, fpa-, story-, map-, tl- ...
-import { esc, url, asset, icon, ext, confirm, cite, genImg, genInfo, photo, fmt, cls, attr } from './html.mjs';
+import { esc, url, asset, icon, ext, confirm, cite, genImg, genInfo, photo, fmt, cls, attr, keepWords } from './html.mjs';
 import { SITE, TIERS, TIER_ROWS, STORIES, PROOF, TEAM, EVENTS, PODCAST, EXTRA_LEVELS } from '../content/site.mjs';
 import { SERVICES } from '../content/services.mjs';
 import fs from 'node:fs';
@@ -118,7 +118,7 @@ export const svcCard = (s, { big, i = 0 } = {}) => `<article class="svc${big ? '
   ${big ? `<div class="svc__img">${genImg(s.img, { alt: s.imgAlt, widths: [960, 1600], pick: 960, sizes: '(max-width: 800px) 100vw, 50vw' })}</div>` : ''}
   <div class="svc__body">
     <span class="svc__ico">${icon(s.icon)}</span>
-    <h3 class="svc__h"><a href="${url('/services/' + s.slug + '/')}">${esc(s.name)}</a></h3>
+    <h3 class="svc__h"><a href="${url('/services/' + s.slug + '/')}">${keepWords(esc(s.name))}</a></h3>
     <p class="svc__p">${esc(s.short)}</p>
     <span class="svc__more" aria-hidden="true">Learn more ${icon('arrow')}</span>
   </div>

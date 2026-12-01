@@ -2,7 +2,7 @@
 // brand book's 15 sections. Any place in src/content/locations.mjs with a complete data block renders; a place
 // without one is never generated. Structured data names only the real Woodlands office (the provider) and the
 // place as areaServed: no local offices are implied anywhere.
-import { esc, url, asset, icon, confirm, fmt } from '../lib/html.mjs';
+import { esc, url, asset, icon, confirm, fmt, keepDate } from '../lib/html.mjs';
 import { head, ctaPair, crumbs, fpaForm, faq, btn, fpaHref, storyCard, steps, mapSection, STATES, svcGrid, tierCards } from '../lib/parts.mjs';
 import { faqLd } from '../lib/layout.mjs';
 import { SITE, TIERS, STORIES, LIVE, PROOF } from '../content/site.mjs';
@@ -36,7 +36,7 @@ const stateArt = (abbr, pins = []) => {
   return `<div class="sart" aria-hidden="true"><div class="sart__tilt" data-tilt-soft><svg viewBox="${vb}" class="sart__svg"><path class="sart__x3" d="${s.d}"/><path class="sart__x2" d="${s.d}"/><path class="sart__x1" d="${s.d}"/><path class="sart__top" d="${s.d}"/>${pinSvg}</svg></div></div>`;
 };
 
-const figureTiles = (pl) => `<div class="figs">${pl.figures.map((f) => `<div class="fig lenscard" data-focus><p class="fig__n" data-count="${f.n}">${fmt(f.n)}</p><p class="fig__l">${esc(f.label)}</p><p class="fig__d">${esc(f.detail)}</p><p class="fig__s"><a class="cite" href="${esc(f.src.url)}" target="_blank" rel="noopener">${esc(f.src.label)}, ${esc(f.src.date)}<span class="sr-only"> (opens in a new tab)</span></a></p></div>`).join('')}</div>`;
+const figureTiles = (pl) => `<div class="figs">${pl.figures.map((f) => `<div class="fig lenscard" data-focus><p class="fig__n" data-count="${f.n}">${fmt(f.n)}</p><p class="fig__l">${esc(f.label)}</p><p class="fig__d">${esc(f.detail)}</p><p class="fig__s"><a class="cite" href="${esc(f.src.url)}" target="_blank" rel="noopener">${esc(f.src.label)}, ${keepDate(esc(f.src.date))}<span class="sr-only"> (opens in a new tab)</span></a></p></div>`).join('')}</div>`;
 
 const bars = (pl) => {
   if (!pl.sizeBands) return '';

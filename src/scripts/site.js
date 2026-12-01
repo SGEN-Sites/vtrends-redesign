@@ -298,6 +298,29 @@
   /* ---------- click-to-load video (Vimeo) ---------- */
   $$('[data-video]').forEach((v) => { const b = $('[data-video-play]', v); b && b.addEventListener('click', () => { const f = d.createElement('iframe'); f.src = `https://player.vimeo.com/video/${v.dataset.vimeo}?autoplay=1&dnt=1`; f.allow = 'autoplay; fullscreen; picture-in-picture'; f.title = 'Exhibitor Value (Vimeo)'; b.replaceWith(f); push({ event: 'video_play', video_title: 'Exhibitor Value', provider: 'vimeo' }); }); });
 
+  /* ---------- phone rows: one whole card at a time (nothing cut off at the edge), with a counter and arrows ---------- */
+  const chev = (d) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
+  $$('.who__pillars, .beliefs, .events, .stories:not(.stories--full), .svcgrid').forEach((row) => {
+    if (row.closest('.svcband')) return; // the Services page shows all ten as a grid
+    const cards = [...row.children].filter((c) => !c.classList.contains('who__means'));
+    if (cards.length < 2) return;
+    const nav = document.createElement('div');
+    nav.className = 'rownav';
+    nav.innerHTML = `<button type="button" class="rownav__b" data-d="-1" aria-label="Previous card">${chev('M15 18l-6-6 6-6')}</button><span class="rownav__c" aria-live="polite">1 / ${cards.length}</span><button type="button" class="rownav__b" data-d="1" aria-label="Next card">${chev('M9 6l6 6-6 6')}</button>`;
+    row.after(nav);
+    const [prev, next] = $$('.rownav__b', nav), count = $('.rownav__c', nav);
+    const step = () => cards[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(row).columnGap) || 0);
+    let cur = -1, raf = 0;
+    const upd = () => {
+      const i = Math.max(0, Math.min(cards.length - 1, Math.round(row.scrollLeft / Math.max(1, step()))));
+      if (i === cur) return;
+      cur = i; count.textContent = `${i + 1} / ${cards.length}`; prev.disabled = i === 0; next.disabled = i === cards.length - 1;
+    };
+    row.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(upd); }, { passive: true });
+    nav.addEventListener('click', (e) => { const b = e.target.closest('[data-d]'); if (b) row.scrollBy({ left: +b.dataset.d * step(), behavior: RM ? 'auto' : 'smooth' }); });
+    upd();
+  });
+
   /* ---------- Our Story: the eye exam aperture clicks lens by lens ---------- */
   const ap = $('[data-aperture]');
   if (ap && 'IntersectionObserver' in window) {

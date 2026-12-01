@@ -1,5 +1,5 @@
 // membership.mjs: Membership & Pricing (was /membership), cold-start and multi-location pages.
-import { esc, url, icon, confirm, cite, genImg } from '../lib/html.mjs';
+import { esc, url, icon, confirm, cite, genImg, keepWords } from '../lib/html.mjs';
 import { head, ctaPair, pageHero, tierCards, tierTable, chooser, faq, btn, fpaHref, storyCard, related, statRow, floatLens, divider } from '../lib/parts.mjs';
 import { faqLd } from '../lib/layout.mjs';
 import { SITE, TIERS, LIVE, STORIES, EXTRA_LEVELS, SRC } from '../content/site.mjs';
@@ -141,7 +141,7 @@ export default function build() {
       actions: `<div class="ctas"><a class="btn btn--primary" href="${esc(fpaHref({ tier: 'multi-location' }))}" data-tier="multi-location" data-cta="multi-hero">Talk about your locations ${icon('arrow')}</a><a class="btn btn--ghost btn--light" href="${SITE.tel}" data-track="call_tap" data-loc="multi-hero">${icon('phone')} Call ${SITE.phone}</a></div>` })
     + `<section class="band band--white">
       <div class="wrap">${head({ k: 'What matters at scale', h: 'Every door adds <em>complexity.</em>', lede: 'These are the services owners of several locations lean on most.' })}
-      <div class="multi">${multi.map(([t, d, h, ic], i) => `<a class="multi__c lenscard" href="${url(h)}" data-tilt data-sweep style="--i:${i}">${icon(ic)}<h3>${esc(t)}</h3><p>${esc(d)}</p><span class="svc__more">Learn more ${icon('arrow')}</span></a>`).join('')}</div></div>
+      <div class="multi">${multi.map(([t, d, h, ic], i) => `<a class="multi__c lenscard" href="${url(h)}" data-tilt data-sweep style="--i:${i}">${icon(ic)}<h3>${keepWords(esc(t))}</h3><p>${esc(d)}</p><span class="svc__more">Learn more ${icon('arrow')}</span></a>`).join('')}</div></div>
     </section>
     <section class="band band--fog band--sheet">
       <div class="wrap svcp__grid">${head({ k: 'The multi-location level', h: 'Priced for <em>more than one door.</em>', lede: 'The level’s name, price and per-location terms are being confirmed with Vision Trends.' })}<div class="lensglass multi__note"><p>${confirm('level name, price and inclusions')}</p><p>Platinum, the tier for high volume practices, lists the services most multi-location owners use: fractional accounting, practice valuation, buy-in financing and a semi-annual review.</p>${btn('See Platinum', '/membership/#tier-platinum', 'primary', { cta: 'multi-platinum' })}</div></div>

@@ -54,3 +54,13 @@ Animate transform, opacity and filter only; reveals use the individual `translat
 gated on `html.js` with a 2.5 s fail-safe; pointer effects only for fine pointers; WebGL and the hero video load after
 first paint and never under reduced motion, Save-Data or low device memory; everything is static and visible under
 `prefers-reduced-motion`.
+
+## Compact phone layouts (owner request, 1 Dec 2026)
+Long sections are compact on phones without cutting anything off. Lists of short items become two-column grids (stat
+and figure tiles 2x2, team two per row, vendor logos three per row, short card lists); tier tables put Silver, Gold and
+Platinum side by side per benefit; nothing is cut off at the screen edge. The Services page shows all ten services as a
+grid, the location cards sit two per row, and long-text rows (pillars, beliefs, events, testimonials, the location
+pages' ten services) show one whole card at a time with a "1 / N" counter and arrows. One rhythm: 12px gaps, 16px 14px
+card padding, equal heights per row. Forms, legal text, heroes, tier cards and the owner-approved sections (Services
+bento, ownership, chooser) are left as they are. Styles: `src/styles/91-compact.css`; checks:
+`private/tools/compact-check.mjs` (whole, flush, counters work) and `private/tools/section-audit.mjs` (heights).

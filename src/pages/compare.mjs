@@ -2,7 +2,7 @@
 // dated, linked). Nothing about a competitor is written by hand here. The client approves the table before launch.
 import fs from 'node:fs';
 import path from 'node:path';
-import { esc, url, icon, confirm, cite } from '../lib/html.mjs';
+import { esc, url, icon, confirm, cite, keepDate } from '../lib/html.mjs';
 import { head, ctaPair, pageHero, faq, btn, storyCard } from '../lib/parts.mjs';
 import { faqLd } from '../lib/layout.mjs';
 import { SITE, LIVE, SRC, STORIES } from '../content/site.mjs';
@@ -19,7 +19,7 @@ export default function build() {
   const nonDoctor = rows.filter((r) => ['lens maker', 'eyewear company', 'vision benefits company', 'private equity', 'distributor'].includes(r.ownerType)).length;
 
   const vt = `<tr class="cmp__vt" data-row><th scope="row"><b>Vision Trends</b><small>Founded 2007</small></th><td>Founded by two optometrists, Dr. Michael Toups and Dr. Douglas Inns; privately owned and run from The Woodlands, Texas</td><td><span class="cmp__type cmp__type--doc">${icon('eye')} Optometrists</span></td><td>2007</td><td>${cite(SRC.vm)}</td></tr>`;
-  const body = rows.map((r) => `<tr data-row><th scope="row"><b>${esc(r.alliance)}</b>${r.fees ? `<small>${esc(r.fees)}</small>` : ''}</th><td>${esc(r.owner || '')}${r.quote ? `<q class="cmp__q">${esc(r.quote)}</q>` : ''}</td><td><span class="cmp__type cmp__type--${esc((r.ownerType || 'unknown').replace(/\s+/g, '-'))}">${esc(TYPE[r.ownerType] || r.ownerType || 'Unknown')}</span></td><td>${esc(r.since || '')}</td><td><a class="cite" href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.publisher || r.source.title)}${r.source.date ? ', ' + esc(fmtDate(r.source.date)) : ''}<span class="sr-only"> (opens in a new tab)</span></a></td></tr>`).join('');
+  const body = rows.map((r) => `<tr data-row><th scope="row"><b>${esc(r.alliance)}</b>${r.fees ? `<small>${esc(r.fees)}</small>` : ''}</th><td>${esc(r.owner || '')}${r.quote ? `<q class="cmp__q">${esc(r.quote)}</q>` : ''}</td><td><span class="cmp__type cmp__type--${esc((r.ownerType || 'unknown').replace(/\s+/g, '-'))}">${esc(TYPE[r.ownerType] || r.ownerType || 'Unknown')}</span></td><td>${esc(r.since || '')}</td><td><a class="cite" href="${esc(r.source.url)}" target="_blank" rel="noopener">${esc(r.source.publisher || r.source.title)}${r.source.date ? ', ' + keepDate(esc(fmtDate(r.source.date))) : ''}<span class="sr-only"> (opens in a new tab)</span></a></td></tr>`).join('');
 
   const FAQ_CMP = [
     { q: 'Why does ownership matter?', a: 'Because an alliance owned by a company that also sells you lenses, sets your reimbursements or needs a return on its investment has interests of its own. Vision Trends was founded by two optometrists and does not belong to a lens maker, a vision benefits company or a private equity firm.' },
