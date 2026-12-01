@@ -1,0 +1,609 @@
+{
+ "source": "https://www.vtrends.us/vendor-partners (captured 2026-12-01); names read from each logo",
+ "placements": 125,
+ "unique": 108,
+ "categories": [
+  {
+   "name": "Business Services",
+   "vendors": [
+    {
+     "name": "Adit",
+     "logo": "img/vendors/adit.webp"
+    },
+    {
+     "name": "ADP",
+     "logo": "img/vendors/adp.webp"
+    },
+    {
+     "name": "Aloha",
+     "logo": "img/vendors/aloha.webp"
+    },
+    {
+     "name": "iDefend Business",
+     "logo": "img/vendors/idefend-business.webp"
+    },
+    {
+     "name": "Opti-Reps, Inc.",
+     "logo": "img/vendors/opti-reps-inc.webp"
+    },
+    {
+     "name": "Ramsey SmartDollar",
+     "logo": "img/vendors/ramsey-smartdollar.webp"
+    },
+    {
+     "name": "Tech Assurance",
+     "logo": "img/vendors/tech-assurance.webp"
+    },
+    {
+     "name": "Teem",
+     "logo": "img/vendors/teem.webp"
+    },
+    {
+     "name": "Tropical CE",
+     "logo": "img/vendors/tropical-ce.webp"
+    },
+    {
+     "name": "Viking Advisory Group",
+     "logo": "img/vendors/viking-advisory-group.webp"
+    },
+    {
+     "name": "WaveRFID",
+     "logo": "img/vendors/waverfid.webp"
+    }
+   ],
+   "slug": "business-services"
+  },
+  {
+   "name": "Consulting",
+   "vendors": [
+    {
+     "name": "Kattouf Consulting Services, Inc.",
+     "logo": "img/vendors/kattouf-consulting-services-inc.webp"
+    },
+    {
+     "name": "Practice Performance Partners",
+     "logo": "img/vendors/practice-performance-partners.webp"
+    }
+   ],
+   "slug": "consulting"
+  },
+  {
+   "name": "Contact Lens Distributors",
+   "vendors": [
+    {
+     "name": "ABB Optical Group",
+     "logo": "img/vendors/abb-optical-group.webp"
+    },
+    {
+     "name": "FAIT Distribution",
+     "logo": "img/vendors/fait-distribution.webp"
+    }
+   ],
+   "slug": "contact-lens-distributors"
+  },
+  {
+   "name": "Contact Lens Manufacturers",
+   "vendors": [
+    {
+     "name": "ABB Optical Group",
+     "logo": "img/vendors/abb-optical-group.webp"
+    },
+    {
+     "name": "Alcon",
+     "logo": "img/vendors/alcon.webp"
+    },
+    {
+     "name": "B+L",
+     "logo": "img/vendors/b-l.webp"
+    },
+    {
+     "name": "CooperVision",
+     "logo": "img/vendors/coopervision.webp"
+    },
+    {
+     "name": "Johnson & Johnson",
+     "logo": "img/vendors/johnson-and-johnson.webp"
+    },
+    {
+     "name": "Nassau OOGP Vision Group",
+     "logo": "img/vendors/nassau-oogp-vision-group.webp"
+    }
+   ],
+   "slug": "contact-lens-manufacturers"
+  },
+  {
+   "name": "Dry Eye Protocol",
+   "vendors": [
+    {
+     "name": "BlephEx",
+     "logo": "img/vendors/blephex.webp"
+    }
+   ],
+   "slug": "dry-eye-protocol"
+  },
+  {
+   "name": "EHR/Practice Analytics",
+   "vendors": [
+    {
+     "name": "ABB Analyze",
+     "logo": "img/vendors/abb-analyze.webp"
+    },
+    {
+     "name": "Crystal Practice Management",
+     "logo": "img/vendors/crystal-practice-management.webp"
+    },
+    {
+     "name": "Foxfire",
+     "logo": "img/vendors/foxfire.webp"
+    },
+    {
+     "name": "Eyefinity",
+     "logo": "img/vendors/eyefinity.svg"
+    },
+    {
+     "name": "eyePegasus",
+     "logo": "img/vendors/eyepegasus.webp"
+    }
+   ],
+   "slug": "ehr-practice-analytics"
+  },
+  {
+   "name": "Equipment",
+   "vendors": [
+    {
+     "name": "Carrot",
+     "logo": "img/vendors/carrot.webp"
+    },
+    {
+     "name": "DGH Technology, Inc.",
+     "logo": "img/vendors/dgh-technology-inc.webp"
+    },
+    {
+     "name": "Eyessential Solutions",
+     "logo": "img/vendors/eyessential-solutions.webp"
+    },
+    {
+     "name": "Marco Lombart",
+     "logo": "img/vendors/marco-lombart.webp"
+    },
+    {
+     "name": "MDelite",
+     "logo": "img/vendors/mdelite.webp"
+    },
+    {
+     "name": "Neurolens",
+     "logo": "img/vendors/neurolens.webp"
+    },
+    {
+     "name": "NuLIDS",
+     "logo": "img/vendors/nulids.webp"
+    },
+    {
+     "name": "OCULUS",
+     "logo": "img/vendors/oculus.webp"
+    },
+    {
+     "name": "olleyes",
+     "logo": "img/vendors/olleyes.webp"
+    },
+    {
+     "name": "Optometric Aesthetics",
+     "logo": "img/vendors/optometric-aesthetics.webp"
+    },
+    {
+     "name": "plusoptiX",
+     "logo": "img/vendors/plusoptix.webp"
+    },
+    {
+     "name": "Santinelli International",
+     "logo": "img/vendors/santinelli-international.webp"
+    },
+    {
+     "name": "Tixel",
+     "logo": "img/vendors/tixel.webp"
+    },
+    {
+     "name": "Topcon Healthcare",
+     "logo": "img/vendors/topcon-healthcare.webp"
+    },
+    {
+     "name": "VirtualVision",
+     "logo": "img/vendors/virtualvision.webp"
+    },
+    {
+     "name": "Visionix",
+     "logo": "img/vendors/visionix.webp"
+    },
+    {
+     "name": "ZEISS",
+     "logo": "img/vendors/zeiss.webp"
+    }
+   ],
+   "slug": "equipment"
+  },
+  {
+   "name": "Financial Services/Card Processing",
+   "vendors": [
+    {
+     "name": "Oakmont Capital Services",
+     "logo": "img/vendors/oakmont-capital-services.webp"
+    },
+    {
+     "name": "Paychex",
+     "logo": "img/vendors/paychex.webp"
+    },
+    {
+     "name": "Ramsey SmartDollar",
+     "logo": "img/vendors/ramsey-smartdollar.webp"
+    },
+    {
+     "name": "Stearns Bank",
+     "logo": "img/vendors/stearns-bank.webp"
+    },
+    {
+     "name": "Viking Advisory Group",
+     "logo": "img/vendors/viking-advisory-group.webp"
+    }
+   ],
+   "slug": "financial-services-card-processing"
+  },
+  {
+   "name": "Frames & Sunwear",
+   "vendors": [
+    {
+     "name": "A&A Optical",
+     "logo": "img/vendors/aanda-optical.webp"
+    },
+    {
+     "name": "Altair",
+     "logo": "img/vendors/altair.webp"
+    },
+    {
+     "name": "Arbor",
+     "logo": "img/vendors/arbor.webp"
+    },
+    {
+     "name": "Aspex Eyewear Group",
+     "logo": "img/vendors/aspex-eyewear-group.webp"
+    },
+    {
+     "name": "Charmant",
+     "logo": "img/vendors/charmant.webp"
+    },
+    {
+     "name": "ClearVision Optical",
+     "logo": "img/vendors/clearvision-optical.webp"
+    },
+    {
+     "name": "ESE International",
+     "logo": "img/vendors/ese-international.webp"
+    },
+    {
+     "name": "Etnia Barcelona",
+     "logo": "img/vendors/etnia-barcelona.webp"
+    },
+    {
+     "name": "Europa Eyewear",
+     "logo": "img/vendors/europa-eyewear.webp"
+    },
+    {
+     "name": "Eyenavision",
+     "logo": "img/vendors/eyenavision.webp"
+    },
+    {
+     "name": "Eyes of Faith",
+     "logo": "img/vendors/eyes-of-faith.webp"
+    },
+    {
+     "name": "Eyewear Designs Ltd.",
+     "logo": "img/vendors/eyewear-designs-ltd.webp"
+    },
+    {
+     "name": "GSRX",
+     "logo": "img/vendors/gsrx.webp"
+    },
+    {
+     "name": "Ideal Optics",
+     "logo": "img/vendors/ideal-optics.webp"
+    },
+    {
+     "name": "Kenmark Eyewear",
+     "logo": "img/vendors/kenmark-eyewear.webp"
+    },
+    {
+     "name": "Kering Eyewear",
+     "logo": "img/vendors/kering-eyewear.webp"
+    },
+    {
+     "name": "L'Amy America",
+     "logo": "img/vendors/l-amy-america.webp"
+    },
+    {
+     "name": "Liberty",
+     "logo": "img/vendors/liberty.webp"
+    },
+    {
+     "name": "Luxottica",
+     "logo": "img/vendors/luxottica.webp"
+    },
+    {
+     "name": "Marchon",
+     "logo": "img/vendors/marchon.webp"
+    },
+    {
+     "name": "Marcolin",
+     "logo": "img/vendors/marcolin.webp"
+    },
+    {
+     "name": "Modern Optical International",
+     "logo": "img/vendors/modern-optical-international.webp"
+    },
+    {
+     "name": "MODO Eyewear",
+     "logo": "img/vendors/modo-eyewear.webp"
+    },
+    {
+     "name": "OVVO Optics",
+     "logo": "img/vendors/ovvo-optics.webp"
+    },
+    {
+     "name": "Poets Eyewear",
+     "logo": "img/vendors/poets-eyewear.webp"
+    },
+    {
+     "name": "RAEN",
+     "logo": "img/vendors/raen.webp"
+    },
+    {
+     "name": "Smilen Eyewear",
+     "logo": "img/vendors/smilen-eyewear.webp"
+    },
+    {
+     "name": "Studio Optyx",
+     "logo": "img/vendors/studio-optyx.webp"
+    },
+    {
+     "name": "The McGee Group",
+     "logo": "img/vendors/the-mcgee-group.webp"
+    },
+    {
+     "name": "Tura",
+     "logo": "img/vendors/tura.webp"
+    },
+    {
+     "name": "VisualEyes Eyewear",
+     "logo": "img/vendors/visualeyes-eyewear.webp"
+    },
+    {
+     "name": "VSP Vision",
+     "logo": "img/vendors/vsp-vision.webp"
+    },
+    {
+     "name": "WestGroupe",
+     "logo": "img/vendors/westgroupe.webp"
+    },
+    {
+     "name": "Wiley X",
+     "logo": "img/vendors/wiley-x.webp"
+    },
+    {
+     "name": "Your Brand Eyewear",
+     "logo": "img/vendors/your-brand-eyewear.webp"
+    }
+   ],
+   "slug": "frames-and-sunwear"
+  },
+  {
+   "name": "Insurance/EDI Solutions",
+   "vendors": [
+    {
+     "name": "TriZetto",
+     "logo": "img/vendors/trizetto.webp"
+    },
+    {
+     "name": "VSP Vision",
+     "logo": "img/vendors/vsp-vision-2.webp"
+    }
+   ],
+   "slug": "insurance-edi-solutions"
+  },
+  {
+   "name": "Marketing & eCommerce",
+   "vendors": [
+    {
+     "name": "Aloha",
+     "logo": "img/vendors/aloha.webp"
+    },
+    {
+     "name": "Contello",
+     "logo": "img/vendors/contello.webp"
+    },
+    {
+     "name": "Dr. Contact Lens",
+     "logo": "img/vendors/dr-contact-lens.webp"
+    },
+    {
+     "name": "Dry Eye Rescue",
+     "logo": "img/vendors/dry-eye-rescue.webp"
+    },
+    {
+     "name": "EyeCarePro",
+     "logo": "img/vendors/eyecarepro.webp"
+    },
+    {
+     "name": "LensQuote",
+     "logo": "img/vendors/lensquote.webp"
+    },
+    {
+     "name": "MediMarketing",
+     "logo": "img/vendors/medimarketing.webp"
+    },
+    {
+     "name": "Otto",
+     "logo": "img/vendors/otto.webp"
+    },
+    {
+     "name": "Private Practice Help",
+     "logo": "img/vendors/private-practice-help.webp"
+    },
+    {
+     "name": "Tangible",
+     "logo": "img/vendors/tangible.webp"
+    }
+   ],
+   "slug": "marketing-and-ecommerce"
+  },
+  {
+   "name": "Medical",
+   "vendors": [
+    {
+     "name": "BioTissue",
+     "logo": "img/vendors/biotissue.webp"
+    },
+    {
+     "name": "iOR Office-Based Surgery",
+     "logo": "img/vendors/ior-office-based-surgery.webp"
+    },
+    {
+     "name": "LKC Technologies",
+     "logo": "img/vendors/lkc-technologies.webp"
+    },
+    {
+     "name": "Opticyte",
+     "logo": "img/vendors/opticyte.webp"
+    },
+    {
+     "name": "Tixel",
+     "logo": "img/vendors/tixel-2.webp"
+    },
+    {
+     "name": "VirtualVision",
+     "logo": "img/vendors/virtualvision.webp"
+    }
+   ],
+   "slug": "medical"
+  },
+  {
+   "name": "Myopia Control",
+   "vendors": [
+    {
+     "name": "Treehouse Eyes",
+     "logo": "img/vendors/treehouse-eyes.webp"
+    }
+   ],
+   "slug": "myopia-control"
+  },
+  {
+   "name": "Optical Lab",
+   "vendors": [
+    {
+     "name": "ABB Optical Group",
+     "logo": "img/vendors/abb-optical-group-2.webp"
+    },
+    {
+     "name": "GSRX",
+     "logo": "img/vendors/gsrx.webp"
+    },
+    {
+     "name": "Neurolens",
+     "logo": "img/vendors/neurolens-2.webp"
+    },
+    {
+     "name": "VSP Vision",
+     "logo": "img/vendors/vsp-vision-3.webp"
+    },
+    {
+     "name": "ZEISS",
+     "logo": "img/vendors/zeiss-2.webp"
+    }
+   ],
+   "slug": "optical-lab"
+  },
+  {
+   "name": "Optical Supplies",
+   "vendors": [
+    {
+     "name": "CalOptix",
+     "logo": "img/vendors/caloptix.webp"
+    },
+    {
+     "name": "Marco Lombart",
+     "logo": "img/vendors/marco-lombart.webp"
+    },
+    {
+     "name": "My Medical Supply",
+     "logo": "img/vendors/my-medical-supply.webp"
+    },
+    {
+     "name": "Opti-Reps, Inc.",
+     "logo": "img/vendors/opti-reps-inc.webp"
+    },
+    {
+     "name": "Santinelli International",
+     "logo": "img/vendors/santinelli-international.webp"
+    },
+    {
+     "name": "Western Optical Supply",
+     "logo": "img/vendors/western-optical-supply.webp"
+    }
+   ],
+   "slug": "optical-supplies"
+  },
+  {
+   "name": "Pharma/Nutri",
+   "vendors": [
+    {
+     "name": "AbbVie",
+     "logo": "img/vendors/abbvie.webp"
+    },
+    {
+     "name": "Dry Eye Rescue",
+     "logo": "img/vendors/dry-eye-rescue.webp"
+    },
+    {
+     "name": "MacuHealth",
+     "logo": "img/vendors/macuhealth.webp"
+    },
+    {
+     "name": "OCuSOFT",
+     "logo": "img/vendors/ocusoft.webp"
+    },
+    {
+     "name": "Optase",
+     "logo": "img/vendors/optase.webp"
+    },
+    {
+     "name": "PRN Vision Group",
+     "logo": "img/vendors/prn-vision-group.webp"
+    },
+    {
+     "name": "Science Based Health",
+     "logo": "img/vendors/science-based-health.webp"
+    },
+    {
+     "name": "Tangible",
+     "logo": "img/vendors/tangible.webp"
+    },
+    {
+     "name": "Zocular",
+     "logo": "img/vendors/zocular.webp"
+    }
+   ],
+   "slug": "pharma-nutri"
+  },
+  {
+   "name": "Real Estate & Store Design",
+   "vendors": [
+    {
+     "name": "Eye Designs",
+     "logo": "img/vendors/eye-designs.webp"
+    },
+    {
+     "name": "Xite Healthcare Real Estate",
+     "logo": "img/vendors/xite-healthcare-real-estate.webp"
+    }
+   ],
+   "slug": "real-estate-and-store-design"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+  "researched": "2026-12-01",
+  "rows": [
+    {
+      "alliance": "Vision Source",
+      "owner": "EssilorLuxottica (through Essilor of America)",
+      "ownerType": "lens maker",
+      "since": "2015",
+      "fees": null,
+      "feesSource": null,
+      "source": {
+        "title": "Vision Source launches member dividends initiative program",
+        "publisher": "Eyes On Eyecare (Glance)",
+        "date": "2026-02-24",
+        "url": "https://glance.eyesoneyecare.com/stories/2026-02-24/vision-source-launches-member-dividends-initiative-program/"
+      },
+      "quote": "Established in 1991, owned by EssilorLuxottica, and headquartered in Kingwood, Texas",
+      "confidence": "high",
+      "note": "Vision Monday (2023-02-26, https://www.visionmonday.com/business/article/vision-source-next-program-reaches-a-milestone/) also says: 'Vision Source is a part of Essilor of America, which is a division of EssilorLuxottica.' Year 2015: Vision Source press release of 2015-07-30 (https://visionsource.com/about/news-media/press-releases/essilor-agrees-to-acquire-vision-source-to-further-support-independent-eye-care-professionals/) announced an agreement to be acquired by Essilor; the seller was Brazos Private Equity Partners. Headquartered in Kingwood, Texas."
+    },
+    {
+      "alliance": "IDOC (Independent Doctors of Optometric Care)",
+      "owner": "Investors Management Corporation (IMC), Raleigh, N.C.",
+      "ownerType": "other",
+      "since": "2016",
+      "fees": null,
+      "feesSource": null,
+      "source": {
+        "title": "Independent Doctors of Optometric Care (IDOC): Giving Independents a Competitive Advantage",
+        "publisher": "Vision Monday",
+        "date": "2018-04-16",
+        "url": "https://www.visionmonday.com/business/article/giving-independents-a-competitive-advantage/"
+      },
+      "quote": "In November 2016, Investors Management Corporation (IMC), a Raleigh, N.C.-based investment firm, acquired IDOC from The Riverside Co.",
+      "confidence": "medium",
+      "note": "Vision Monday called IMC 'a Raleigh, N.C. private investment firm' (2016-11-10, https://www.visionmonday.com/latest-news/article/investors-management-corporation-acquires-idoc-from-the-riverside-company-1/). In the 2018 article IDOC's CEO calls IMC 'a long-term, buy-and-hold family fund, so we are not owned by private equity', which is why the type is 'other'. The Riverside Company owned IDOC from 2012 to 2016. No 2023-2026 source read names the current owner. When IDOC combined with Three Rivers Optical, Vision Monday (2023-01-17) reported: 'The management teams of IDOC and Three Rivers Optical will continue as the leaders and owners in the combined company.' IDOC acquired the GSRx lab in 2026 (Vision Monday, 2026-03-09)."
+    },
+    {
+      "alliance": "PECAA (Professional Eye Care Associates of America)",
+      "owner": "VSP Vision",
+      "ownerType": "vision benefits company",
+      "since": "2022",
+      "fees": null,
+      "feesSource": null,
+      "source": {
+        "title": "PECAA Expands ECP Services With VSP Vision Support",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/pecaa-expands-ecp-services-with-vsp-vision-support/"
+      },
+      "quote": "When VSP Vision announced the acquisition of Professional Eyecare Associates of America (PECAA) last fall",
+      "confidence": "high",
+      "note": "The deal was announced 2022-09-30. VSP bought PECAA from Nautic Partners, described as a middle-market private equity firm (Vision Monday, https://www.visionmonday.com/business/article/vsp-vision-acquires-professional-eye-care-associates-of-america-pecaa). That article cites VSP's 'more than 85 million members'. The 2023 article says 'PECAA continues to operate independently from VSP Vision' and that PECAA was founded in 2006 by three independent ODs. Vision Monday (2024-09-09) reported that PECAA and VSP Vision extended a VSP Vision Exam Rebate for PECAA Max members through 2025."
+    },
+    {
+      "alliance": "The Eye Consortium (TEC)",
+      "owner": null,
+      "ownerType": "unknown",
+      "since": null,
+      "fees": "Free to join: no membership or administrative fees, no contract",
+      "feesSource": {
+        "title": "Membership Criteria",
+        "publisher": "The Eye Consortium (eyeconsortium.com)",
+        "date": "2026-03-19",
+        "url": "https://eyeconsortium.com/membership-criteria/"
+      },
+      "source": {
+        "title": "The Eye Consortium Adds 17 New Supplier Partners, Expanding Independent Vendor Ecosystem",
+        "publisher": "Vision Monday",
+        "date": "2026-06-05",
+        "url": "https://www.visionmonday.com/style/brands-and-designers/article/the-eye-consortium-adds-17-new-supplier-partners-expanding-independent-vendor-ecosystem"
+      },
+      "quote": "Built by independent doctors for independent doctors, TEC is a curated, independent-first platform",
+      "confidence": "medium",
+      "note": "No source read says who owns TEC. The quote says who built it, not who owns it. Founded in 2019 (Vision Monday, 2023-02-26). Robert Chu, OD and Matthew Alpert, OD are its co-founders and co-presidents (Vision Monday, 2026-11-25, https://www.visionmonday.com/eyecare/article/the-eye-consortium-hosts-inaugural-national-members-summit/). Its news releases carry a Fort Worth, Texas dateline. Fee wording on its site: 'TEC requires no membership or administrative fees, there is no contract and it is free to join!'"
+    },
+    {
+      "alliance": "CECOP USA",
+      "owner": "CECOP (global group of independent opticians and optometrists, founded 1996)",
+      "ownerType": "other",
+      "since": "2020",
+      "fees": "No membership fees",
+      "feesSource": {
+        "title": "CECOP USA: Helping ECPs ‘Where They Need it Most’",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/cecop-usa-helping-ecps-where-they-need-it-most"
+      },
+      "source": {
+        "title": "CECOP USA Partners With Pearlman Buying Group",
+        "publisher": "Vision Monday",
+        "date": "2023-11-01",
+        "url": "https://www.visionmonday.com/business/suppliers/article/cecop-usa-partners-with-pearlman-buying-group/"
+      },
+      "quote": "CECOP USA is 100 percent independent and privately owned, so we do not depend on any big manufacturer or adhere to any corporate bias.",
+      "confidence": "high",
+      "note": "The quote is from CECOP USA CEO Ignacio Macias. CECOP entered the U.S. by buying Combine Buying Group (Vision Monday, 2020-05-11, https://www.visionmonday.com/latest-news/article/global-independent-optical-association-cecop-enters-north-america-with-acquisition-of-combine-buying-group/). It then bought The Alliance Buying Group from Surgery Partners (Vision Monday, 2021-01-08) and Pearlman Buying Group (August 2023). Vision Monday (2020) names Jorge Rubio as CECOP's founder and CEO. No source read names CECOP's shareholders. Vision Monday (2023-11-01) reports 2,300 U.S. members and 10,000 worldwide."
+    },
+    {
+      "alliance": "Acquios Alliance",
+      "owner": "Its Acquios Advisors partners (Rick Guinotte, owner; Tim Merrigan, co-owner)",
+      "ownerType": "other",
+      "since": "2020",
+      "fees": "$50 per month (Vision Monday, February 2023). Vision Monday reported a one-time $50 sign-up fee in May 2022.",
+      "feesSource": {
+        "title": "Acquios Alliance Aims to ‘Empower Private Practices’ With Continued Growth and New Programs",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/acquios-alliance-aims-to-empower-private-practices-with-continued-growth-and-new-programs"
+      },
+      "source": {
+        "title": "Acquios Alliance Aims to ‘Empower Private Practices’ With Continued Growth and New Programs",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/acquios-alliance-aims-to-empower-private-practices-with-continued-growth-and-new-programs"
+      },
+      "quote": "Rick Guinotte, a business advisor and owner of Acquios Alliance",
+      "confidence": "high",
+      "note": "Founded in 2020 by the partners of Acquios Advisors, an advisory firm set up in 2015. Vision Monday (2021-08-02, https://www.visionmonday.com/business/article/experienced-acquios-team-focuses-on-success-of-private-practices/) also names 'co-owner and advisor, Tim Merrigan'. The sources do not say whether the owners are optometrists. The May 2022 fee is from https://mobile.visionmonday.com/business/article/acquios-alliance-working-to-help-indie-practices-remain-in-control (2022-05-20)."
+    },
+    {
+      "alliance": "Healthy Eyes Advantage (HEA)",
+      "owner": "VSP Vision (HEA was combined into PECAA)",
+      "ownerType": "vision benefits company",
+      "since": "2022",
+      "fees": null,
+      "feesSource": null,
+      "source": {
+        "title": "PECAA, Delivering More With HEA Adds New Resources, Tools",
+        "publisher": "Vision Monday",
+        "date": "2022-05-20",
+        "url": "https://www.visionmonday.com/business/article/pecaa-delivering-more-with-hea-adds-new-resources-tools/"
+      },
+      "quote": "the now combined PECAA and HEA groups, which have officially become “PECAA, Delivering more with HEA” after a deal combined the two entities in the summer of 2021",
+      "confidence": "high",
+      "note": "HEA no longer runs as a separate alliance. Private equity firm Nautic Partners formed it in November 2017 (Vision Monday, 2018-04-16, https://www.visionmonday.com/business/article/the-new-kid-on-the-block/). HEA's acquisition of PECAA completed on July 27, 2021 (Vision Monday, 2021-08-02, https://www.visionmonday.com/business/article/healthy-eyes-advantage-hea-expands-with-deal-for-pecaa/). Nautic Partners sold the combined PECAA to VSP Vision on 2022-09-30 (see the PECAA row). The quote documents the merger; the VSP ownership comes from the PECAA sources."
+    },
+    {
+      "alliance": "Opti-Port",
+      "owner": "EssilorLuxottica (through Essilor of America)",
+      "ownerType": "lens maker",
+      "since": "2016",
+      "fees": null,
+      "feesSource": null,
+      "source": {
+        "title": "Opti-Port: Driving Profitability and Growth for Its Members",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/optiport-driving-profitability-and-growth-for-its-members"
+      },
+      "quote": "Opti-Port is a part of Essilor of America, which is a division of EssilorLuxottica.",
+      "confidence": "high",
+      "note": "Year 2016 is from Vision Monday, 2016-04-21 (https://www.visionmonday.com/latest-news/article/essilor-acquires-optiport-a-national-multioffice-ecp-alliance-1). Its headline says 'Essilor Acquires Opti-Port', but the text says Essilor of America 'made an investment in Opti-Port'. Opti-Port is an alliance of multi-office practices. It shares a general manager (Jason Lake, OD) with PERC, and EssilorLuxottica executives addressed PERC and Opti-Port members at the November 2026 Fall Elevate conference (Vision Monday, 2026-11-12)."
+    },
+    {
+      "alliance": "PERC (Professional Eyecare Resource Cooperative)",
+      "owner": "EssilorLuxottica (through Essilor of America)",
+      "ownerType": "lens maker",
+      "since": "2015",
+      "fees": "No-charge membership",
+      "feesSource": {
+        "title": "PERC: Harnessing Buying Power to Improve Independents’ Bottom Line",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/perc-harnessing-buying-power-to-improve-independents-bottom-line/"
+      },
+      "source": {
+        "title": "PERC: Harnessing Buying Power to Improve Independents’ Bottom Line",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/perc-harnessing-buying-power-to-improve-independents-bottom-line/"
+      },
+      "quote": "PERC is a part of Essilor of America, which is a division of EssilorLuxottica.",
+      "confidence": "high",
+      "note": "Year 2015: Vision Monday (2016-04-21, same URL as the Opti-Port row) lists 'Professional Eyecare Resource Cooperative (PERC) and Infinity Vision Alliance (IVA) in November, 2015' among Essilor's acquisitions. Founded in 2008 and described as a doctor alliance. Fee wording: 'The group’s no charge, risk-free membership model is open to all private practices.' It shares a general manager with Opti-Port (Vision Monday, 2026-11-12)."
+    },
+    {
+      "alliance": "ADO Practice Solutions",
+      "owner": "Walman Optical, part of EssilorLuxottica",
+      "ownerType": "lens maker",
+      "since": "2022",
+      "fees": "Flat-fee membership with no contract; members can cancel any time (amount not stated)",
+      "feesSource": {
+        "title": "ADO Practice Solutions: A Doctor Alliance With Buying Group Benefits",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://mobile.visionmonday.com/business/article/ado-practice-solutions-a-doctor-alliance-with-buying-group-benefits"
+      },
+      "source": {
+        "title": "ADO Sets Itself Apart With Unique Lens, Frames and Marketing Services",
+        "publisher": "Vision Monday",
+        "date": "2022-05-20",
+        "url": "https://www.visionmonday.com/business/article/ado-sets-itself-apart-with-unique-lens-frames-and-marketing-services"
+      },
+      "quote": "ADO Practice Solutions is owned by Walman Optical, a part of the EssilorLuxottica Group.",
+      "confidence": "high",
+      "note": "Year 2022: EssilorLuxottica closed its purchase of Walman, whose companies include ADO Practice Solutions (Vision Monday, 2022-03-02, https://www.visionmonday.com/business/article/essilorluxottica-closes-acquisition-of-walman/). That article calls Walman 'a top wholesale distributor of Essilor lenses'. Before that, ADO was 'a wholly owned unit of Walman', which was then employee-owned (Vision Monday, 2018-04-16). ADO was founded in 1982."
+    },
+    {
+      "alliance": "IOP Network (Independent Optometric Partners)",
+      "owner": "Practicing optometrists (doctor-owned)",
+      "ownerType": "doctor-owned",
+      "since": null,
+      "fees": "Fee free (no membership fee)",
+      "feesSource": {
+        "title": "How Alliances Add Value for 2023",
+        "publisher": "Optometric Management",
+        "date": "2023-04-01",
+        "url": "https://optometricmanagement.com/issues/2023/april/how-alliances-add-value-for-2023/"
+      },
+      "source": {
+        "title": "IOP: Independent Optometric Partners – Lowering The Pressure On Your Practice",
+        "publisher": "IOP (iopnetwork.net)",
+        "date": "2026-12-01",
+        "url": "https://iopnetwork.net/"
+      },
+      "quote": "our independent doctor-owned alliance",
+      "confidence": "high",
+      "note": "The source is IOP's own website, which is undated, so the date given is the day it was read. Eyecare Business (2020-03-01, https://eyecarebusiness.com/supplements/2020/the-od-connection-march/the-od-connection-the-players-part-2/) says: 'IOP is doctor-owned and not affiliated with private equity or commercial interests.' Optometric Management included IOP in its April 2023 annual alliance coverage. No founding year was found."
+    },
+    {
+      "alliance": "I Care Co-op",
+      "owner": "Its member optometrists (cooperative)",
+      "ownerType": "doctor-owned",
+      "since": "1984",
+      "fees": "No annual or monthly fees",
+      "feesSource": {
+        "title": "I Care Co-op: ‘Built for ODs by ODs’",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/i-care-coop-built-for-ods-by-ods"
+      },
+      "source": {
+        "title": "I Care Co-op: ‘Built for ODs by ODs’",
+        "publisher": "Vision Monday",
+        "date": "2023-02-26",
+        "url": "https://www.visionmonday.com/business/article/i-care-coop-built-for-ods-by-ods"
+      },
+      "quote": "the I Care Co-op is a true cooperative of independent optometrists (55 offices)",
+      "confidence": "medium",
+      "note": "Optometrists in Rhode Island set it up in 1984. It is small (55 offices). The article calls it a cooperative of member ODs but never uses the word 'owned'."
+    }
+  ],
+  "excluded": [
+    {
+      "alliance": "VIEW Optometry",
+      "reason": "Launched February 2026. Review of Optometric Business (2026-02-09, https://reviewob.com/view-optometry-launches-doctor-led-alliance-to-strengthen-independent-eye-care/) calls it a 'doctor-led alliance' founded by Tommy Lucas, OD and Mary Kate Walters, OD, FAAO. Optometric Management (https://optometricmanagement.com/news/2026/view-optometry-launches-doctorled-alliance/) says it is 'powered by ABB Business Solutions'. No source read says who owns it or how big it is."
+    },
+    {
+      "alliance": "Primary EyeCare Network (PEN)",
+      "reason": "The only source read is Vision Monday, 2018-04-16 (https://www.visionmonday.com/business/article/increasing-scale-with-recent-additions/): 'Primary Eyecare Network (PEN), a division of ABB Optical Group, was founded in 1984 by a group of private optometrists.' No 2021-2026 coverage was found, so its current status is unverified."
+    },
+    {
+      "alliance": "Villavecchia Buying Group",
+      "reason": "The only source read is Vision Monday, 2018-04-16 (https://www.visionmonday.com/business/article/family-owned-and-operated-for-almost-40-years/): 'It continues to operate as a family-owned business'. It then had 1,400 accounts in 22 states, mostly in the Northeast. No 2021-2026 coverage was found, so its current status is unverified."
+    },
+    {
+      "alliance": "OD Excellence",
+      "reason": "Vision Monday's 2018-04-16 profile (https://www.visionmonday.com/business/article/driving-patients-to-practices/) gives 835 members and names a co-founder, but does not say who owns the group. No newer coverage was found."
+    },
+    {
+      "alliance": "Infinity Vision Alliance (IVA)",
+      "reason": "Vision Monday (2016-04-21) says Essilor acquired IVA in November 2015. No later coverage was found, so it is unclear whether IVA still operates on its own."
+    },
+    {
+      "alliance": "Combine Buying Group, The Alliance Buying Group, Pearlman Buying Group",
+      "reason": "Not separate owners. All three were bought by CECOP or CECOP USA (Vision Monday 2020-05-11, 2021-01-08 and 2023-11-01). See the CECOP USA row."
+    },
+    {
+      "alliance": "ABB OneBill",
+      "reason": "Vision Monday's February 2023 alliances report profiles it as a consolidated billing service for independent ECPs, not a membership alliance. Its ownership was not researched."
+    }
+  ]
+}

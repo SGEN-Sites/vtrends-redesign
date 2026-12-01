@@ -1,0 +1,50 @@
+/* ---------- focus on scroll: sections arrive slightly soft and snap sharp near the centre ---------- */
+/* hidden states are gated on html.js; a 2.5 s fail-safe adds .reveal-all; the end state carries no filter */
+html.js [data-focus]{transition:filter .9s var(--ease),opacity .9s var(--ease),translate .9s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+html.js [data-focus]:not(.is-focus){filter:blur(5px);opacity:.3;translate:0 22px}
+html.js.reveal-all [data-focus]{filter:none;opacity:1;translate:none}
+@media (max-width:760px){html.js [data-focus]:not(.is-focus){filter:none;opacity:0;translate:0 18px}}
+
+/* 3D tilt + glint (fine pointers only; JS writes --rx/--ry/--mx/--my and injects .fx-glint) */
+[data-tilt]{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--lift,0px));transition:transform .5s var(--ease),box-shadow var(--t2) var(--ease);will-change:auto}
+[data-tilt].is-tilting{transition:transform .12s linear,box-shadow var(--t2);--lift:-4px}
+.fx-glint{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.26),rgba(127,211,242,.08) 30%,transparent 55%);mix-blend-mode:soft-light}
+.is-tilting>.fx-glint{opacity:1}
+.lenscard>.fx-glint,.story>.fx-glint,.event>.fx-glint{mix-blend-mode:normal;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(39,170,225,.1),transparent 55%)}
+
+/* light sweep across tier and service cards */
+.fx-sweep{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:3}
+.fx-sweep::before{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22) 45%,rgba(127,211,242,.18) 55%,transparent);transform:skewX(-14deg) translateX(0);transition:transform 1s var(--ease)}
+[data-sweep]:hover>.fx-sweep::before{transform:skewX(-14deg) translateX(420%)}
+.lenscard>.fx-sweep::before,.stier>.fx-sweep::before{background:linear-gradient(100deg,transparent,rgba(39,170,225,.12) 50%,transparent)}
+
+/* parallax depth objects (JS writes --py on [data-depth]; transform only) */
+[data-depth]{translate:0 var(--py,0px);will-change:translate}
+.float[data-depth]{animation:floaty 9s var(--ease-io) infinite alternate}
+@keyframes floaty{from{transform:rotate(-4deg)}to{transform:rotate(5deg) translateY(-10px)}}
+.svcband__frame[data-depth]{animation-name:floatyFrame}
+@keyframes floatyFrame{from{transform:rotate(-9deg)}to{transform:rotate(-4deg) translateY(-12px)}}
+
+/* animated gradients: the navy rooms breathe their key light slowly */
+@property --lx{syntax:"<percentage>";inherits:false;initial-value:88%}
+.band--navy{animation:keyLight 24s var(--ease-io) infinite alternate}
+@keyframes keyLight{from{--lx:88%}to{--lx:62%}}
+
+/* magnetic buttons (fine pointer; JS writes --bx/--by) */
+.btn[data-magnetic]{translate:var(--bx,0) var(--by,0)}
+
+/* ---------- reduced motion: everything still, everything visible ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  html.js [data-focus]:not(.is-focus){filter:none;opacity:1;translate:none}
+  html.js .snellen:not(.is-focused) .snellen__l{filter:none;opacity:1}
+  html.js .cmp__wrap:not(.is-done) tbody tr:not(.is-in){filter:none;opacity:1}
+  html.js .reimb__r:not(.is-focus) .reimb__bar span,html.js .bars:not(.is-focus) .bars__bar{transform:none}
+  [data-tilt]{transform:none!important}
+  .marquee{overflow-x:auto;-webkit-mask:none;mask:none}
+  .marquee__row[aria-hidden]{display:none}
+  .hero__video,.hero__gl,.snellen__loupe{display:none!important}
+  .splash{display:none!important}
+  html.splash-on .hero__copy,html.splash-on .hero__plate{animation:none!important}
+}
+@media (forced-colors:active){.lensglass,.tier,.svc{border:1px solid CanvasText}}

@@ -1,0 +1,851 @@
+{
+ "source": "https://www.vtrends.us/vendor-partners",
+ "captured": "2026-12-01",
+ "categories": [
+  {
+   "category": "Business Services",
+   "logos": [
+    {
+     "alt": "Adit",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Adit.png?width=136&height=136&name=Adit.png",
+     "w": 136,
+     "h": 136
+    },
+    {
+     "alt": "adp",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/adp.png?width=151&height=151&name=adp.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "Aloha Logo Registered Mark",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Aloha%20Logo%20Registered%20Mark.png?width=153&height=41&name=Aloha%20Logo%20Registered%20Mark.png",
+     "w": 153,
+     "h": 41
+    },
+    {
+     "alt": "idefend-4",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/idefend-4.png?width=155&height=155&name=idefend-4.png",
+     "w": 155,
+     "h": 155
+    },
+    {
+     "alt": "OPTIREPS",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OPTIREPS.png?width=153&height=151&name=OPTIREPS.png",
+     "w": 153,
+     "h": 151
+    },
+    {
+     "alt": "Smart Dollar",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Smart%20Dollar.png?width=150&height=150&name=Smart%20Dollar.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "tech-assurance",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/tech-assurance.png?width=151&height=151&name=tech-assurance.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Teem_Logo-png.png?width=150&height=52&name=Teem_Logo-png.png",
+     "w": 150,
+     "h": 52
+    },
+    {
+     "alt": "TropicalCELogo",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/TropicalCELogo.jpg?width=154&height=100&name=TropicalCELogo.jpg",
+     "w": 154,
+     "h": 100
+    },
+    {
+     "alt": "Viking_Logo_Blue",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Viking_Logo_Blue.png?width=147&height=52&name=Viking_Logo_Blue.png",
+     "w": 147,
+     "h": 52
+    },
+    {
+     "alt": "WaveRFID",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/WaveRFID.png?width=161&height=146&name=WaveRFID.png",
+     "w": 161,
+     "h": 146
+    }
+   ]
+  },
+  {
+   "category": "Consulting",
+   "logos": [
+    {
+     "alt": "Kattouf-Consulting-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Kattouf-Consulting-png.png?width=150&height=150&name=Kattouf-Consulting-png.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/PPP%20Logo-png.png?width=150&height=150&name=PPP%20Logo-png.png",
+     "w": 150,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "category": "Contact Lens Distributors",
+   "logos": [
+    {
+     "alt": "ABB-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ABB-png.png?width=150&height=151&name=ABB-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "fait square screen",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/fait%20square%20screen.png?width=150&height=150&name=fait%20square%20screen.png",
+     "w": 150,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "category": "Contact Lens Manufacturers",
+   "logos": [
+    {
+     "alt": "ABB-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ABB-png.png?width=150&height=151&name=ABB-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "Alcon-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Alcon-1.png?width=151&height=151&name=Alcon-1.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "Bausch",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Bausch.png?width=151&height=151&name=Bausch.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "Cooper",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Cooper.png?width=151&height=151&name=Cooper.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "J&J",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/J%26J.png?width=150&height=150&name=J%26J.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "NassauOOGP-png-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/NassauOOGP-png-1.png?width=150&height=150&name=NassauOOGP-png-1.png",
+     "w": 150,
+     "h": 150
+    }
+   ]
+  },
+  {
+   "category": "Dry Eye Protocol",
+   "logos": [
+    {
+     "alt": "BlephEx",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/BlephEx.png?width=150&height=151&name=BlephEx.png",
+     "w": 150,
+     "h": 151
+    }
+   ]
+  },
+  {
+   "category": "EHR/Practice Analytics",
+   "logos": [
+    {
+     "alt": "ABB Analyze",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ABB%20Analyze.png?width=150&height=150&name=ABB%20Analyze.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Crystal-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Crystal-png.png?width=150&height=151&name=Crystal-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/FF-Stacked-Col-Gradient%201750x1950-png-2.png?width=129&height=144&name=FF-Stacked-Col-Gradient%201750x1950-png-2.png",
+     "w": 129,
+     "h": 144
+    },
+    {
+     "alt": "Eyefinity_logo",
+     "src": "https://www.vtrends.us/hubfs/Eyefinity_logo.svg",
+     "w": 130,
+     "h": 59
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/logo-webp.webp?width=149&height=50&name=logo-webp.webp",
+     "w": 149,
+     "h": 50
+    }
+   ]
+  },
+  {
+   "category": "Equipment",
+   "logos": [
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Carrot%20-%20Eigengrau%20(1)-png.png?width=138&height=33&name=Carrot%20-%20Eigengrau%20(1)-png.png",
+     "w": 138,
+     "h": 33
+    },
+    {
+     "alt": "images (6)",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/images%20(6).png?width=161&height=94&name=images%20(6).png",
+     "w": 161,
+     "h": 94
+    },
+    {
+     "alt": "Eyessential Solutions",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Eyessential%20Solutions.png?width=153&height=123&name=Eyessential%20Solutions.png",
+     "w": 153,
+     "h": 123
+    },
+    {
+     "alt": "ML_HORIZONTAL-LOGO-KO-blog",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ML_HORIZONTAL-LOGO-KO-blog.png?width=148&height=148&name=ML_HORIZONTAL-LOGO-KO-blog.png",
+     "w": 148,
+     "h": 148
+    },
+    {
+     "alt": "Logo+-+MDelite.com",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/MDElite/Logo+-+MDelite.com.webp?width=158&height=79&name=Logo+-+MDelite.com.webp",
+     "w": 158,
+     "h": 79
+    },
+    {
+     "alt": "Neurolens-png-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Neurolens-png-1.png?width=150&height=150&name=Neurolens-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OKOjd9T5v8kGEO29HAYDk5EZ5s91716894195082_200x200-png.png?width=154&height=154&name=OKOjd9T5v8kGEO29HAYDk5EZ5s91716894195082_200x200-png.png",
+     "w": 154,
+     "h": 154
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OCULUS-Compact-Logo-jpg.jpeg?width=121&height=101&name=OCULUS-Compact-Logo-jpg.jpeg",
+     "w": 121,
+     "h": 101
+    },
+    {
+     "alt": "olleyeslogogreen",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/olleyeslogogreen.png?width=155&height=47&name=olleyeslogogreen.png",
+     "w": 155,
+     "h": 47
+    },
+    {
+     "alt": "2fa57d44-ae6e-4381-a460-d545e67a0368",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/2fa57d44-ae6e-4381-a460-d545e67a0368.png?width=133&height=85&name=2fa57d44-ae6e-4381-a460-d545e67a0368.png",
+     "w": 133,
+     "h": 85
+    },
+    {
+     "alt": "plusoptix-logo",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/plusoptix-logo.webp?width=159&height=66&name=plusoptix-logo.webp",
+     "w": 159,
+     "h": 66
+    },
+    {
+     "alt": "Santinelli-png-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Santinelli-png-1.png?width=150&height=150&name=Santinelli-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Lockup=wordmark%2c%20Background=Light%2c%20Color=Brown%2c%20Trademark=True-png.png?width=125&height=43&name=Lockup=wordmark%2c%20Background=Light%2c%20Color=Brown%2c%20Trademark=True-png.png",
+     "w": 125,
+     "h": 43
+    },
+    {
+     "alt": "Topcon-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Topcon-png.png?width=150&height=151&name=Topcon-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "logo-google",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/logo-google.webp?width=153&height=153&name=logo-google.webp",
+     "w": 153,
+     "h": 153
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/150x150%20visionix%20logo-jpg.jpeg?width=150&height=150&name=150x150%20visionix%20logo-jpg.jpeg",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Zeiss-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Zeiss-png.png?width=146&height=147&name=Zeiss-png.png",
+     "w": 146,
+     "h": 147
+    }
+   ]
+  },
+  {
+   "category": "Financial Services/Card Processing",
+   "logos": [
+    {
+     "alt": "OCS-JAML-Main_600x340-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OCS-JAML-Main_600x340-1.jpg?width=149&height=85&name=OCS-JAML-Main_600x340-1.jpg",
+     "w": 149,
+     "h": 85
+    },
+    {
+     "alt": "paychex",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/paychex.png?width=151&height=151&name=paychex.png",
+     "w": 151,
+     "h": 151
+    },
+    {
+     "alt": "Smart Dollar",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Smart%20Dollar.png?width=150&height=150&name=Smart%20Dollar.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Stearns-Bank-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Stearns-Bank-png.png?width=150&height=151&name=Stearns-Bank-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "Viking_Logo_Blue",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Viking_Logo_Blue.png?width=155&height=55&name=Viking_Logo_Blue.png",
+     "w": 155,
+     "h": 55
+    }
+   ]
+  },
+  {
+   "category": "Financial Wellness",
+   "logos": []
+  },
+  {
+   "category": "Frames & Sunwear",
+   "logos": [
+    {
+     "alt": "A&A-Optical-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/A%26A-Optical-png.png?width=150&height=151&name=A%26A-Optical-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "Altair-tagline",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Altair-tagline.png?width=135&height=41&name=Altair-tagline.png",
+     "w": 135,
+     "h": 41
+    },
+    {
+     "alt": "Arbor",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Arbor.png?width=150&height=150&name=Arbor.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Aspex-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Aspex-png.png?width=150&height=151&name=Aspex-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "Charmant-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Charmant-png.png?width=150&height=151&name=Charmant-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "ClearVision",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ClearVision.png?width=150&height=150&name=ClearVision.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "eastern_states_eyewear_logo",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/eastern_states_eyewear_logo.jpeg?width=122&height=122&name=eastern_states_eyewear_logo.jpeg",
+     "w": 122,
+     "h": 122
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/EtniaBarcelona_LOGOjp-jpg.jpeg?width=172&height=46&name=EtniaBarcelona_LOGOjp-jpg.jpeg",
+     "w": 172,
+     "h": 46
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Europa-Eyewear-png-2.png?width=150&height=151&name=Europa-Eyewear-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/New%20Eyenavision%20Logo%20BlkBlue-jpg.jpeg?width=159&height=39&name=New%20Eyenavision%20Logo%20BlkBlue-jpg.jpeg",
+     "w": 159,
+     "h": 39
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Eyes-of-Faith-png-2.png?width=145&height=146&name=Eyes-of-Faith-png-2.png",
+     "w": 145,
+     "h": 146
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Eyewear%20Designs%20LTD%20logo-png.png?width=158&height=10&name=Eyewear%20Designs%20LTD%20logo-png.png",
+     "w": 158,
+     "h": 10
+    },
+    {
+     "alt": "GSRX-white-background-png-2",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/GSRX-white-background-png-2.png?width=150&height=150&name=GSRX-white-background-png-2.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Ideal%20Optics-jpg.jpeg?width=150&height=150&name=Ideal%20Optics-jpg.jpeg",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Kenmark-FullColor-Logo26-150x150-png.png?width=150&height=150&name=Kenmark-FullColor-Logo26-150x150-png.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Kering-Eyewear-png-2.png?width=150&height=151&name=Kering-Eyewear-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/LAmy-America-png-2.png?width=153&height=154&name=LAmy-America-png-2.png",
+     "w": 153,
+     "h": 154
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/images%20(7)-png.png?width=121&height=158&name=images%20(7)-png.png",
+     "w": 121,
+     "h": 158
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Luxottica-png-2.png?width=150&height=151&name=Luxottica-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Marchon-png-2.png?width=150&height=151&name=Marchon-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Marcolin-png-2.png?width=150&height=151&name=Marcolin-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Modern-Optical-png-2.png?width=150&height=151&name=Modern-Optical-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "download",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/download.webp?width=144&height=79&name=download.webp",
+     "w": 144,
+     "h": 79
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OVVO-Optics-png-1.png?width=150&height=151&name=OVVO-Optics-png-1.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "images (5)",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/images%20(5).png?width=152&height=101&name=images%20(5).png",
+     "w": 152,
+     "h": 101
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/raen-webp.webp?width=147&height=147&name=raen-webp.webp",
+     "w": 147,
+     "h": 147
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Smilen-Eyewear-png-1.png?width=150&height=151&name=Smilen-Eyewear-png-1.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "studio-optyx-logo-1024x345-1",
+     "src": "https://www.vtrends.us/hubfs/studio-optyx-logo-1024x345-1.avif",
+     "w": 147,
+     "h": 98
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/The-McGee-Group-png-2.png?width=150&height=151&name=The-McGee-Group-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Tura-png-2.png?width=150&height=151&name=Tura-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "VisualEyes_Logo_HiRes_Web_Color LLC UPDATE",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/VisualEyes_Logo_HiRes_Web_Color%20LLC%20UPDATE.jpg?width=145&height=61&name=VisualEyes_Logo_HiRes_Web_Color%20LLC%20UPDATE.jpg",
+     "w": 145,
+     "h": 61
+    },
+    {
+     "alt": "VSP_Vision_Logotype_RGB",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/VSP_Vision_Logotype_RGB.png?width=145&height=22&name=VSP_Vision_Logotype_RGB.png",
+     "w": 145,
+     "h": 22
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/WestGroupe-png-2.png?width=150&height=151&name=WestGroupe-png-2.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "Wiley-X-logo",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Wiley-X-logo.png?width=157&height=88&name=Wiley-X-logo.png",
+     "w": 157,
+     "h": 88
+    },
+    {
+     "alt": "817497",
+     "src": "https://www.vtrends.us/hubfs/817497.avif",
+     "w": 129,
+     "h": 101
+    }
+   ]
+  },
+  {
+   "category": "Insurance/EDI Solutions",
+   "logos": [
+    {
+     "alt": "Trizetto-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Trizetto-png.png?width=150&height=151&name=Trizetto-png.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "VSP-Vision",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/VSP-Vision.png?width=164&height=82&name=VSP-Vision.png",
+     "w": 164,
+     "h": 82
+    }
+   ]
+  },
+  {
+   "category": "Marketing & eCommerce",
+   "logos": [
+    {
+     "alt": "Aloha Logo Registered Mark",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Aloha%20Logo%20Registered%20Mark.png?width=164&height=44&name=Aloha%20Logo%20Registered%20Mark.png",
+     "w": 164,
+     "h": 44
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Black%20-%20Wordmark@2x-png.png?width=149&height=44&name=Black%20-%20Wordmark@2x-png.png",
+     "w": 149,
+     "h": 44
+    },
+    {
+     "alt": "Dr. Contact Lens267",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Dr.%20Contact%20Lens/Dr.%20Contact%20Lens267.jpg?width=142&height=72&name=Dr.%20Contact%20Lens267.jpg",
+     "w": 142,
+     "h": 72
+    },
+    {
+     "alt": "0x0",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/0x0.png?width=159&height=71&name=0x0.png",
+     "w": 159,
+     "h": 71
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/eyecarepro-png-1.png?width=150&height=150&name=eyecarepro-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "logo-shrink",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/logo-shrink.png?width=149&height=32&name=logo-shrink.png",
+     "w": 149,
+     "h": 32
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/MediMarketing-png-1.png?width=154&height=18&name=MediMarketing-png-1.png",
+     "w": 154,
+     "h": 18
+    },
+    {
+     "alt": "images (2)",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/images%20(2).png?width=131&height=45&name=images%20(2).png",
+     "w": 131,
+     "h": 45
+    },
+    {
+     "alt": "images (3)",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/images%20(3).png?width=159&height=73&name=images%20(3).png",
+     "w": 159,
+     "h": 73
+    },
+    {
+     "alt": "Social_Share_img",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Social_Share_img.webp?width=151&height=79&name=Social_Share_img.webp",
+     "w": 151,
+     "h": 79
+    }
+   ]
+  },
+  {
+   "category": "Medical",
+   "logos": [
+    {
+     "alt": "BioTissue",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/BioTissue.png?width=150&height=150&name=BioTissue.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/iOR-logo-tagline-webp.webp?width=151&height=59&name=iOR-logo-tagline-webp.webp",
+     "w": 151,
+     "h": 59
+    },
+    {
+     "alt": "LKC_logo_RGB_color_no_tagline_mini_400px",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/LKC_logo_RGB_color_no_tagline_mini_400px.webp?width=155&height=78&name=LKC_logo_RGB_color_no_tagline_mini_400px.webp",
+     "w": 155,
+     "h": 78
+    },
+    {
+     "alt": "Opticyte",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Opticyte.png?width=155&height=73&name=Opticyte.png",
+     "w": 155,
+     "h": 73
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Lockup=wordmark%2c%20Background=Light%2c%20Color=Brown%2c%20Trademark=True-png-1.png?width=142&height=49&name=Lockup=wordmark%2c%20Background=Light%2c%20Color=Brown%2c%20Trademark=True-png-1.png",
+     "w": 142,
+     "h": 49
+    },
+    {
+     "alt": "logo-google",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/logo-google.webp?width=155&height=155&name=logo-google.webp",
+     "w": 155,
+     "h": 155
+    }
+   ]
+  },
+  {
+   "category": "Myopia Control",
+   "logos": [
+    {
+     "alt": "treehouse square",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/treehouse%20square.jpg?width=151&height=151&name=treehouse%20square.jpg",
+     "w": 151,
+     "h": 151
+    }
+   ]
+  },
+  {
+   "category": "Optical Lab",
+   "logos": [
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ABB-png-1.png?width=150&height=151&name=ABB-png-1.png",
+     "w": 150,
+     "h": 151
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/GSRX-white-background-png-2.png?width=150&height=150&name=GSRX-white-background-png-2.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Neurolens-png-2.png?width=150&height=150&name=Neurolens-png-2.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "VSP Vision_compressed",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/VSP%20Vision_compressed.png?width=163&height=82&name=VSP%20Vision_compressed.png",
+     "w": 163,
+     "h": 82
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Zeiss-png-2.png?width=150&height=151&name=Zeiss-png-2.png",
+     "w": 150,
+     "h": 151
+    }
+   ]
+  },
+  {
+   "category": "Optical Supplies",
+   "logos": [
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/CalOptix-png-1.png?width=150&height=150&name=CalOptix-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "ML_HORIZONTAL-LOGO-KO-blog",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ML_HORIZONTAL-LOGO-KO-blog.png?width=148&height=148&name=ML_HORIZONTAL-LOGO-KO-blog.png",
+     "w": 148,
+     "h": 148
+    },
+    {
+     "alt": "Final MMS Logo_021121-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Final%20MMS%20Logo_021121-png.png?width=158&height=20&name=Final%20MMS%20Logo_021121-png.png",
+     "w": 158,
+     "h": 20
+    },
+    {
+     "alt": "OPTIREPS",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OPTIREPS.png?width=148&height=146&name=OPTIREPS.png",
+     "w": 148,
+     "h": 146
+    },
+    {
+     "alt": "Santinelli-png-1",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Santinelli-png-1.png?width=150&height=150&name=Santinelli-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Western Optical Supply",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Western%20Optical%20Supply.jpg?width=150&height=24&name=Western%20Optical%20Supply.jpg",
+     "w": 150,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "category": "Pharma/Nutri",
+   "logos": [
+    {
+     "alt": "AbbVie_logo_logotype",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/AbbVie_logo_logotype.webp?width=140&height=91&name=AbbVie_logo_logotype.webp",
+     "w": 140,
+     "h": 91
+    },
+    {
+     "alt": "0x0",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/0x0.png?width=163&height=73&name=0x0.png",
+     "w": 163,
+     "h": 73
+    },
+    {
+     "alt": "macuhealth square",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/macuhealth%20square.jpg?width=148&height=148&name=macuhealth%20square.jpg",
+     "w": 148,
+     "h": 148
+    },
+    {
+     "alt": "OcuSOFT-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/OcuSOFT-png.png?width=155&height=155&name=OcuSOFT-png.png",
+     "w": 155,
+     "h": 155
+    },
+    {
+     "alt": "Optase",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Optase.png?width=150&height=150&name=Optase.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/PRN_LockUpGradient_PVGBlue-png.png?width=160&height=106&name=PRN_LockUpGradient_PVGBlue-png.png",
+     "w": 160,
+     "h": 106
+    },
+    {
+     "alt": "ScienceBasedHealth-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/ScienceBasedHealth-png.png?width=148&height=148&name=ScienceBasedHealth-png.png",
+     "w": 148,
+     "h": 148
+    },
+    {
+     "alt": "Social_Share_img",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Social_Share_img.webp?width=168&height=88&name=Social_Share_img.webp",
+     "w": 168,
+     "h": 88
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Zocular-png-1.png?width=138&height=138&name=Zocular-png-1.png",
+     "w": 138,
+     "h": 138
+    }
+   ]
+  },
+  {
+   "category": "Real Estate & Store Design",
+   "logos": [
+    {
+     "alt": "Eye-Designs-png",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/Eye-Designs-png.png?width=150&height=150&name=Eye-Designs-png.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "",
+     "src": "https://www.vtrends.us/hs-fs/hubfs/xite-realty-png-1.png?width=150&height=150&name=xite-realty-png-1.png",
+     "w": 150,
+     "h": 150
+    },
+    {
+     "alt": "Vision_Trends_2017_logo_White-01",
+     "src": "https://www.vtrends.us/hubfs/Vision_Trends_2017_logo_White-01.png",
+     "w": null,
+     "h": null
+    }
+   ]
+  }
+ ]
+}

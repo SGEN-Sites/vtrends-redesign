@@ -1,0 +1,20 @@
+/* ---------- integration fixes (loaded last; one commented rule each) ---------- */
+/* phone pass: standalone links reach 44px */
+@media (max-width:760px){
+  .crumbs a,.ftr__col a,.ftr__contact a,.ftr__members a,.ftr__links a,.ftr__cookie,.hero__plate-a,.openlist__i a{min-height:44px}
+  .sources a{display:inline-block;padding:10px 0}
+  .cite{display:inline-block;padding:6px 0}
+}
+/* phone pass: long card rows become swipe rows (the next card peeks in as the affordance) */
+@media (max-width:760px){
+  .svcgrid,.stories:not(.stories--full),.events,.who__pillars,.beliefs,.lcards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--gutter) * -1);padding:6px var(--gutter) 22px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .svcgrid::-webkit-scrollbar,.stories::-webkit-scrollbar,.events::-webkit-scrollbar,.who__pillars::-webkit-scrollbar,.beliefs::-webkit-scrollbar,.lcards::-webkit-scrollbar{display:none}
+  .svc,.story,.event,.pillar,.belief,.lcard{flex:0 0 84%;scroll-snap-align:start}
+  .svc--big{flex-basis:88%}
+  .who__pillars .who__means{display:none}
+  .stories:not(.stories--full){max-width:none}
+}
+/* phone pass: the bar's close control and citation links reach 44px */
+@media (max-width:760px){.sbar__x{width:44px;height:44px;top:-54px}.cite{padding:10px 0}.crumbs a{padding-inline:4px}}
+/* owner rule from earlier pitches: CTAs match sizes and use the full width on phones and tablets */
+@media (max-width:900px){.ctas{flex-direction:column;align-items:stretch}.ctas .btn{width:100%}.ctaband .ctas,.closer__grid--slim .ctas{width:100%}}

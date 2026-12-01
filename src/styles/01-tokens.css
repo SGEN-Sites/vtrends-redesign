@@ -1,0 +1,76 @@
+/* ==========================================================================
+   VISION TRENDS · "INTO FOCUS"
+   A premium eye clinic at first light: deep navy rooms, daylight through exam-room glass, clean lens glass with
+   a cyan rim, and the moment a soft line snaps sharp. Brand hexes measured from the client's logo and pitch
+   build; contrast measured 2026-12-01 (WCAG 2.x ratios in the comments).
+   ========================================================================== */
+@font-face{font-family:Figtree;font-style:normal;font-weight:800;font-display:swap;src:url(__ASSETS__fonts/figtree/800.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:700;font-display:swap;src:url(__ASSETS__fonts/figtree/700.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:600;font-display:swap;src:url(__ASSETS__fonts/figtree/600.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:400;font-display:swap;src:url(__ASSETS__fonts/outfit/regular.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(__ASSETS__fonts/outfit/500.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:600;font-display:swap;src:url(__ASSETS__fonts/outfit/600.woff2) format("woff2")}
+@font-face{font-family:Cinzel;font-style:normal;font-weight:500;font-display:swap;src:url(__ASSETS__fonts/cinzel/500.woff2) format("woff2")}
+/* size-matched fallbacks so a late web font does not re-wrap headings */
+@font-face{font-family:"Figtree Fallback";src:local("Arial");size-adjust:104%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:"Outfit Fallback";src:local("Arial");size-adjust:98%;ascent-override:100%;descent-override:26%;line-gap-override:0%}
+
+:root{
+  /* brand */
+  --navy:#15295a;        /* dominant. on #fff 14.0:1 */
+  --navy-2:#1c3570;
+  --navy-8:#0f2149;
+  --navy-9:#0b1838;      /* deep shadow; text on cyan buttons: 6.6:1 */
+  --ink:#203e7c;         /* logo ink, support. on #fff 10.3:1 */
+  --cyan:#27aae1;        /* actions, focus, lens rims ONLY. on navy 5.3:1. never white text on it (2.65:1) */
+  --cyan-hi:#45b8e8;
+  --rim:#7fd3f2;         /* lens rim highlight on dark: 10.1:1 on #0c1a3e */
+  --fog:#f2f6fb;         /* light ground */
+  --fog-2:#e7eef8;
+  --white:#fff;
+  --steel:#4d5a75;       /* secondary text on white 6.9:1, on fog 6.4:1 */
+  --line:#dbe3ee;
+  --text:#0e1a38;        /* body on fog 15.8:1 */
+  --on-navy:#eaf2ff;     /* on navy 12.5:1 */
+  --on-navy-2:#b9c7e2;   /* secondary on navy 8.2:1 */
+  --accent-dark:#a8c4f0; /* heading accent on navy 8.4:1 */
+  --ok:#0b7d4e;
+
+  /* type */
+  --f-display:Figtree,"Figtree Fallback",system-ui,sans-serif;
+  --f-body:Outfit,"Outfit Fallback",system-ui,sans-serif;
+  --f-serif:Cinzel,"Trajan Pro",Georgia,serif;
+  --fs-body:1.0625rem;   /* 17px */
+  --lh-body:1.65;
+  --fs-h1:clamp(2.45rem,3.4vw + 1.25rem,4.5rem);
+  --fs-h2:clamp(2rem,2.2vw + 1.15rem,3.15rem);
+  --fs-h3:1.3rem;
+  --fs-lede:clamp(1.08rem,.35vw + 1rem,1.28rem);
+
+  /* shape */
+  --r-btn:12px; --r-sm:10px; --r-md:18px; --r-lg:26px; --r-xl:34px; --r-pill:999px;
+  --wrap:1240px; --gutter:clamp(18px,4vw,40px);
+  --band-y:clamp(68px,8vw,124px);
+
+  /* depth */
+  --sh-1:0 1px 2px rgba(11,24,56,.06),0 10px 26px -14px rgba(11,24,56,.22);
+  --sh-2:0 2px 6px rgba(11,24,56,.06),0 26px 52px -26px rgba(11,24,56,.38);
+  --sh-3:0 44px 90px -40px rgba(4,10,28,.7);
+  --sh-up:0 -26px 52px -30px rgba(11,24,56,.35);
+
+  /* glass (optical lens: thin bright edge, slight refraction, cyan rim where light hits) */
+  --glass-fill:linear-gradient(155deg,rgba(255,255,255,.17),rgba(255,255,255,.05) 42%,rgba(255,255,255,.09));
+  --glass-edge:linear-gradient(135deg,rgba(255,255,255,.75),rgba(255,255,255,.08) 38%,rgba(127,211,242,.15) 70%,rgba(39,170,225,.85));
+  --glass-blur:16px;
+
+  /* motion */
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --t1:.25s; --t2:.5s; --t3:.9s;
+
+  /* chrome */
+  --util-h:34px; --hdr-h:74px; --bottom-stack:0px; --sbar-h:0px;
+  --z-hdr:60; --z-drawer:80; --z-sbar:55; --z-cbar:56; --z-splash:100;
+}
+@media (max-width:760px){:root{--hdr-h:64px;--util-h:0px;--glass-blur:10px;--fs-body:1.0625rem}}

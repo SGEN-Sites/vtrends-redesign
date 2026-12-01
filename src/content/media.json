@@ -1,0 +1,915 @@
+{
+ "logo": {
+  "full": {
+   "file": "img/brand/vt-logo-720.webp",
+   "w": 720,
+   "h": 314,
+   "kb": 27
+  },
+  "full360": {
+   "file": "img/brand/vt-logo-360.webp",
+   "w": 360,
+   "h": 157,
+   "kb": 13
+  },
+  "base": {
+   "file": "img/brand/vt-logo-base-720.webp",
+   "w": 720,
+   "h": 314,
+   "kb": 19
+  },
+  "eye": {
+   "file": "img/brand/vt-logo-eye-720.webp",
+   "w": 720,
+   "h": 314,
+   "kb": 8
+  },
+  "eyeBox": [
+   0.40486725663716816,
+   0.0,
+   0.834070796460177,
+   0.48984771573604063
+  ],
+  "ratio": 2.2944162436548226
+ },
+ "logoWhite": {
+  "full": {
+   "file": "img/brand/vt-logo-white-720.webp",
+   "w": 720,
+   "h": 314,
+   "kb": 19
+  },
+  "full360": {
+   "file": "img/brand/vt-logo-white-360.webp",
+   "w": 360,
+   "h": 157,
+   "kb": 9
+  }
+ },
+ "team": {
+  "michael-toups": {
+   "480": {
+    "file": "img/team/michael-toups-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 5
+   },
+   "240": {
+    "file": "img/team/michael-toups-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 4
+   },
+   "source": "032c39a9-Michael-20Toups-202.png"
+  },
+  "troy-hall": {
+   "480": {
+    "file": "img/team/troy-hall-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 7
+   },
+   "240": {
+    "file": "img/team/troy-hall-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 5
+   },
+   "source": "876e4549-Troy-20Hall.png"
+  },
+  "kyle-toups": {
+   "480": {
+    "file": "img/team/kyle-toups-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 7
+   },
+   "240": {
+    "file": "img/team/kyle-toups-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 5
+   },
+   "source": "10eeea81-Kyle-20Toups.png"
+  },
+  "elias-malespin": {
+   "480": {
+    "file": "img/team/elias-malespin-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 4
+   },
+   "240": {
+    "file": "img/team/elias-malespin-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 3
+   },
+   "source": "3f972395-Elias-20Malespin.png"
+  },
+  "erin-cochran": {
+   "480": {
+    "file": "img/team/erin-cochran-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 7
+   },
+   "240": {
+    "file": "img/team/erin-cochran-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 5
+   },
+   "source": "3f9929af-Erin-20Cochran.png"
+  },
+  "veronica-gonzalez": {
+   "480": {
+    "file": "img/team/veronica-gonzalez-480.webp",
+    "w": 290,
+    "h": 290,
+    "kb": 11
+   },
+   "240": {
+    "file": "img/team/veronica-gonzalez-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 8
+   },
+   "source": "928ab017-Veronica-20Gonzalez.png"
+  },
+  "crystal-patterson": {
+   "480": {
+    "file": "img/team/crystal-patterson-480.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 20
+   },
+   "240": {
+    "file": "img/team/crystal-patterson-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 5
+   },
+   "source": "8062a37a-Crystal_Patterson_00012-Edit.jpg"
+  },
+  "jackie-pelkey": {
+   "480": {
+    "file": "img/team/jackie-pelkey-480.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 11
+   },
+   "240": {
+    "file": "img/team/jackie-pelkey-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 4
+   },
+   "source": "8d253151-Jackie_Pelkey_00011-Edit.jpg"
+  },
+  "holly-schultz": {
+   "480": {
+    "file": "img/team/holly-schultz-480.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 22
+   },
+   "240": {
+    "file": "img/team/holly-schultz-240.webp",
+    "w": 240,
+    "h": 240,
+    "kb": 7
+   },
+   "source": "ad2b1f99-HollySchultz00004-Edit.jpg"
+  }
+ },
+ "events": {
+  "event-1": {
+   "1440": {
+    "file": "img/events/event-1-1440.webp",
+    "w": 1440,
+    "h": 810,
+    "kb": 77
+   },
+   "800": {
+    "file": "img/events/event-1-800.webp",
+    "w": 800,
+    "h": 450,
+    "kb": 37
+   }
+  },
+  "event-2": {
+   "1440": {
+    "file": "img/events/event-2-1440.webp",
+    "w": 1152,
+    "h": 648,
+    "kb": 65
+   },
+   "800": {
+    "file": "img/events/event-2-800.webp",
+    "w": 800,
+    "h": 450,
+    "kb": 39
+   }
+  },
+  "event-3": {
+   "1440": {
+    "file": "img/events/event-3-1440.webp",
+    "w": 1440,
+    "h": 810,
+    "kb": 70
+   },
+   "800": {
+    "file": "img/events/event-3-800.webp",
+    "w": 800,
+    "h": 450,
+    "kb": 34
+   }
+  }
+ },
+ "vendors": {
+  "aanda-optical.png": {
+   "file": "img/vendors/aanda-optical.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "abb-analyze.png": {
+   "file": "img/vendors/abb-analyze.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "abb-optical-group-2.png": {
+   "file": "img/vendors/abb-optical-group-2.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "abb-optical-group.png": {
+   "file": "img/vendors/abb-optical-group.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "abbvie.webp": {
+   "file": "img/vendors/abbvie.webp",
+   "w": 138,
+   "h": 25,
+   "kb": 1
+  },
+  "adit.png": {
+   "file": "img/vendors/adit.webp",
+   "w": 136,
+   "h": 136,
+   "kb": 1
+  },
+  "adp.png": {
+   "file": "img/vendors/adp.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 2
+  },
+  "alcon.png": {
+   "file": "img/vendors/alcon.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "aloha.png": {
+   "file": "img/vendors/aloha.webp",
+   "w": 153,
+   "h": 41,
+   "kb": 2
+  },
+  "altair.png": {
+   "file": "img/vendors/altair.webp",
+   "w": 135,
+   "h": 40,
+   "kb": 3
+  },
+  "arbor.png": {
+   "file": "img/vendors/arbor.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 8
+  },
+  "aspex-eyewear-group.png": {
+   "file": "img/vendors/aspex-eyewear-group.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "b-l.png": {
+   "file": "img/vendors/b-l.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "biotissue.png": {
+   "file": "img/vendors/biotissue.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "blephex.png": {
+   "file": "img/vendors/blephex.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "caloptix.png": {
+   "file": "img/vendors/caloptix.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 2
+  },
+  "carrot.png": {
+   "file": "img/vendors/carrot.webp",
+   "w": 138,
+   "h": 32,
+   "kb": 1
+  },
+  "charmant.png": {
+   "file": "img/vendors/charmant.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "clearvision-optical.png": {
+   "file": "img/vendors/clearvision-optical.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "contello.png": {
+   "file": "img/vendors/contello.webp",
+   "w": 114,
+   "h": 29,
+   "kb": 1
+  },
+  "coopervision.png": {
+   "file": "img/vendors/coopervision.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "crystal-practice-management.png": {
+   "file": "img/vendors/crystal-practice-management.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "dgh-technology-inc.png": {
+   "file": "img/vendors/dgh-technology-inc.webp",
+   "w": 161,
+   "h": 94,
+   "kb": 2
+  },
+  "dr-contact-lens.jpg": {
+   "file": "img/vendors/dr-contact-lens.webp",
+   "w": 142,
+   "h": 72,
+   "kb": 2
+  },
+  "dry-eye-rescue.png": {
+   "file": "img/vendors/dry-eye-rescue.webp",
+   "w": 159,
+   "h": 71,
+   "kb": 2
+  },
+  "ese-international.jpeg": {
+   "file": "img/vendors/ese-international.webp",
+   "w": 122,
+   "h": 122,
+   "kb": 2
+  },
+  "etnia-barcelona.jpeg": {
+   "file": "img/vendors/etnia-barcelona.webp",
+   "w": 172,
+   "h": 46,
+   "kb": 2
+  },
+  "europa-eyewear.png": {
+   "file": "img/vendors/europa-eyewear.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "eye-designs.png": {
+   "file": "img/vendors/eye-designs.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "eyecarepro.png": {
+   "file": "img/vendors/eyecarepro.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "eyefinity.svg": {
+   "file": "img/vendors/eyefinity.svg",
+   "w": 160,
+   "h": 80
+  },
+  "eyenavision.jpeg": {
+   "file": "img/vendors/eyenavision.webp",
+   "w": 159,
+   "h": 39,
+   "kb": 1
+  },
+  "eyepegasus.webp": {
+   "file": "img/vendors/eyepegasus.webp",
+   "w": 147,
+   "h": 46,
+   "kb": 3
+  },
+  "eyes-of-faith.png": {
+   "file": "img/vendors/eyes-of-faith.webp",
+   "w": 145,
+   "h": 145,
+   "kb": 1
+  },
+  "eyessential-solutions.png": {
+   "file": "img/vendors/eyessential-solutions.webp",
+   "w": 131,
+   "h": 88,
+   "kb": 3
+  },
+  "eyewear-designs-ltd.png": {
+   "file": "img/vendors/eyewear-designs-ltd.webp",
+   "w": 158,
+   "h": 9,
+   "kb": 1
+  },
+  "fait-distribution.png": {
+   "file": "img/vendors/fait-distribution.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "foxfire.png": {
+   "file": "img/vendors/foxfire.webp",
+   "w": 94,
+   "h": 106,
+   "kb": 2
+  },
+  "gsrx.png": {
+   "file": "img/vendors/gsrx.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 2
+  },
+  "ideal-optics.jpeg": {
+   "file": "img/vendors/ideal-optics.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "idefend-business.png": {
+   "file": "img/vendors/idefend-business.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "ior-office-based-surgery.webp": {
+   "file": "img/vendors/ior-office-based-surgery.webp",
+   "w": 147,
+   "h": 55,
+   "kb": 3
+  },
+  "johnson-and-johnson.png": {
+   "file": "img/vendors/johnson-and-johnson.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "kattouf-consulting-services-inc.png": {
+   "file": "img/vendors/kattouf-consulting-services-inc.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "kenmark-eyewear.png": {
+   "file": "img/vendors/kenmark-eyewear.webp",
+   "w": 142,
+   "h": 37,
+   "kb": 2
+  },
+  "kering-eyewear.png": {
+   "file": "img/vendors/kering-eyewear.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "l-amy-america.png": {
+   "file": "img/vendors/l-amy-america.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "lensquote.png": {
+   "file": "img/vendors/lensquote.webp",
+   "w": 149,
+   "h": 32,
+   "kb": 2
+  },
+  "liberty.png": {
+   "file": "img/vendors/liberty.webp",
+   "w": 121,
+   "h": 157,
+   "kb": 5
+  },
+  "lkc-technologies.webp": {
+   "file": "img/vendors/lkc-technologies.webp",
+   "w": 123,
+   "h": 44,
+   "kb": 2
+  },
+  "luxottica.png": {
+   "file": "img/vendors/luxottica.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "macuhealth.jpg": {
+   "file": "img/vendors/macuhealth.webp",
+   "w": 148,
+   "h": 148,
+   "kb": 1
+  },
+  "marchon.png": {
+   "file": "img/vendors/marchon.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 0
+  },
+  "marco-lombart.png": {
+   "file": "img/vendors/marco-lombart.webp",
+   "w": 142,
+   "h": 36,
+   "kb": 1
+  },
+  "marcolin.png": {
+   "file": "img/vendors/marcolin.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "mdelite.webp": {
+   "file": "img/vendors/mdelite.webp",
+   "w": 158,
+   "h": 79,
+   "kb": 2
+  },
+  "medimarketing.png": {
+   "file": "img/vendors/medimarketing.webp",
+   "w": 154,
+   "h": 17,
+   "kb": 1
+  },
+  "modern-optical-international.png": {
+   "file": "img/vendors/modern-optical-international.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "modo-eyewear.webp": {
+   "file": "img/vendors/modo-eyewear.webp",
+   "w": 144,
+   "h": 78,
+   "kb": 1
+  },
+  "my-medical-supply.png": {
+   "file": "img/vendors/my-medical-supply.webp",
+   "w": 158,
+   "h": 19,
+   "kb": 1
+  },
+  "nassau-oogp-vision-group.png": {
+   "file": "img/vendors/nassau-oogp-vision-group.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "neurolens-2.png": {
+   "file": "img/vendors/neurolens-2.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "neurolens.png": {
+   "file": "img/vendors/neurolens.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "nulids.png": {
+   "file": "img/vendors/nulids.webp",
+   "w": 154,
+   "h": 36,
+   "kb": 2
+  },
+  "oakmont-capital-services.jpg": {
+   "file": "img/vendors/oakmont-capital-services.webp",
+   "w": 149,
+   "h": 84,
+   "kb": 3
+  },
+  "oculus.jpeg": {
+   "file": "img/vendors/oculus.webp",
+   "w": 121,
+   "h": 100,
+   "kb": 2
+  },
+  "ocusoft.png": {
+   "file": "img/vendors/ocusoft.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "olleyes.png": {
+   "file": "img/vendors/olleyes.webp",
+   "w": 132,
+   "h": 23,
+   "kb": 1
+  },
+  "optase.png": {
+   "file": "img/vendors/optase.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "opti-reps-inc.png": {
+   "file": "img/vendors/opti-reps-inc.webp",
+   "w": 148,
+   "h": 145,
+   "kb": 2
+  },
+  "opticyte.png": {
+   "file": "img/vendors/opticyte.webp",
+   "w": 155,
+   "h": 72,
+   "kb": 2
+  },
+  "optometric-aesthetics.png": {
+   "file": "img/vendors/optometric-aesthetics.webp",
+   "w": 133,
+   "h": 84,
+   "kb": 2
+  },
+  "otto.png": {
+   "file": "img/vendors/otto.webp",
+   "w": 131,
+   "h": 44,
+   "kb": 1
+  },
+  "ovvo-optics.png": {
+   "file": "img/vendors/ovvo-optics.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "paychex.png": {
+   "file": "img/vendors/paychex.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "plusoptix.webp": {
+   "file": "img/vendors/plusoptix.webp",
+   "w": 159,
+   "h": 66,
+   "kb": 2
+  },
+  "poets-eyewear.png": {
+   "file": "img/vendors/poets-eyewear.webp",
+   "w": 152,
+   "h": 101,
+   "kb": 1
+  },
+  "practice-performance-partners.png": {
+   "file": "img/vendors/practice-performance-partners.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "private-practice-help.png": {
+   "file": "img/vendors/private-practice-help.webp",
+   "w": 159,
+   "h": 73,
+   "kb": 2
+  },
+  "prn-vision-group.png": {
+   "file": "img/vendors/prn-vision-group.webp",
+   "w": 160,
+   "h": 105,
+   "kb": 4
+  },
+  "raen.webp": {
+   "file": "img/vendors/raen.webp",
+   "w": 146,
+   "h": 46,
+   "kb": 2
+  },
+  "ramsey-smartdollar.png": {
+   "file": "img/vendors/ramsey-smartdollar.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 1
+  },
+  "santinelli-international.png": {
+   "file": "img/vendors/santinelli-international.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 2
+  },
+  "science-based-health.png": {
+   "file": "img/vendors/science-based-health.webp",
+   "w": 148,
+   "h": 148,
+   "kb": 1
+  },
+  "smilen-eyewear.png": {
+   "file": "img/vendors/smilen-eyewear.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "stearns-bank.png": {
+   "file": "img/vendors/stearns-bank.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "studio-optyx.avif": {
+   "file": "img/vendors/studio-optyx.webp",
+   "w": 320,
+   "h": 113,
+   "kb": 5
+  },
+  "tangible.webp": {
+   "file": "img/vendors/tangible.webp",
+   "w": 151,
+   "h": 79,
+   "kb": 1
+  },
+  "tech-assurance.png": {
+   "file": "img/vendors/tech-assurance.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 1
+  },
+  "teem.png": {
+   "file": "img/vendors/teem.webp",
+   "w": 150,
+   "h": 52,
+   "kb": 2
+  },
+  "the-mcgee-group.png": {
+   "file": "img/vendors/the-mcgee-group.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 0
+  },
+  "tixel-2.png": {
+   "file": "img/vendors/tixel-2.webp",
+   "w": 142,
+   "h": 48,
+   "kb": 1
+  },
+  "tixel.png": {
+   "file": "img/vendors/tixel.webp",
+   "w": 125,
+   "h": 43,
+   "kb": 1
+  },
+  "topcon-healthcare.png": {
+   "file": "img/vendors/topcon-healthcare.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 2
+  },
+  "treehouse-eyes.jpg": {
+   "file": "img/vendors/treehouse-eyes.webp",
+   "w": 151,
+   "h": 151,
+   "kb": 2
+  },
+  "trizetto.png": {
+   "file": "img/vendors/trizetto.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "tropical-ce.jpg": {
+   "file": "img/vendors/tropical-ce.webp",
+   "w": 154,
+   "h": 100,
+   "kb": 3
+  },
+  "tura.png": {
+   "file": "img/vendors/tura.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "viking-advisory-group.png": {
+   "file": "img/vendors/viking-advisory-group.webp",
+   "w": 147,
+   "h": 51,
+   "kb": 2
+  },
+  "virtualvision.webp": {
+   "file": "img/vendors/virtualvision.webp",
+   "w": 153,
+   "h": 153,
+   "kb": 1
+  },
+  "visionix.jpeg": {
+   "file": "img/vendors/visionix.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 2
+  },
+  "visualeyes-eyewear.jpg": {
+   "file": "img/vendors/visualeyes-eyewear.webp",
+   "w": 145,
+   "h": 60,
+   "kb": 2
+  },
+  "vsp-vision-2.png": {
+   "file": "img/vendors/vsp-vision-2.webp",
+   "w": 126,
+   "h": 20,
+   "kb": 1
+  },
+  "vsp-vision-3.png": {
+   "file": "img/vendors/vsp-vision-3.webp",
+   "w": 137,
+   "h": 21,
+   "kb": 2
+  },
+  "vsp-vision.png": {
+   "file": "img/vendors/vsp-vision.webp",
+   "w": 145,
+   "h": 21,
+   "kb": 1
+  },
+  "waverfid.png": {
+   "file": "img/vendors/waverfid.webp",
+   "w": 114,
+   "h": 111,
+   "kb": 9
+  },
+  "western-optical-supply.jpg": {
+   "file": "img/vendors/western-optical-supply.webp",
+   "w": 150,
+   "h": 23,
+   "kb": 1
+  },
+  "westgroupe.png": {
+   "file": "img/vendors/westgroupe.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "wiley-x.png": {
+   "file": "img/vendors/wiley-x.webp",
+   "w": 157,
+   "h": 88,
+   "kb": 1
+  },
+  "xite-healthcare-real-estate.png": {
+   "file": "img/vendors/xite-healthcare-real-estate.webp",
+   "w": 150,
+   "h": 150,
+   "kb": 2
+  },
+  "your-brand-eyewear.avif": {
+   "file": "img/vendors/your-brand-eyewear.webp",
+   "w": 215,
+   "h": 160,
+   "kb": 10
+  },
+  "zeiss-2.png": {
+   "file": "img/vendors/zeiss-2.webp",
+   "w": 150,
+   "h": 151,
+   "kb": 1
+  },
+  "zeiss.png": {
+   "file": "img/vendors/zeiss.webp",
+   "w": 146,
+   "h": 146,
+   "kb": 1
+  },
+  "zocular.png": {
+   "file": "img/vendors/zocular.webp",
+   "w": 138,
+   "h": 138,
+   "kb": 1
+  }
+ }
+}
