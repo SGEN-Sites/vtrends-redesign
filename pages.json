@@ -56,6 +56,22 @@
   "h1": "Thank you. Your practice is coming into focus."
  },
  {
+  "path": "/options/services-a/",
+  "file": "options/services-a/index.html",
+  "title": "Layout Option A: Services | Vision Trends",
+  "og": "home",
+  "kind": "home",
+  "h1": "\n        Built by\n        independents,\n        for independents.\n      "
+ },
+ {
+  "path": "/options/services-b/",
+  "file": "options/services-b/index.html",
+  "title": "Layout Option B: Services | Vision Trends",
+  "og": "home",
+  "kind": "home",
+  "h1": "\n        Built by\n        independents,\n        for independents.\n      "
+ },
+ {
   "path": "/",
   "file": "index.html",
   "title": "Doctor Alliance for Independent Optometrists | Vision Trends",
